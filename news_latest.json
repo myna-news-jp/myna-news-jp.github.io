@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:23:50+09:00",
+  "updated": "2026-11-29T14:55:27+09:00",
   "articles": [
     {
       "title": "完全審査制マッチングアプリ「Hills high」の本人確認にPocketSign Verify導入 - ニコニコニュース",
@@ -218,6 +218,17 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XdGxwRnJxc3VBX1BqX2RYdERrZ2dUcV9rYmJWQk1vWU84QmJKWWVQR25rNU9XaHpfMWxJbjVqMEJPSC1ndFItdVBpVWY?oc=5",
       "category": "一般",
       "topic": "mynumber"
+    },
+    {
+      "title": "対象となる方・資格確認書または資格情報のお知らせに関する手続き - 札幌市",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kMDV1TFpjYmVIN0VpUndjTVpSV3MtRmRZcmcxSVZacHpCT0NoeEh0X2F3Q2JGamNJVnVrRndnbDNwQ0lkMVhLbnRlc195OGRIY0VxRQ?oc=5",
+      "pub_date": "2026-11-24T16:40:42+09:00",
+      "source": "札幌市",
+      "description": "デジタル庁は11月14日、「デジタル庁公式note」において、「資格確認書」の交付や健康保険証の有効期限に関するお知らせを公開した。12月2日に現行の健康保険証の発行を停止してマイナンバーカードの健康保険証利用を基本とする仕組み（マイナ保険証）に移行 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kMDV1TFpjYmVIN0VpUndjTVpSV3MtRmRZcmcxSVZacHpCT0NoeEh0X2F3Q2JGamNJVnVrRndnbDNwQ0lkMVhLbnRlc195OGRIY0VxRQ?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kMDV1TFpjYmVIN0VpUndjTVpSV3MtRmRZcmcxSVZacHpCT0NoeEh0X2F3Q2JGamNJVnVrRndnbDNwQ0lkMVhLbnRlc195OGRIY0VxRQ?oc=5",
+      "category": "制度変更",
+      "topic": "insurance"
     },
     {
       "title": "第222回社会保障審議会医療保険部会（ペーパーレス）の開催について",
@@ -532,17 +543,6 @@
       "source": "デジタル庁",
       "description": "東京都GIGAスクール推進協議会は2026年11月9日、2027年度（令和9年度）に予定する都内公立学校の学習者用コンピュータの共同調達に向け、事業者を対象とした情報提供依頼（RFI）を開始した。対象はiPadのWi-Fiモデルで、仕様書案への意見や ...",
       "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-      "category": "一般",
-      "topic": "mynumber"
-    },
-    {
-      "title": "クラウド型電子カルテ「CLIUS(クリアス)」が「Googleで予約」に対応 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BTXRxQlk4VG5GNFVfNG5VYzN0RzNGeGNNWnhQVjJzbkhMR1E4ckJDVjVHdkJ3cmVLSFZQM0lwQ0duUzlqRnNLbHN0ZUthWE8zaFU1R2psSmJ3LURSNHcycUxPYWhma0Jr?oc=5",
-      "pub_date": "2026-11-16T13:00:26+09:00",
-      "source": "ニコニコニュース",
-      "description": "～Googleマップ・Google検索から、クリニックのWeb予約へ直接進めるように～ ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BTXRxQlk4VG5GNFVfNG5VYzN0RzNGeGNNWnhQVjJzbkhMR1E4ckJDVjVHdkJ3cmVLSFZQM0lwQ0duUzlqRnNLbHN0ZUthWE8zaFU1R2psSmJ3LURSNHcycUxPYWhma0Jr?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BTXRxQlk4VG5GNFVfNG5VYzN0RzNGeGNNWnhQVjJzbkhMR1E4ckJDVjVHdkJ3cmVLSFZQM0lwQ0duUzlqRnNLbHN0ZUthWE8zaFU1R2psSmJ3LURSNHcycUxPYWhma0Jr?oc=5",
       "category": "一般",
       "topic": "mynumber"
     }

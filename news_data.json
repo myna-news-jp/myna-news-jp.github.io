@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:23:50+09:00",
+  "updated": "2026-11-29T14:55:27+09:00",
   "articles": [
     {
       "title": "完全審査制マッチングアプリ「Hills high」の本人確認にPocketSign Verify導入 - ニコニコニュース",
@@ -218,6 +218,17 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XdGxwRnJxc3VBX1BqX2RYdERrZ2dUcV9rYmJWQk1vWU84QmJKWWVQR25rNU9XaHpfMWxJbjVqMEJPSC1ndFItdVBpVWY?oc=5",
       "category": "一般",
       "topic": "mynumber"
+    },
+    {
+      "title": "対象となる方・資格確認書または資格情報のお知らせに関する手続き - 札幌市",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kMDV1TFpjYmVIN0VpUndjTVpSV3MtRmRZcmcxSVZacHpCT0NoeEh0X2F3Q2JGamNJVnVrRndnbDNwQ0lkMVhLbnRlc195OGRIY0VxRQ?oc=5",
+      "pub_date": "2026-11-24T16:40:42+09:00",
+      "source": "札幌市",
+      "description": "デジタル庁は11月14日、「デジタル庁公式note」において、「資格確認書」の交付や健康保険証の有効期限に関するお知らせを公開した。12月2日に現行の健康保険証の発行を停止してマイナンバーカードの健康保険証利用を基本とする仕組み（マイナ保険証）に移行 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kMDV1TFpjYmVIN0VpUndjTVpSV3MtRmRZcmcxSVZacHpCT0NoeEh0X2F3Q2JGamNJVnVrRndnbDNwQ0lkMVhLbnRlc195OGRIY0VxRQ?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kMDV1TFpjYmVIN0VpUndjTVpSV3MtRmRZcmcxSVZacHpCT0NoeEh0X2F3Q2JGamNJVnVrRndnbDNwQ0lkMVhLbnRlc195OGRIY0VxRQ?oc=5",
+      "category": "制度変更",
+      "topic": "insurance"
     },
     {
       "title": "第222回社会保障審議会医療保険部会（ペーパーレス）の開催について",
@@ -5408,6 +5419,28 @@
       "topic": "insurance"
     },
     {
+      "title": "8月1日から「マイナ保険証」か「資格確認書」の提示がないと\"一時的に医療費が全額負担となる可能性あり\"「従来の健康保険証が使える暫定措置」7月31日で終了 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zVzVWeGNzREdfbEkzMWVsVUhaMnpIMDBCaEFyQmg4WE0xSHAzNU10YTNzU00tMWZDY3pVaG00M2Jwd0l2TVF2WDd3bUVteXJYRHFacnNfblZCM1VZQlVoUkxITENGYWM?oc=5",
+      "pub_date": "2026-08-01T16:00:00+09:00",
+      "source": "TBS NEWS DIG",
+      "description": "財布の中に、まだ以前の健康保険証が入っていませんか。2025年12月1日で、発行済みの健康保険証はすべて有効期限が終わりました。",
+      "_glink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zVzVWeGNzREdfbEkzMWVsVUhaMnpIMDBCaEFyQmg4WE0xSHAzNU10YTNzU00tMWZDY3pVaG00M2Jwd0l2TVF2WDd3bUVteXJYRHFacnNfblZCM1VZQlVoUkxITENGYWM?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zVzVWeGNzREdfbEkzMWVsVUhaMnpIMDBCaEFyQmg4WE0xSHAzNU10YTNzU00tMWZDY3pVaG00M2Jwd0l2TVF2WDd3bUVteXJYRHFacnNfblZCM1VZQlVoUkxITENGYWM?oc=5",
+      "category": "制度変更",
+      "topic": "insurance"
+    },
+    {
+      "title": "令和6年12月から保険証はマイナンバーカードを基本とする仕組みに移行します - 肝付町",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vVjNPSUoxVmVQMmd5bjZSQ3EtUkpZOGdRaEY3X3lvU1Vha2RseTk1TVNaWVVqeGRBUVZaek1lcWNXNjllUzltczMwbGFLZWlxbk4yZVNBQUdvTkdlX2d5a3dNa1JIY1pQWTNF?oc=5",
+      "pub_date": "2026-08-01T16:00:00+09:00",
+      "source": "肝付町",
+      "description": "こんにちは！福岡県議会議員の井上かんです。 2024年12月2日から、現行の健康保険証が原則廃止となり、「マイナ保険証」を基本とする仕組みへ移行しました。",
+      "_glink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vVjNPSUoxVmVQMmd5bjZSQ3EtUkpZOGdRaEY3X3lvU1Vha2RseTk1TVNaWVVqeGRBUVZaek1lcWNXNjllUzltczMwbGFLZWlxbk4yZVNBQUdvTkdlX2d5a3dNa1JIY1pQWTNF?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vVjNPSUoxVmVQMmd5bjZSQ3EtUkpZOGdRaEY3X3lvU1Vha2RseTk1TVNaWVVqeGRBUVZaek1lcWNXNjllUzltczMwbGFLZWlxbk4yZVNBQUdvTkdlX2d5a3dNa1JIY1pQWTNF?oc=5",
+      "category": "制度変更",
+      "topic": "insurance"
+    },
+    {
       "title": "令和8年8月以降、後期高齢者医療制度の資格確認書に関する運用が変わりました - 金沢市公式ホームページ",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQck5JZnozUGlxekx3Sk0wWi1WUjBVY3Nxa295SFV5NkZxNW5rZWs2ZTdOQUxsQVhTczhYMFFOSkdKSUxHYzh3NEtEcm95RUZmQU4xOFBDdXJEeTNpT1h4Z0YwVklSOG9ldGdUTEswTDJJTkNDQkZiYWtZb05MdmQ3RVR6dFhuT041NElSSVN4bTZpdw?oc=5",
       "pub_date": "2026-08-01T16:00:00+09:00",
@@ -5427,39 +5460,6 @@
       "_glink": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80MG5QZHZkclJ6NTU2bW9CLWJyTFNscmdjZThWRTBNMTJsLTFhbFBUZEszaDJHQXJ3N1FXZjdjZzhPYkpweG5VS1JKUlZybVpxdlJQZFVNbw?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80MG5QZHZkclJ6NTU2bW9CLWJyTFNscmdjZThWRTBNMTJsLTFhbFBUZEszaDJHQXJ3N1FXZjdjZzhPYkpweG5VS1JKUlZybVpxdlJQZFVNbw?oc=5",
       "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "浜松の医療機関、マイナ保険証読み取り機器増設など対応 従来保険証が完全廃止 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbUVpQU9hNWUzZTh5eG1uZ29MaXc0ZDFuZ2lDTjZPeFowX1FHX2ZOV3NnZUdrVENEdjc4WU9oUnBWUWREbEdNVVM0OA?oc=5",
-      "pub_date": "2026-08-01T16:00:00+09:00",
-      "source": "47NEWS",
-      "description": "マイナンバーカードに健康保険証の機能を持たせた「マイナ保険証」への移行に伴い、8月1日からは従来の健康保険証は使用できなくなる。これまでは健康保険証だけでも保険資格が確認できれば、1～3割負担での保 ... 【仕事内容】一つずつ覚えられる職場 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbUVpQU9hNWUzZTh5eG1uZ29MaXc0ZDFuZ2lDTjZPeFowX1FHX2ZOV3NnZUdrVENEdjc4WU9oUnBWUWREbEdNVVM0OA?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbUVpQU9hNWUzZTh5eG1uZ29MaXc0ZDFuZ2lDTjZPeFowX1FHX2ZOV3NnZUdrVENEdjc4WU9oUnBWUWREbEdNVVM0OA?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "令和8年8月1日からの資格確認書等の交付について - 白井市",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXlmQWNyNGtMdjVkRFVrLTY3d0FDanAteW1rbGVmc3RvWXloVG9yRGhPd0tZVWRnMTBLaFNaWEJFdzc1d1YzUE83M3hUQTVyeHRoeHVxVzFmLUNVQllTMXZKZmdUTkg2Y1QxYnBfVDZPYVRqVTJ2eWUyaTZ0eUktbXU1cVRVN2RUWkE?oc=5",
-      "pub_date": "2026-08-01T16:00:00+09:00",
-      "source": "白井市",
-      "description": "後期高齢者医療制度に加入している方のもとには、毎年7月ごろに保険証代わりとなる書類が届きます。今年（令和8年）も7月中に発送が行われましたが、令和8年8月からは、この書類の交付ルールが一部変わりました。 【写真】後期高齢者医療制度「窓口 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXlmQWNyNGtMdjVkRFVrLTY3d0FDanAteW1rbGVmc3RvWXloVG9yRGhPd0tZVWRnMTBLaFNaWEJFdzc1d1YzUE83M3hUQTVyeHRoeHVxVzFmLUNVQllTMXZKZmdUTkg2Y1QxYnBfVDZPYVRqVTJ2eWUyaTZ0eUktbXU1cVRVN2RUWkE?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXlmQWNyNGtMdjVkRFVrLTY3d0FDanAteW1rbGVmc3RvWXloVG9yRGhPd0tZVWRnMTBLaFNaWEJFdzc1d1YzUE83M3hUQTVyeHRoeHVxVzFmLUNVQllTMXZKZmdUTkg2Y1QxYnBfVDZPYVRqVTJ2eWUyaTZ0eUktbXU1cVRVN2RUWkE?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "【後期高齢者医療制度の被保険者の方】マイナ保険証をご利用ください - 福津市",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Mcy1xdzlKakdMb2VuN2RfOTlhaFZGS2FRQ28wWGtFbHQ4NzM5WDV0LXU1VEh0dGdFNi1xclY0STlwYlI0Vm1xb3dCem9hYlhBT3FyNFIzVHlUdlczU0x2eXU1ZnoyMlJGbmVOSUNPdk4xMVdMNFFhNzh0alAyZw?oc=5",
-      "pub_date": "2026-08-01T16:00:00+09:00",
-      "source": "福津市",
-      "description": "財布の中に、まだ以前の健康保険証が入っていませんか。2025年12月1日で、発行済みの健康保険証はすべて有効期限が終わりました。",
-      "_glink": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Mcy1xdzlKakdMb2VuN2RfOTlhaFZGS2FRQ28wWGtFbHQ4NzM5WDV0LXU1VEh0dGdFNi1xclY0STlwYlI0Vm1xb3dCem9hYlhBT3FyNFIzVHlUdlczU0x2eXU1ZnoyMlJGbmVOSUNPdk4xMVdMNFFhNzh0alAyZw?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Mcy1xdzlKakdMb2VuN2RfOTlhaFZGS2FRQ28wWGtFbHQ4NzM5WDV0LXU1VEh0dGdFNi1xclY0STlwYlI0Vm1xb3dCem9hYlhBT3FyNFIzVHlUdlczU0x2eXU1ZnoyMlJGbmVOSUNPdk4xMVdMNFFhNzh0alAyZw?oc=5",
-      "category": "制度変更",
       "topic": "insurance"
     }
   ]
