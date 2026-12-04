@@ -1,14 +1,9 @@
 {
-  "updated": "2026-12-04T09:00:08+09:00",
-  "csv_url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/65ee2cb2-0b1f-46fa-9a40-7eefea58a06b/aa4aa675/20261030_mynumber_card_penetration_usage_table.csv",
+  "updated": "2026-12-04T22:24:13+09:00",
+  "csv_url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/65ee2cb2-0b1f-46fa-9a40-7eefea58a06b/6453d67f/20261204_mynumber_card_penetration_usage_table.csv",
   "source": "デジタル庁「マイナンバーカード普及状況ダッシュボード」",
   "source_page": "https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage",
   "myna_card": [
-    {
-      "month": "2024-10",
-      "rate": 76.0,
-      "cumul": 94498951
-    },
     {
       "month": "2024-11",
       "rate": 76.7,
@@ -123,19 +118,14 @@
       "month": "2026-09",
       "rate": 84.3,
       "cumul": 104729857
+    },
+    {
+      "month": "2026-10",
+      "rate": 84.5,
+      "cumul": 104938223
     }
   ],
   "kenpo_reg": [
-    {
-      "month": "2025-07",
-      "rate": 87.0,
-      "cumul": 85339641
-    },
-    {
-      "month": "2025-08",
-      "rate": 87.0,
-      "cumul": 85970948
-    },
     {
       "month": "2025-09",
       "rate": 87.0,
@@ -195,6 +185,16 @@
       "month": "2026-08",
       "rate": 92.0,
       "cumul": 95736614
+    },
+    {
+      "month": "2026-09",
+      "rate": 92.0,
+      "cumul": 96134660
+    },
+    {
+      "month": "2026-10",
+      "rate": 92.0,
+      "cumul": 96601269
     }
   ],
   "myna_rate_estimated": true,
