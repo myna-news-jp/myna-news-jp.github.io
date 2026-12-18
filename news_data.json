@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18T13:11:51+09:00",
+  "updated": "2026-12-19T00:38:11+09:00",
   "articles": [
+    {
+      "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました",
+      "link": "https://www.digital.go.jp/policies/mynumber/local-government/info",
+      "pub_date": "2026-12-18T15:00:00+09:00",
+      "source": "デジタル庁",
+      "description": "ポケットサイン株式会社（本社：東京都新宿区、代表取締役：梅本滉嗣、以下「当社」）が提供する自治体公式アプリ「ポケットサイン」は、2026年9月14日、マイナンバーカードによる登録者数が累計300万人を突破しました。 この300万人は、いずれもマイ ...",
+      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+      "category": "統計",
+      "topic": "mynumber"
+    },
     {
       "title": "スマホのマイナ保険証、対応する医療機関・薬局は12万5047施設に。電子証明書が切れるとスマホも同じ日に使えなくなる - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02QlFKNE9EcngyNERGOWdCOVJqX3RZdEZFa0VnQW5odWJXUU84STVDc25GRmJmOG9TMWJXcE9ZN2Vabzh5VEJyRUl2SnBKWmhHQ3dWMkJ0eVdwOEhTaDBrMGxNMmN5WnBrZ3hxeUJwNDNnanB3ZDB2bUpQM1d2dHc?oc=5",
@@ -11,6 +21,16 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02QlFKNE9EcngyNERGOWdCOVJqX3RZdEZFa0VnQW5odWJXUU84STVDc25GRmJmOG9TMWJXcE9ZN2Vabzh5VEJyRUl2SnBKWmhHQ3dWMkJ0eVdwOEhTaDBrMGxNMmN5WnBrZ3hxeUJwNDNnanB3ZDB2bUpQM1d2dHc?oc=5",
       "category": "統計",
       "topic": "insurance"
+    },
+    {
+      "title": "マイナポイント第2弾事務局における情報漏えい事案",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html",
+      "pub_date": "2026-12-18T05:00:00+09:00",
+      "source": "総務省",
+      "description": "総務省が過去に実施したマイナポイント第2弾事業の事務局を担っていた一般社団法人キャッシュレス推進協議会が管理するシステムにおいて、第三者による不正アクセスにより、個人情報が漏えいしたことが判明しました。",
+      "thumbnail": "https://www.soumu.go.jp/main_content/000372150.jpg",
+      "category": "トラブル",
+      "topic": "mynumber"
     },
     {
       "title": "【国民健康保険の資格確認書】有効期限はいつまで？名古屋市は2027年7月31日、大阪市は10月31日。70歳・75歳になる人は早く切れるケースも。主な市区の一覧表を見る（LIMO） - Yahoo!ニュース",
@@ -5435,28 +5455,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxS2xNS2ZkenZmdFBXOVRsM3QwU3pwTEVZWkJRWlpZQW1uNVAtRWk4dHRDcGxQVXRWempZX05FZk8zOEhKSjVoSF9kRnQwUzg?oc=5",
       "category": "一般",
       "topic": "insurance"
-    },
-    {
-      "title": "派遣の健康保険はどこに加入する？保険証の扱いと派遣健保の解散後をまとめた解説ページを公開 - Newscast.jp",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12TF90WVh5bnZvd2daeHIxMWlZQzFxVzJYMUZZTjVjSEdOaEV4SjdiRDl2LUk2cUo5d2U4SXQ0VVA5NHJzdmdua0QzSGM5V2c?oc=5",
-      "pub_date": "2026-08-28T14:50:00+09:00",
-      "source": "Newscast.jp",
-      "description": "契約満了で退職予定の派遣社員です。退職後は無収入になります。健康保険は任意継続と国保のどちらを選ぶのがよいでしょうか？ 派遣社員として働いていて、契約満了で退職する予定の場合、退職後の健康保険をどうするかは早めに決めておきたい問題です ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12TF90WVh5bnZvd2daeHIxMWlZQzFxVzJYMUZZTjVjSEdOaEV4SjdiRDl2LUk2cUo5d2U4SXQ0VVA5NHJzdmdua0QzSGM5V2c?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12TF90WVh5bnZvd2daeHIxMWlZQzFxVzJYMUZZTjVjSEdOaEV4SjdiRDl2LUk2cUo5d2U4SXQ0VVA5NHJzdmdua0QzSGM5V2c?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナポータルとマイナアプリについて - city.yao.osaka.jp",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2ZKUktmNGwxbHQxUmgySGlKeDdUc0E2QTR6alZJLTE4ckhSemN4VnJCcGp4TGhHZndEMngwVW1YLUc3QXFKc1FGSUxoWUl5Qk53NVFTUHdwQmdOeGZmY2dnRkJqVTJITlNrMlVvSFFtUEJ1SWtFaHpEVWF3aWdDMFF6WQ?oc=5",
-      "pub_date": "2026-08-27T16:00:00+09:00",
-      "source": "city.yao.osaka.jp",
-      "description": "デジタル庁は、2026年夏を目標に「マイナポータルアプリ」をアップデートし、「マイナアプリ」としてリニューアルする。マイナポータルアプリに「デジタル認証アプリ」の機能を統合し、より使いやすいアプリを目指す。 マイナポータルアプリと ...",
-      "_glink": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2ZKUktmNGwxbHQxUmgySGlKeDdUc0E2QTR6alZJLTE4ckhSemN4VnJCcGp4TGhHZndEMngwVW1YLUc3QXFKc1FGSUxoWUl5Qk53NVFTUHdwQmdOeGZmY2dnRkJqVTJITlNrMlVvSFFtUEJ1SWtFaHpEVWF3aWdDMFF6WQ?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2ZKUktmNGwxbHQxUmgySGlKeDdUc0E2QTR6alZJLTE4ckhSemN4VnJCcGp4TGhHZndEMngwVW1YLUc3QXFKc1FGSUxoWUl5Qk53NVFTUHdwQmdOeGZmY2dnRkJqVTJITlNrMlVvSFFtUEJ1SWtFaHpEVWF3aWdDMFF6WQ?oc=5",
-      "category": "一般",
-      "topic": "mynumber"
     }
   ]
 }
