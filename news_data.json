@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-19T13:05:52+09:00",
+  "updated": "2026-12-19T23:54:01+09:00",
   "articles": [
+    {
+      "title": "マイナ保険証があれば入院費は全部上限まで？限度額情報への同意と対象外を確認 - DXマガジン",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
+      "pub_date": "2026-12-19T19:02:47+09:00",
+      "source": "DXマガジン",
+      "description": "2026年8月診療分からの高額療養費の上限で計算すると、70歳未満で年収約370万〜約770万円の人が1か月に医療費60万円の治療を受けた月、窓口ではまず3割の18万円を払うことになりますが、マイナ保険証か「限度額適用認定証」を出せば支払いは上限の8万8940円で済みます。",
+      "_glink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
+      "category": "一般",
+      "topic": "insurance"
+    },
+    {
+      "title": "スマホのマイナンバーカード、2026年10月1日時点の保有は「1007万765枚」。1年前の338万834枚から約3倍に - LIMO | くらしとお金の経済メディア",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
+      "pub_date": "2026-12-19T13:33:00+09:00",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "description": "2026年10月1日時点で、スマートフォンのマイナンバーカードの保有枚数は1007万765枚でした。デジタル庁が12月4日に更新した「マイナンバーカードの普及と利活用に関するダッシュボード」の数字です。",
+      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
+      "category": "一般",
+      "topic": "mynumber"
+    },
     {
       "title": "マイナカードなしなら手数料？ 生活保護医療の「論点」に浮上 - 北海道新聞デジタル",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXdDNVdBS1U2RUM3N2pBQzFDdEppcDVXZ2pUZkxDYmxSM2tocGZHNWN3MnRHeERBTXA2RGY0c29fenFOY0lOM01BVXYzdTVtMDh3SXlFSzFxaG1heXJyaWVPVkVRajQ0eDdMeFhCZkdpWDVOM0Q4RkhCN2VKZ1ZBQ1NQZHIzVnFO?oc=5",
@@ -118,6 +140,16 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MVDRZa3hZQlBqS0FxdGdmY3h0TzAxSTVfbFNldUNZMDRPN29weFoxMlhYWFBIdDc0QkFLeklfbFVVOHR0eVZhU3F1QWQwa1BaZkVlMFZjc3hBUTdkZE1iMjZ1Y1BLMTN3WTJyRUJsOVhVM3FHeTZZN3haOTI3OEE?oc=5",
       "category": "制度変更",
       "topic": "insurance"
+    },
+    {
+      "title": "マイナンバーカードの普及と利活用に関するダッシュボードを更新しました",
+      "link": "https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage",
+      "pub_date": "2026-12-16T15:00:00+09:00",
+      "source": "デジタル庁",
+      "description": "2026年10月1日時点で、スマートフォンのマイナンバーカードの保有枚数は1007万765枚でした。デジタル庁が12月4日に更新した「マイナンバーカードの普及と利活用に関するダッシュボード」の数字です。",
+      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+      "category": "一般",
+      "topic": "mynumber"
     },
     {
       "title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
@@ -1721,6 +1753,17 @@
       "description": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」開催決定！ 5人組ダンスボーカルグループ・M!LKが本日11月24日、結成12周年を迎えた。これを記念し、東京タワーが1日限定でメンバーカラーにライトアップされた。",
       "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XdGxwRnJxc3VBX1BqX2RYdERrZ2dUcV9rYmJWQk1vWU84QmJKWWVQR25rNU9XaHpfMWxJbjVqMEJPSC1ndFItdVBpVWY?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XdGxwRnJxc3VBX1BqX2RYdERrZ2dUcV9rYmJWQk1vWU84QmJKWWVQR25rNU9XaHpfMWxJbjVqMEJPSC1ndFItdVBpVWY?oc=5",
+      "category": "一般",
+      "topic": "mynumber"
+    },
+    {
+      "title": "証明書交付時の本人確認について - 東海村",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOckIxX2hJQTM1TFBUWDQ1ZFhCeUtZYUppVUt2VjB1UC16WlplWG9RVmZMSlQ3eVpZVTZUWHRZdHRFYnJ6Tnlzcnd5d2o3MC1XWGpJU1oxcFRWVjcyaVVkNUtZbGw0WW1BMDRSWU5aVzBNaTBsUUVOTU1XLTQyV0N2UHI1M0Q0Z2ppdjk4?oc=5",
+      "pub_date": "2026-11-24T17:00:00+09:00",
+      "source": "東海村",
+      "description": "",
+      "_glink": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOckIxX2hJQTM1TFBUWDQ1ZFhCeUtZYUppVUt2VjB1UC16WlplWG9RVmZMSlQ3eVpZVTZUWHRZdHRFYnJ6Tnlzcnd5d2o3MC1XWGpJU1oxcFRWVjcyaVVkNUtZbGw0WW1BMDRSWU5aVzBNaTBsUUVOTU1XLTQyV0N2UHI1M0Q0Z2ppdjk4?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOckIxX2hJQTM1TFBUWDQ1ZFhCeUtZYUppVUt2VjB1UC16WlplWG9RVmZMSlQ3eVpZVTZUWHRZdHRFYnJ6Tnlzcnd5d2o3MC1XWGpJU1oxcFRWVjcyaVVkNUtZbGw0WW1BMDRSWU5aVzBNaTBsUUVOTU1XLTQyV0N2UHI1M0Q0Z2ppdjk4?oc=5",
       "category": "一般",
       "topic": "mynumber"
     },
@@ -5413,49 +5456,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiWVV1T1BsSWJlTTFSSmRJcGxCb18yR3JJTWlhWkVQZzdSczFuRTh5NzdGcGoycW1wSUlLcHltZEQ2Nnk0em00d3B4cHgzQXR6RmpGbA?oc=5",
       "category": "制度変更",
       "topic": "insurance"
-    },
-    {
-      "title": "『マイナ保険証』問題 期限切れ保険証も使える“暫定措置終了”で 患者から「何をもっていけばいいの？」問い合わせ急増 “保険証代わり”「資格確認書」は家族でも「届く・届かない」で大混乱に（関西テレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nN3JwMWRvXzNyUHpLLUthQ3E1YVNncWJXcW1qMHB1NHRPVXBidGQ2M1VxY0YtUHpLUUhneU43dmFxWmQ0N3hFdmc5dDl2VWpkM0JJa0lKNFhTZUIwcTNfRVE2ZDNRVi1wcUprS0VEaXRNZ01oMlpPd243My0tN0U?oc=5",
-      "pub_date": "2026-08-29T11:00:01+09:00",
-      "source": "Yahoo!ニュース",
-      "description": "去年12月、すべての「従来の保険証」の有効期限が切れた。 その後、暫定措置として「期限切れの保険証」や「資格情報のお知らせのみ」での受診も可能となったが、7月で終了。 8月から、医療機関の受診は『マイナ保険証』か『資格確認書』のいずれかが必須となっている。 全国保険医団体連合会 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nN3JwMWRvXzNyUHpLLUthQ3E1YVNncWJXcW1qMHB1NHRPVXBidGQ2M1VxY0YtUHpLUUhneU43dmFxWmQ0N3hFdmc5dDl2VWpkM0JJa0lKNFhTZUIwcTNfRVE2ZDNRVi1wcUprS0VEaXRNZ01oMlpPd243My0tN0U?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nN3JwMWRvXzNyUHpLLUthQ3E1YVNncWJXcW1qMHB1NHRPVXBidGQ2M1VxY0YtUHpLUUhneU43dmFxWmQ0N3hFdmc5dDl2VWpkM0JJa0lKNFhTZUIwcTNfRVE2ZDNRVi1wcUprS0VEaXRNZ01oMlpPd243My0tN0U?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "『マイナ保険証』問題 期限切れ保険証も使える“暫定措置終了”で 患者から「何をもっていけばいいの？」問い合わせ急増 “保険証代わり”「資格確認書」は家族でも「届く・届かない」で大混乱に（関西テレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGNPS3dQOFZQVE9lRXpMRnJVOXA3TlpZalRpWDdacDc3Si1CNnQ5a3hfSDJSby04ODhzMmNtQ1JaZkUyMTBaVUd5SE1PbF8wV3VfbXowQkN1a0NCTWkxNHJpdFRrcUZlV2xna2h0U3lsS1JVZEd0TVh3UkR6dlRaemZKMmxXcTFG?oc=5",
-      "pub_date": "2026-08-29T11:00:01+09:00",
-      "source": "Yahoo!ニュース",
-      "description": "去年12月、すべての「従来の保険証」の有効期限が切れた。 その後、暫定措置として「期限切れの保険証」や「資格情報のお知らせのみ」での受診も可能となったが、7月で終了。 8月から、医療機関の受診は『マイナ保険証』か『資格確認書』のいずれかが必須となっている。 全国保険医団体連合会 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGNPS3dQOFZQVE9lRXpMRnJVOXA3TlpZalRpWDdacDc3Si1CNnQ5a3hfSDJSby04ODhzMmNtQ1JaZkUyMTBaVUd5SE1PbF8wV3VfbXowQkN1a0NCTWkxNHJpdFRrcUZlV2xna2h0U3lsS1JVZEd0TVh3UkR6dlRaemZKMmxXcTFG?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGNPS3dQOFZQVE9lRXpMRnJVOXA3TlpZalRpWDdacDc3Si1CNnQ5a3hfSDJSby04ODhzMmNtQ1JaZkUyMTBaVUd5SE1PbF8wV3VfbXowQkN1a0NCTWkxNHJpdFRrcUZlV2xna2h0U3lsS1JVZEd0TVh3UkR6dlRaemZKMmxXcTFG?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "『マイナ保険証』問題 期限切れ保険証も使える“暫定措置終了”で 患者から「何をもっていけばいいの？」問い合わせ急増 “保険証代わり”「資格確認書」は家族でも「届く・届かない」で大混乱に - FNNプライムオンライン",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0MlJyWEZJX3J2NU1yX2hDcW1wSF9Wd0RKbG5vY3NZakdVZ0s5TE03ODZ5TEVtUk1oZlpoM0pDNzVQX01fdWVUVEhFX2FkQQ?oc=5",
-      "pub_date": "2026-08-29T11:00:00+09:00",
-      "source": "FNNプライムオンライン",
-      "description": "去年12月、すべての「従来の保険証」の有効期限が切れた。 その後、暫定措置として「期限切れの保険証」や「資格情報のお知らせのみ」での受診も可能となったが、7月で終了。 8月から、医療機関の受診は『マイナ保険証』か『資格確認書』のいずれかが必須となっている。 全国保険医団体連合会 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0MlJyWEZJX3J2NU1yX2hDcW1wSF9Wd0RKbG5vY3NZakdVZ0s5TE03ODZ5TEVtUk1oZlpoM0pDNzVQX01fdWVUVEhFX2FkQQ?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0MlJyWEZJX3J2NU1yX2hDcW1wSF9Wd0RKbG5vY3NZakdVZ0s5TE03ODZ5TEVtUk1oZlpoM0pDNzVQX01fdWVUVEhFX2FkQQ?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "デジタル推進委員向けのデジタル情報をまとめて案内するページ「教える人のためのデジタル情報ひろば」において「マイナポータルを知る」を更新しました",
-      "link": "https://www.digital.go.jp/policies/digital_promotion_staff/curation",
-      "pub_date": "2026-08-28T18:46:36+09:00",
-      "source": "デジタル庁",
-      "description": "1．Society5.0時代のデジタル人材育成に関する検討会 経済産業省では、今後のデジタル人材育成のあり方を議論するべく、「Society5.0時代のデジタル人材育成に関する検討会」及び「デジタル人材のスキル・学習の在り方ワーキンググループ」を開催し ...",
-      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-      "category": "一般",
-      "topic": "mynumber"
     }
   ]
 }

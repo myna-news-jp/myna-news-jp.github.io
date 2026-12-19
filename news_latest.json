@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-19T13:05:52+09:00",
+  "updated": "2026-12-19T23:54:01+09:00",
   "articles": [
+    {
+      "title": "マイナ保険証があれば入院費は全部上限まで？限度額情報への同意と対象外を確認 - DXマガジン",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
+      "pub_date": "2026-12-19T19:02:47+09:00",
+      "source": "DXマガジン",
+      "description": "2026年8月診療分からの高額療養費の上限で計算すると、70歳未満で年収約370万〜約770万円の人が1か月に医療費60万円の治療を受けた月、窓口ではまず3割の18万円を払うことになりますが、マイナ保険証か「限度額適用認定証」を出せば支払いは上限の8万8940円で済みます。",
+      "_glink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
+      "category": "一般",
+      "topic": "insurance"
+    },
+    {
+      "title": "スマホのマイナンバーカード、2026年10月1日時点の保有は「1007万765枚」。1年前の338万834枚から約3倍に - LIMO | くらしとお金の経済メディア",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
+      "pub_date": "2026-12-19T13:33:00+09:00",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "description": "2026年10月1日時点で、スマートフォンのマイナンバーカードの保有枚数は1007万765枚でした。デジタル庁が12月4日に更新した「マイナンバーカードの普及と利活用に関するダッシュボード」の数字です。",
+      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
+      "category": "一般",
+      "topic": "mynumber"
+    },
     {
       "title": "マイナカードなしなら手数料？ 生活保護医療の「論点」に浮上 - 北海道新聞デジタル",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXdDNVdBS1U2RUM3N2pBQzFDdEppcDVXZ2pUZkxDYmxSM2tocGZHNWN3MnRHeERBTXA2RGY0c29fenFOY0lOM01BVXYzdTVtMDh3SXlFSzFxaG1heXJyaWVPVkVRajQ0eDdMeFhCZkdpWDVOM0Q4RkhCN2VKZ1ZBQ1NQZHIzVnFO?oc=5",
@@ -118,6 +140,16 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MVDRZa3hZQlBqS0FxdGdmY3h0TzAxSTVfbFNldUNZMDRPN29weFoxMlhYWFBIdDc0QkFLeklfbFVVOHR0eVZhU3F1QWQwa1BaZkVlMFZjc3hBUTdkZE1iMjZ1Y1BLMTN3WTJyRUJsOVhVM3FHeTZZN3haOTI3OEE?oc=5",
       "category": "制度変更",
       "topic": "insurance"
+    },
+    {
+      "title": "マイナンバーカードの普及と利活用に関するダッシュボードを更新しました",
+      "link": "https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage",
+      "pub_date": "2026-12-16T15:00:00+09:00",
+      "source": "デジタル庁",
+      "description": "2026年10月1日時点で、スマートフォンのマイナンバーカードの保有枚数は1007万765枚でした。デジタル庁が12月4日に更新した「マイナンバーカードの普及と利活用に関するダッシュボード」の数字です。",
+      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+      "category": "一般",
+      "topic": "mynumber"
     },
     {
       "title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
@@ -508,39 +540,6 @@
       "description": "2026年10月28日時点のデジタル庁の「PMH（医療費助成）先行実施自治体一覧」で、子どもの医療費助成の受給者証（医療証）としてマイナ保険証を使える政令指定都市は、20市のうち7市でした。◆【一覧表】政令市20市、子どもの医療証にマイナ保険証が使え ...",
       "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWOFVDRGR6UDdpdGp3emt1RFhNRlNNYV8yZU1YcHY5WVdNdmUyS2kwMF85UEtnYllGZmI4eVpEbU1vaDBFMkI5MmtYd29qS3draGotOWdqUFc1azRPSncxeGZFN01JMTFOWTl1VWkzamt1WTUwbHVpMU1YYVhWUVE?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWOFVDRGR6UDdpdGp3emt1RFhNRlNNYV8yZU1YcHY5WVdNdmUyS2kwMF85UEtnYllGZmI4eVpEbU1vaDBFMkI5MmtYd29qS3draGotOWdqUFc1azRPSncxeGZFN01JMTFOWTl1VWkzamt1WTUwbHVpMU1YYVhWUVE?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "【子どもの医療証×マイナ保険証】使える政令市は20市中7市、横浜市は自己負担「0円」の医療証も対象（2026年10月時点） - LIMO | くらしとお金の経済メディア",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3akVWaXQzS3RGbklpemN4akZfekRBZ211eVV6WkJKQmstLWtqUDhJVllaa01aakhKTnA2bkxlTVVWbGw4Y3VXM1AxbHc?oc=5",
-      "pub_date": "2026-12-10T05:29:00+09:00",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "description": "2026年10月28日時点のデジタル庁の「PMH（医療費助成）先行実施自治体一覧」で、子どもの医療費助成の受給者証（医療証）としてマイナ保険証を使える政令指定都市は、20市のうち7市でした。◆【一覧表】政令市20市、子どもの医療証にマイナ保険証が使え ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3akVWaXQzS3RGbklpemN4akZfekRBZ211eVV6WkJKQmstLWtqUDhJVllaa01aakhKTnA2bkxlTVVWbGw4Y3VXM1AxbHc?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3akVWaXQzS3RGbklpemN4akZfekRBZ211eVV6WkJKQmstLWtqUDhJVllaa01aakhKTnA2bkxlTVVWbGw4Y3VXM1AxbHc?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナカードの不所持に手数料 生活保護医療、厚労省案 - 琉球新報デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZM29QZVAweG54ZzhfYk1zci1BcnBkelhSV1AwN3ZoSDRZQ29vNnBMVDJQUjVkMm41V0JBVnBZZ3lDYlZhMV91eEE3OGM1NkJiMDhwa2JudFIzUlh2VHg0cw?oc=5",
-      "pub_date": "2026-12-10T05:00:00+09:00",
-      "source": "琉球新報デジタル",
-      "description": "厚生労働省は９日、生活保護費のうち医療費に関する有識者検討会で、受給者がマイナンバーカードを持たずに医療機関を受診した際に手数料を徴収する案を「論点」として示した。",
-      "_glink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZM29QZVAweG54ZzhfYk1zci1BcnBkelhSV1AwN3ZoSDRZQ29vNnBMVDJQUjVkMm41V0JBVnBZZ3lDYlZhMV91eEE3OGM1NkJiMDhwa2JudFIzUlh2VHg0cw?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZM29QZVAweG54ZzhfYk1zci1BcnBkelhSV1AwN3ZoSDRZQ29vNnBMVDJQUjVkMm41V0JBVnBZZ3lDYlZhMV91eEE3OGM1NkJiMDhwa2JudFIzUlh2VHg0cw?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナカード不所持に手数料 生活保護医療で論点に - 山陰中央新報デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUVVLVTIyT3VKWnh4M3VoUGR1R1dYYXRXVERydUQ0THJEbUNLeG9YVDdROHYwRWZmdWRDaHp0emE5d2JDb3hVdGVkYWlPQURLVTYyMlFwTUxEVk0?oc=5",
-      "pub_date": "2026-12-10T04:00:00+09:00",
-      "source": "山陰中央新報デジタル",
-      "description": "厚生労働省は９日、生活保護費のうち医療費に関する有識者検討会で、受給者がマイナンバーカードを持たずに医療機関を受診した際に手数料を徴収する案を「論点」として示した。",
-      "_glink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUVVLVTIyT3VKWnh4M3VoUGR1R1dYYXRXVERydUQ0THJEbUNLeG9YVDdROHYwRWZmdWRDaHp0emE5d2JDb3hVdGVkYWlPQURLVTYyMlFwTUxEVk0?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUVVLVTIyT3VKWnh4M3VoUGR1R1dYYXRXVERydUQ0THJEbUNLeG9YVDdROHYwRWZmdWRDaHp0emE5d2JDb3hVdGVkYWlPQURLVTYyMlFwTUxEVk0?oc=5",
       "category": "一般",
       "topic": "insurance"
     }
