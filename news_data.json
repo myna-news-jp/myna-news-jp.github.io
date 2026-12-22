@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-22T03:40:51+09:00",
+  "updated": "2026-12-22T14:46:07+09:00",
   "articles": [
+    {
+      "title": "第226回社会保障審議会医療保険部会（ペーパーレス）の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78239.html",
+      "pub_date": "2026-12-22T14:00:00+09:00",
+      "source": "厚生労働省",
+      "description": "厚生労働省が2026年6月18日の社会保障審議会医療保険部会に出した資料によると、スマートフォンのマイナ保険証に対応した医療機関・薬局は、6月7日現在で12万5047施設です。スマホにマイナンバーカードを入れた件数も、約800万件に増えました。",
+      "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
+      "category": "統計",
+      "topic": "insurance"
+    },
     {
       "title": "マイナカード関連業務停止、いわき市システム障害（福島民友新聞） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mNlJrVDgxMnBIUXJlMmdxeTgydTJtcFpSR1VEX2p1Z2RXYnBWUHpRUDV2X1J0NkotQWI2SlN5THJaX3JzNzFJcGpnc2txR1VyY25iVHZWWjNjWmd5Zmd1YmVMWnpja25ZWDB3LW04NlBlOERUVDFZWk1iU1U3RWs?oc=5",
@@ -66,6 +76,17 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
       "category": "一般",
       "topic": "insurance"
+    },
+    {
+      "title": "現在公開中のオンライン申請一覧 - 近江八幡市",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
+      "pub_date": "2026-12-19T17:00:00+09:00",
+      "source": "近江八幡市",
+      "description": "",
+      "_glink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
+      "category": "一般",
+      "topic": "mynumber"
     },
     {
       "title": "スマホのマイナンバーカード、2026年10月1日時点の保有は「1007万765枚」。1年前の338万834枚から約3倍に - LIMO | くらしとお金の経済メディア",
@@ -5434,27 +5455,6 @@
       "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uM0NTdnh2bldlSncxUExUWVhJemRDZWd4eXdQY2tYN2hIallVcW5yLUxCb0NLaG03Y2JqX3UzQk12WWU3dFNyQTlvbXZ5RVdTcThRWXdCNVpzWmRLVHJHOWVwbEM0REtaY2M1VEZfS0F4a0NpOE9rWE9lRXBMQkE?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uM0NTdnh2bldlSncxUExUWVhJemRDZWd4eXdQY2tYN2hIallVcW5yLUxCb0NLaG03Y2JqX3UzQk12WWU3dFNyQTlvbXZ5RVdTcThRWXdCNVpzWmRLVHJHOWVwbEM0REtaY2M1VEZfS0F4a0NpOE9rWE9lRXBMQkE?oc=5",
       "category": "政治",
-      "topic": "mynumber"
-    },
-    {
-      "title": "デジタル庁設立5年 ～デジタルで変わる、一人ひとりの暮らし～ - デジタル庁",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNVFZSzlma0lhSWxmZ0NsZEFtVkVfckR6dDdCb0tyYldJZUZJc0Nkd3VwSGp6YXI4VVFEa2FhS2FTZ1MzcXhNMUVXbTgybVBZZEhFZDBPcUJaZw?oc=5",
-      "pub_date": "2026-09-01T09:59:46+09:00",
-      "source": "デジタル庁",
-      "description": "※本稿は、JBpress Innovation Review主催の「行政イノベーションフォーラム」における「基調講演：人口減少時代における行政DX／デジタル庁デジタル監 三角育生氏」（2026年3月に配信）を基に制作しています。 社会環境の変化を受け「ガバメントAI」基盤の構築 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNVFZSzlma0lhSWxmZ0NsZEFtVkVfckR6dDdCb0tyYldJZUZJc0Nkd3VwSGp6YXI4VVFEa2FhS2FTZ1MzcXhNMUVXbTgybVBZZEhFZDBPcUJaZw?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNVFZSzlma0lhSWxmZ0NsZEFtVkVfckR6dDdCb0tyYldJZUZJc0Nkd3VwSGp6YXI4VVFEa2FhS2FTZ1MzcXhNMUVXbTgybVBZZEhFZDBPcUJaZw?oc=5",
-      "category": "一般",
-      "topic": "mynumber"
-    },
-    {
-      "title": "「先進企業に学ぶ！マイナンバーカード友の会ミートアップ！！」を開催しました",
-      "link": "https://www.digital.go.jp/news/0f95a36a-87fe-4e04-b232-f1960f63ea96",
-      "pub_date": "2026-09-01T09:57:10+09:00",
-      "source": "デジタル庁",
-      "description": "",
-      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-      "category": "一般",
       "topic": "mynumber"
     }
   ]

@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-22T03:40:51+09:00",
+  "updated": "2026-12-22T14:46:07+09:00",
   "articles": [
+    {
+      "title": "第226回社会保障審議会医療保険部会（ペーパーレス）の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78239.html",
+      "pub_date": "2026-12-22T14:00:00+09:00",
+      "source": "厚生労働省",
+      "description": "厚生労働省が2026年6月18日の社会保障審議会医療保険部会に出した資料によると、スマートフォンのマイナ保険証に対応した医療機関・薬局は、6月7日現在で12万5047施設です。スマホにマイナンバーカードを入れた件数も、約800万件に増えました。",
+      "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
+      "category": "統計",
+      "topic": "insurance"
+    },
     {
       "title": "マイナカード関連業務停止、いわき市システム障害（福島民友新聞） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mNlJrVDgxMnBIUXJlMmdxeTgydTJtcFpSR1VEX2p1Z2RXYnBWUHpRUDV2X1J0NkotQWI2SlN5THJaX3JzNzFJcGpnc2txR1VyY25iVHZWWjNjWmd5Zmd1YmVMWnpja25ZWDB3LW04NlBlOERUVDFZWk1iU1U3RWs?oc=5",
@@ -66,6 +76,17 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
       "category": "一般",
       "topic": "insurance"
+    },
+    {
+      "title": "現在公開中のオンライン申請一覧 - 近江八幡市",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
+      "pub_date": "2026-12-19T17:00:00+09:00",
+      "source": "近江八幡市",
+      "description": "",
+      "_glink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
+      "category": "一般",
+      "topic": "mynumber"
     },
     {
       "title": "スマホのマイナンバーカード、2026年10月1日時点の保有は「1007万765枚」。1年前の338万834枚から約3倍に - LIMO | くらしとお金の経済メディア",
@@ -518,28 +539,6 @@
       "description": "介護保険は、診察や手術などの治療が目的の中心となる健康保険とは違い、介護サポートや生活支援を目的としています。原則40歳以上の男女が対象で、介護事業者や医療機関、市町村などが連携して介護を必要としている人や家族を支える仕組みです。",
       "_glink": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm5FWUp5Zm45bWZFb01rUUhkWmxYeTlQMVpjREpOSTRWb29RYzRwS1JBZW5DUVlOOXZuV3VIVS12MmR5X1JfQmc4WGhyczJqLXhlTEFSaXpuLWFUTjhnWjdqY2FWTzRYSFVHb3kzNGtjdEJ1Tk14dkpMeVhHd3NYODdySEtNb1VRT3R30gGQAUFVX3lxTE96MHpSUUc1Wmo4ZnozLThoWm1BYVc4dnVwNWRuMFFsZFBsekxxQXZkemZ1a1JMdW9GYV9uWHpDcFFDSWY3NWhBS0paZkNaZmlWYUNZWnhQQVZtOTZFODBOeWlBc3F5R2Q2RUFnZGtOZnNRek9hWWhwcnVMS0VXWDFUdU1mLWcxaHJxZUx3NV9rbg?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm5FWUp5Zm45bWZFb01rUUhkWmxYeTlQMVpjREpOSTRWb29RYzRwS1JBZW5DUVlOOXZuV3VIVS12MmR5X1JfQmc4WGhyczJqLXhlTEFSaXpuLWFUTjhnWjdqY2FWTzRYSFVHb3kzNGtjdEJ1Tk14dkpMeVhHd3NYODdySEtNb1VRT3R30gGQAUFVX3lxTE96MHpSUUc1Wmo4ZnozLThoWm1BYVc4dnVwNWRuMFFsZFBsekxxQXZkemZ1a1JMdW9GYV9uWHpDcFFDSWY3NWhBS0paZkNaZmlWYUNZWnhQQVZtOTZFODBOeWlBc3F5R2Q2RUFnZGtOZnNRek9hWWhwcnVMS0VXWDFUdU1mLWcxaHJxZUx3NV9rbg?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナ保険証をなくしたら、電話1本で24時間365日いつでも止められる。作り直したカードが届くまで何日、費用はいくら？ - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLc25LdU82OTZLeGxFY0NZbmJkZ0dSMzROQkptQ1ozbERoTm5UV2dhbFgwNmNkbjhuRHVfb01FbFQyZjI1VWxVOTdoQmszSjZjWDI4b0JzaVp2Mlc2Wk9nZWx0NjMtQ1lwZU81QzJGOHN2OTdRWnJDYVlyNEo1Q0k?oc=5",
-      "pub_date": "2026-12-10T17:48:00+09:00",
-      "source": "Yahoo!ニュース",
-      "description": "帰省先でマイナ保険証をなくしたとき、夜中でもすぐに止められることを知っていますか。マイナ保険証として使っているマイナンバーカードをなくしたとき、電話で一時利用停止を頼める受付時間は「24時間365日」です。年末年始の帰省や旅行で外出が増える12月から1月も、夜間や休日を問わず止められます。",
-      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLc25LdU82OTZLeGxFY0NZbmJkZ0dSMzROQkptQ1ozbERoTm5UV2dhbFgwNmNkbjhuRHVfb01FbFQyZjI1VWxVOTdoQmszSjZjWDI4b0JzaVp2Mlc2Wk9nZWx0NjMtQ1lwZU81QzJGOHN2OTdRWnJDYVlyNEo1Q0k?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLc25LdU82OTZLeGxFY0NZbmJkZ0dSMzROQkptQ1ozbERoTm5UV2dhbFgwNmNkbjhuRHVfb01FbFQyZjI1VWxVOTdoQmszSjZjWDI4b0JzaVp2Mlc2Wk9nZWx0NjMtQ1lwZU81QzJGOHN2OTdRWnJDYVlyNEo1Q0k?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "【マイナ保険証をなくしたら】12月〜1月の帰省先でも電話で止められ、受付は「24時間365日」。再交付は特急発行で2000円 - LIMO | くらしとお金の経済メディア",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBheHRkd1A2ekhVamkwdm1pZWV2a3hSLWJsbVMzN2dSb2g1NXNqNEMzVDlVTW5yS3NjVjJjWFhCTEFDS3RSbTlhbHM5dk8?oc=5",
-      "pub_date": "2026-12-10T17:48:00+09:00",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "description": "帰省先でマイナ保険証をなくしたとき、夜中でもすぐに止められることを知っていますか。マイナ保険証として使っているマイナンバーカードをなくしたとき、電話で一時利用停止を頼める受付時間は「24時間365日」です。年末年始の帰省や旅行で外出が増える12月から1月も、夜間や休日を問わず止められます。",
-      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBheHRkd1A2ekhVamkwdm1pZWV2a3hSLWJsbVMzN2dSb2g1NXNqNEMzVDlVTW5yS3NjVjJjWFhCTEFDS3RSbTlhbHM5dk8?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBheHRkd1A2ekhVamkwdm1pZWV2a3hSLWJsbVMzN2dSb2g1NXNqNEMzVDlVTW5yS3NjVjJjWFhCTEFDS3RSbTlhbHM5dk8?oc=5",
       "category": "一般",
       "topic": "insurance"
     }
