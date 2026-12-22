@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:46:07+09:00",
+  "updated": "2026-12-23T01:31:27+09:00",
   "articles": [
     {
       "title": "第226回社会保障審議会医療保険部会（ペーパーレス）の開催について",
@@ -10,6 +10,17 @@
       "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
       "category": "統計",
       "topic": "insurance"
+    },
+    {
+      "title": "マイナポータル、不正アクセスで一部停止 転居や法人設立手続きに影響 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWdQaXhDZTd6dlpQM21QSk5lekdJT0YtNm1iSFB3QWVHX0RnaHcwd2tRYVNoTVNEVzdMdkZVRmN1MVlFTU90WXI2dmlwRlY5V0VEVHUtdjRuSC1hSVdmbENkMDhlMTROYlhjbA?oc=5",
+      "pub_date": "2026-12-22T12:42:58+09:00",
+      "source": "日本経済新聞",
+      "description": "古川俊治デジタル相は22日、マイナンバーカードを使った行政手続きサイト「マイナポータル」が不正アクセスを受けて一部の機能が停止していると発表した。転入・転出の申請や公金受取口座の登録、法人設立手続きなどが利用できなくなっている。古川氏は個人情報の漏洩に関しては調査中だと説明した。",
+      "_glink": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWdQaXhDZTd6dlpQM21QSk5lekdJT0YtNm1iSFB3QWVHX0RnaHcwd2tRYVNoTVNEVzdMdkZVRmN1MVlFTU90WXI2dmlwRlY5V0VEVHUtdjRuSC1hSVdmbENkMDhlMTROYlhjbA?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWdQaXhDZTd6dlpQM21QSk5lekdJT0YtNm1iSFB3QWVHX0RnaHcwd2tRYVNoTVNEVzdMdkZVRmN1MVlFTU90WXI2dmlwRlY5V0VEVHUtdjRuSC1hSVdmbENkMDhlMTROYlhjbA?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
     },
     {
       "title": "マイナカード関連業務停止、いわき市システム障害（福島民友新聞） - Yahoo!ニュース",
@@ -528,17 +539,6 @@
       "description": "介護保険は、診察や手術などの治療が目的の中心となる健康保険とは違い、介護サポートや生活支援を目的としています。原則40歳以上の男女が対象で、介護事業者や医療機関、市町村などが連携して介護を必要としている人や家族を支える仕組みです。",
       "_glink": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMYVJPbG9mQUVOWTZpcC1HWnV5UXdCNTU2LVdpVS01SjZJb3ZLV3V4M2FLWWNPbEtMbHJfZEhfaGhVMzFEaDRXNWRQOWNsWHBmTWNweHdmcjRQczNQTHhtd05SdXZuMldmSUg2MHlZdHIzT0hSZ3VHaA?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMYVJPbG9mQUVOWTZpcC1HWnV5UXdCNTU2LVdpVS01SjZJb3ZLV3V4M2FLWWNPbEtMbHJfZEhfaGhVMzFEaDRXNWRQOWNsWHBmTWNweHdmcjRQczNQTHhtd05SdXZuMldmSUg2MHlZdHIzT0hSZ3VHaA?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "第41回：介護保険証とマイナンバーカードの一体化が進む中、高齢者施設に残る「管理不可」という問題。どうすれば正解？ - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm5FWUp5Zm45bWZFb01rUUhkWmxYeTlQMVpjREpOSTRWb29RYzRwS1JBZW5DUVlOOXZuV3VIVS12MmR5X1JfQmc4WGhyczJqLXhlTEFSaXpuLWFUTjhnWjdqY2FWTzRYSFVHb3kzNGtjdEJ1Tk14dkpMeVhHd3NYODdySEtNb1VRT3R30gGQAUFVX3lxTE96MHpSUUc1Wmo4ZnozLThoWm1BYVc4dnVwNWRuMFFsZFBsekxxQXZkemZ1a1JMdW9GYV9uWHpDcFFDSWY3NWhBS0paZkNaZmlWYUNZWnhQQVZtOTZFODBOeWlBc3F5R2Q2RUFnZGtOZnNRek9hWWhwcnVMS0VXWDFUdU1mLWcxaHJxZUx3NV9rbg?oc=5",
-      "pub_date": "2026-12-11T08:00:00+09:00",
-      "source": "ｄメニューニュース",
-      "description": "介護保険は、診察や手術などの治療が目的の中心となる健康保険とは違い、介護サポートや生活支援を目的としています。原則40歳以上の男女が対象で、介護事業者や医療機関、市町村などが連携して介護を必要としている人や家族を支える仕組みです。",
-      "_glink": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm5FWUp5Zm45bWZFb01rUUhkWmxYeTlQMVpjREpOSTRWb29RYzRwS1JBZW5DUVlOOXZuV3VIVS12MmR5X1JfQmc4WGhyczJqLXhlTEFSaXpuLWFUTjhnWjdqY2FWTzRYSFVHb3kzNGtjdEJ1Tk14dkpMeVhHd3NYODdySEtNb1VRT3R30gGQAUFVX3lxTE96MHpSUUc1Wmo4ZnozLThoWm1BYVc4dnVwNWRuMFFsZFBsekxxQXZkemZ1a1JMdW9GYV9uWHpDcFFDSWY3NWhBS0paZkNaZmlWYUNZWnhQQVZtOTZFODBOeWlBc3F5R2Q2RUFnZGtOZnNRek9hWWhwcnVMS0VXWDFUdU1mLWcxaHJxZUx3NV9rbg?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm5FWUp5Zm45bWZFb01rUUhkWmxYeTlQMVpjREpOSTRWb29RYzRwS1JBZW5DUVlOOXZuV3VIVS12MmR5X1JfQmc4WGhyczJqLXhlTEFSaXpuLWFUTjhnWjdqY2FWTzRYSFVHb3kzNGtjdEJ1Tk14dkpMeVhHd3NYODdySEtNb1VRT3R30gGQAUFVX3lxTE96MHpSUUc1Wmo4ZnozLThoWm1BYVc4dnVwNWRuMFFsZFBsekxxQXZkemZ1a1JMdW9GYV9uWHpDcFFDSWY3NWhBS0paZkNaZmlWYUNZWnhQQVZtOTZFODBOeWlBc3F5R2Q2RUFnZGtOZnNRek9hWWhwcnVMS0VXWDFUdU1mLWcxaHJxZUx3NV9rbg?oc=5",
       "category": "一般",
       "topic": "insurance"
     }

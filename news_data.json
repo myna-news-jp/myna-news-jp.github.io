@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:46:07+09:00",
+  "updated": "2026-12-23T01:31:27+09:00",
   "articles": [
     {
       "title": "第226回社会保障審議会医療保険部会（ペーパーレス）の開催について",
@@ -10,6 +10,17 @@
       "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
       "category": "統計",
       "topic": "insurance"
+    },
+    {
+      "title": "マイナポータル、不正アクセスで一部停止 転居や法人設立手続きに影響 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWdQaXhDZTd6dlpQM21QSk5lekdJT0YtNm1iSFB3QWVHX0RnaHcwd2tRYVNoTVNEVzdMdkZVRmN1MVlFTU90WXI2dmlwRlY5V0VEVHUtdjRuSC1hSVdmbENkMDhlMTROYlhjbA?oc=5",
+      "pub_date": "2026-12-22T12:42:58+09:00",
+      "source": "日本経済新聞",
+      "description": "古川俊治デジタル相は22日、マイナンバーカードを使った行政手続きサイト「マイナポータル」が不正アクセスを受けて一部の機能が停止していると発表した。転入・転出の申請や公金受取口座の登録、法人設立手続きなどが利用できなくなっている。古川氏は個人情報の漏洩に関しては調査中だと説明した。",
+      "_glink": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWdQaXhDZTd6dlpQM21QSk5lekdJT0YtNm1iSFB3QWVHX0RnaHcwd2tRYVNoTVNEVzdMdkZVRmN1MVlFTU90WXI2dmlwRlY5V0VEVHUtdjRuSC1hSVdmbENkMDhlMTROYlhjbA?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWdQaXhDZTd6dlpQM21QSk5lekdJT0YtNm1iSFB3QWVHX0RnaHcwd2tRYVNoTVNEVzdMdkZVRmN1MVlFTU90WXI2dmlwRlY5V0VEVHUtdjRuSC1hSVdmbENkMDhlMTROYlhjbA?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
     },
     {
       "title": "マイナカード関連業務停止、いわき市システム障害（福島民友新聞） - Yahoo!ニュース",
@@ -804,6 +815,17 @@
       "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11R0JoWlVpRFJpQ2hnRWhnMG5qMGpwd0hRUkVRVW9PeURucDZKZGpIU1hIcXo0QVEyT2hKSFhqcW1TUjRpNm1DSUo0X2o?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11R0JoWlVpRFJpQ2hnRWhnMG5qMGpwd0hRUkVRVW9PeURucDZKZGpIU1hIcXo0QVEyT2hKSFhqcW1TUjRpNm1DSUo0X2o?oc=5",
       "category": "統計",
+      "topic": "insurance"
+    },
+    {
+      "title": "マイナンバーカードの健康保険証一体化について - 藤井寺市",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUJjclhtSmJVbFlJQnpIamZhMjdaNzFjOXR4WXhxMjhIT1ZBajNuVHlVRi1MNEhSZF9JenpJQ3lLYXdPRnlSSUh4S212dVhvRXZhQl9meWtyQXIwY2JTbXpfMXkzVkJHWkhZUjFYUlFRbUVocl9jRlNpLVp0clBNalpDaHVlSUp1XzNLMW9QT0RfQ2ZvdVZZOG5uTFF6R083ZUpqUFVIVQ?oc=5",
+      "pub_date": "2026-12-08T17:00:00+09:00",
+      "source": "藤井寺市",
+      "description": "介護保険は、診察や手術などの治療が目的の中心となる健康保険とは違い、介護サポートや生活支援を目的としています。原則40歳以上の男女が対象で、介護事業者や医療機関、市町村などが連携して介護を必要としている人や家族を支える仕組みです。",
+      "_glink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUJjclhtSmJVbFlJQnpIamZhMjdaNzFjOXR4WXhxMjhIT1ZBajNuVHlVRi1MNEhSZF9JenpJQ3lLYXdPRnlSSUh4S212dVhvRXZhQl9meWtyQXIwY2JTbXpfMXkzVkJHWkhZUjFYUlFRbUVocl9jRlNpLVp0clBNalpDaHVlSUp1XzNLMW9QT0RfQ2ZvdVZZOG5uTFF6R083ZUpqUFVIVQ?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZUJjclhtSmJVbFlJQnpIamZhMjdaNzFjOXR4WXhxMjhIT1ZBajNuVHlVRi1MNEhSZF9JenpJQ3lLYXdPRnlSSUh4S212dVhvRXZhQl9meWtyQXIwY2JTbXpfMXkzVkJHWkhZUjFYUlFRbUVocl9jRlNpLVp0clBNalpDaHVlSUp1XzNLMW9QT0RfQ2ZvdVZZOG5uTFF6R083ZUpqUFVIVQ?oc=5",
+      "category": "一般",
       "topic": "insurance"
     },
     {
@@ -5435,27 +5457,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2FIU2FxVTJhZ2lBOElWVXdUNFczRVBOdHlqWnBKMy1mcUE1X0RwYy1tSTYzWENITEpQS0Zqcnh1NExKSlZUZTR1c0hJc3FWdHJQdnRZVU0wYlcyS3NuazkwdjhpUkhGdG01Q0xLOE1mOGdNeDYySWd2UlNtdmVOT2djUnBCYWM?oc=5",
       "category": "統計",
       "topic": "insurance"
-    },
-    {
-      "title": "第214回社会保障審議会医療保険部会（ペーパーレス）の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_75881.html",
-      "pub_date": "2026-09-01T14:00:00+09:00",
-      "source": "厚生労働省",
-      "description": "厚生労働省は6月18日、マイナ保険証の受付に使う「第2世代（次期）顔認証付きカードリーダー」の販売が2026年度から順次始まったことを、社会保障審議会医療保険部会の資料で明らかにした。最大の特徴は、本体だけでスマートフォンのマイナ保険証を ...",
-      "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "デジタル庁、発足5年 その成果とは マイナンバーカードの普及に貢献 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uM0NTdnh2bldlSncxUExUWVhJemRDZWd4eXdQY2tYN2hIallVcW5yLUxCb0NLaG03Y2JqX3UzQk12WWU3dFNyQTlvbXZ5RVdTcThRWXdCNVpzWmRLVHJHOWVwbEM0REtaY2M1VEZfS0F4a0NpOE9rWE9lRXBMQkE?oc=5",
-      "pub_date": "2026-09-01T11:20:00+09:00",
-      "source": "Yahoo!ニュース",
-      "description": "松本尚デジタル大臣は13日の記者会見で、16日開始の確定申告について、iPhoneのマイナンバーカードだけで完了できるようになったことを案内した。あわせて、デジタル庁のGSS（Government Solution Service）班が人事院総裁賞を受賞したことを紹介した。 iPhoneだけ ...",
-      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uM0NTdnh2bldlSncxUExUWVhJemRDZWd4eXdQY2tYN2hIallVcW5yLUxCb0NLaG03Y2JqX3UzQk12WWU3dFNyQTlvbXZ5RVdTcThRWXdCNVpzWmRLVHJHOWVwbEM0REtaY2M1VEZfS0F4a0NpOE9rWE9lRXBMQkE?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uM0NTdnh2bldlSncxUExUWVhJemRDZWd4eXdQY2tYN2hIallVcW5yLUxCb0NLaG03Y2JqX3UzQk12WWU3dFNyQTlvbXZ5RVdTcThRWXdCNVpzWmRLVHJHOWVwbEM0REtaY2M1VEZfS0F4a0NpOE9rWE9lRXBMQkE?oc=5",
-      "category": "政治",
-      "topic": "mynumber"
     }
   ]
 }
