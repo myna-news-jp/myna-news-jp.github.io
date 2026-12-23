@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-23T01:31:27+09:00",
+  "updated": "2026-12-23T13:59:32+09:00",
   "articles": [
+    {
+      "title": "「マイナポータル」に不正アクセス、転出届やパスポート申請などのサービス停止…復旧のめど立たず（読売新聞オンライン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscklpZzByelMyU2VMQ1hVWlZYQ0l3eW5PRVVnOXo3T2QzQU1nZDNWTnVDVmpVR3FVLVJlT2NRNjFzSzFCTGhsWlp2WnhPWjVnM1V6TGEwRXRzNTNjMFktUnZRLVFGV3lSbXZkX05vSi1kcUVKM0tsZFVPcDhDeWc?oc=5",
+      "pub_date": "2026-12-22T20:36:19+09:00",
+      "source": "Yahoo!ニュース",
+      "description": "【読売新聞】　古川デジタル相は２２日の閣議後記者会見で、マイナンバーカードを使った行政手続きサイト「マイナポータル」が不正アクセスを受け、自治体への申請や登録など一部サービスを停止していると明らかにした。個人情報の流出の有無や影響範 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscklpZzByelMyU2VMQ1hVWlZYQ0l3eW5PRVVnOXo3T2QzQU1nZDNWTnVDVmpVR3FVLVJlT2NRNjFzSzFCTGhsWlp2WnhPWjVnM1V6TGEwRXRzNTNjMFktUnZRLVFGV3lSbXZkX05vSi1kcUVKM0tsZFVPcDhDeWc?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscklpZzByelMyU2VMQ1hVWlZYQ0l3eW5PRVVnOXo3T2QzQU1nZDNWTnVDVmpVR3FVLVJlT2NRNjFzSzFCTGhsWlp2WnhPWjVnM1V6TGEwRXRzNTNjMFktUnZRLVFGV3lSbXZkX05vSi1kcUVKM0tsZFVPcDhDeWc?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
     {
       "title": "第226回社会保障審議会医療保険部会（ペーパーレス）の開催について",
       "link": "https://www.mhlw.go.jp/stf/newpage_78239.html",
@@ -530,17 +541,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HYmFaMDBxVmZ2YjFfTmVvejFvRmhxSkszcFVWd2xpcVNOWnhRUVFsZFVrQk01c3FkUEVEUFJVTlJHOWdqVDRRcjdYQmw?oc=5",
       "category": "統計",
       "topic": "mynumber"
-    },
-    {
-      "title": "介護保険証とマイナンバーカードの一体化が進む中、高齢者施設に残る「管理不可」という問題。どうすれば正解？ - INTERNET Watch",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMYVJPbG9mQUVOWTZpcC1HWnV5UXdCNTU2LVdpVS01SjZJb3ZLV3V4M2FLWWNPbEtMbHJfZEhfaGhVMzFEaDRXNWRQOWNsWHBmTWNweHdmcjRQczNQTHhtd05SdXZuMldmSUg2MHlZdHIzT0hSZ3VHaA?oc=5",
-      "pub_date": "2026-12-11T08:00:00+09:00",
-      "source": "INTERNET Watch",
-      "description": "介護保険は、診察や手術などの治療が目的の中心となる健康保険とは違い、介護サポートや生活支援を目的としています。原則40歳以上の男女が対象で、介護事業者や医療機関、市町村などが連携して介護を必要としている人や家族を支える仕組みです。",
-      "_glink": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMYVJPbG9mQUVOWTZpcC1HWnV5UXdCNTU2LVdpVS01SjZJb3ZLV3V4M2FLWWNPbEtMbHJfZEhfaGhVMzFEaDRXNWRQOWNsWHBmTWNweHdmcjRQczNQTHhtd05SdXZuMldmSUg2MHlZdHIzT0hSZ3VHaA?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMYVJPbG9mQUVOWTZpcC1HWnV5UXdCNTU2LVdpVS01SjZJb3ZLV3V4M2FLWWNPbEtMbHJfZEhfaGhVMzFEaDRXNWRQOWNsWHBmTWNweHdmcjRQczNQTHhtd05SdXZuMldmSUg2MHlZdHIzT0hSZ3VHaA?oc=5",
-      "category": "一般",
-      "topic": "insurance"
     }
   ],
   "total": 500
