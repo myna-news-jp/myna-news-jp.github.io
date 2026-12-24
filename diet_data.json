@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T14:05:55+09:00",
-  "total_exchanges": 262,
-  "total_questions": 226,
-  "total_answers": 118,
+  "updated": "2026-12-25T01:11:12+09:00",
+  "total_exchanges": 263,
+  "total_questions": 227,
+  "total_answers": 119,
   "exchanges": [
     {
       "issueID": "122204260X00520261111",
@@ -89,6 +89,83 @@
           "excerpt": "○古川国務大臣 マイナンバーカードは、安全、確実で便利な本人確認手段として様々なシーンで利用することができます。 具体的には、確定申告、パスポート、引っ越しなど、様々な行政手続をオンラインで行えるほか、健康保険証、運転免許証、図書館カードなどとして、マイナンバーカード一枚で様々な行政サービスを受けることもでき、さらには、銀行、証券、通信など、",
           "speechURL": "https://kokkai.ndl.go.jp/txt/122205367X00320261106/81",
           "speechOrder": 81
+        }
+      ],
+      "ai_title": ""
+    },
+    {
+      "issueID": "122204376X00620261030",
+      "session": 222,
+      "nameOfHouse": "衆議院",
+      "nameOfMeeting": "財務金融委員会",
+      "issue": "第6号",
+      "imageKind": "会議録",
+      "date": "2026-10-30",
+      "question": {
+        "speechID": "122204376X00620261030_117",
+        "issueID": "122204376X00620261030",
+        "session": 222,
+        "nameOfHouse": "衆議院",
+        "nameOfMeeting": "財務金融委員会",
+        "issue": "第6号",
+        "imageKind": "会議録",
+        "date": "2026-10-30",
+        "speaker": "近藤雅彦",
+        "speakerGroup": "国民民主党・無所属クラブ",
+        "speakerPosition": "",
+        "speakerRole": "",
+        "is_minister": false,
+        "excerpt": "○近藤（雅）委員 現状の制度上の課題ですとか、何よりもこのカード自体の安全性確保という課題も、御指摘もこの委員会でもあるところですので、そういった課題というのは十分に認識をいたしました。 マイナ保険証、私自身も使っておりますけれども、これ一枚で医療機関を受診できるという状況になりますと非常に便利だと思います。特に御高齢の皆様ですとか、将来的に、",
+        "speechURL": "https://kokkai.ndl.go.jp/txt/122204376X00620261030/117",
+        "speechOrder": 117
+      },
+      "answers": [],
+      "ai_title": ""
+    },
+    {
+      "issueID": "122204376X00620261030",
+      "session": 222,
+      "nameOfHouse": "衆議院",
+      "nameOfMeeting": "財務金融委員会",
+      "issue": "第6号",
+      "imageKind": "会議録",
+      "date": "2026-10-30",
+      "question": {
+        "speechID": "122204376X00620261030_115",
+        "issueID": "122204376X00620261030",
+        "session": 222,
+        "nameOfHouse": "衆議院",
+        "nameOfMeeting": "財務金融委員会",
+        "issue": "第6号",
+        "imageKind": "会議録",
+        "date": "2026-10-30",
+        "speaker": "近藤雅彦",
+        "speakerGroup": "国民民主党・無所属クラブ",
+        "speakerPosition": "",
+        "speakerRole": "",
+        "is_minister": false,
+        "excerpt": "○近藤（雅）委員 ありがとうございます。 私自身も、キャッシュレス決済を実際に使ってみますと、非常に便利だと感じております。マイナポイントに限らず、既存のデジタル基盤や民間の決済インフラをうまく活用することで、国民の皆さんの利便性を高めながら、給付の迅速化、行政のコスト削減、この可能性もあると思います。今回は、今検討されていないということですけれども、",
+        "speechURL": "https://kokkai.ndl.go.jp/txt/122204376X00620261030/115",
+        "speechOrder": 115
+      },
+      "answers": [
+        {
+          "speechID": "122204376X00620261030_116",
+          "issueID": "122204376X00620261030",
+          "session": 222,
+          "nameOfHouse": "衆議院",
+          "nameOfMeeting": "財務金融委員会",
+          "issue": "第6号",
+          "imageKind": "会議録",
+          "date": "2026-10-30",
+          "speaker": "岡部史哉",
+          "speakerGroup": "",
+          "speakerPosition": "厚生労働省大臣官房サイバーセキュリティ・情報化審議官",
+          "speakerRole": "",
+          "is_minister": true,
+          "excerpt": "○岡部政府参考人 お答えいたします。 マイナンバーカードを被保険者証として用いるマイナ保険証は、確実な本人確認と被保険者資格の確認を目的としたものでございます。 委員御提案のマイナ保険証に決済機能を加えることにつきましては、そもそもマイナンバーカード自体に決済機能がついていないことに加えまして、",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/122204376X00620261030/116",
+          "speechOrder": 116
         }
       ],
       "ai_title": ""
@@ -7116,35 +7193,6 @@
           "speechOrder": 235
         }
       ],
-      "ai_title": ""
-    },
-    {
-      "issueID": "121704260X01020250416",
-      "session": 217,
-      "nameOfHouse": "衆議院",
-      "nameOfMeeting": "厚生労働委員会",
-      "issue": "第10号",
-      "imageKind": "会議録",
-      "date": "2025-04-16",
-      "question": {
-        "speechID": "121704260X01020250416_227",
-        "issueID": "121704260X01020250416",
-        "session": 217,
-        "nameOfHouse": "衆議院",
-        "nameOfMeeting": "厚生労働委員会",
-        "issue": "第10号",
-        "imageKind": "会議録",
-        "date": "2025-04-16",
-        "speaker": "鹿沼均",
-        "speakerGroup": "",
-        "speakerPosition": "厚生労働省保険局長",
-        "speakerRole": "",
-        "is_minister": false,
-        "excerpt": "○鹿沼政府参考人 先生御指摘のとおり、マイナ保険証は、まさに確実かつ電子的な本人確認の下、本人の健康医療情報を活用した適切な医療の提供に大きく寄与するものだと考えております。そのメリットが早期に享受されるよう、マイナ保険証を基本とする仕組みに移行したところでございます。 一方で、これも先生御指摘いただきましたが、利用率については、",
-        "speechURL": "https://kokkai.ndl.go.jp/txt/121704260X01020250416/227",
-        "speechOrder": 227
-      },
-      "answers": [],
       "ai_title": ""
     },
     {
