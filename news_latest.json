@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-25T01:11:06+09:00",
+  "updated": "2026-12-25T13:53:08+09:00",
   "articles": [
+    {
+      "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+      "link": "https://www.digital.go.jp/press/20261225_01",
+      "pub_date": "2026-12-25T13:47:03+09:00",
+      "source": "デジタル庁",
+      "description": "デジタル庁は2026年12月22日、マイナポータル関連システムへの不正アクセスを公表。自治体への電子申請や法人設立等ワンストップサービスを停止し、引越し、児童手当、パスポート、公金受取口座の手続きに影響が出ています。公式会見と自治体の案内をもとに経緯 ...",
+      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "子ども医療費受給者証のオンライン資格確認証について - 金武町",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
+      "pub_date": "2026-12-25T11:55:18+09:00",
+      "source": "金武町",
+      "description": "デジタル庁は12月11日、医療費助成のオンライン資格確認に関するデータを更新しました。紙の受給者証なしで資格を確認できるかは、自治体と受診先の対応で変わります。 受診前に助成制度と自治体、医療機関の対応を確認 子どもの医療費助成などで受診す ...",
+      "_glink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
+      "category": "一般",
+      "topic": "insurance"
+    },
     {
       "title": "【マイナ保険証】1月に転職・就職しても再登録は不要。新しい保険の情報が載るまで届出と登録に各「5日以内」、その間の受診の負担は？（LIMO） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lSTBIS1lLVmlBTmY3b3gzMnRVR29iSTFkTTAyT2NTNWx4Z3I0V2cyYkhwM2t3MU40b0I3d3J2WVJmQ1NMMzlScnhjMmp5WWN2bERoNE9qdE9JUVNMQk9hNkNHdHNUY3AyRWNwWkM0c2xNUk1fUUtmaWFnX0d5M28?oc=5",
@@ -41,6 +62,17 @@
       "description": "社会保険の届出は、従業員の保険加入や保険料の適正な管理に関わるため、事業者は申請手段の変更も含め、滞りなく手続きを進める必要があります。今回の障害に対する代替手段として、日本年金機構はGビズIDを利用し、e-Govを経由して電子申請する方法を案内して ...",
       "_glink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xWGpFSFZ0TGV4V2FLN3NEdnRaT2lWNXY2LWlKYkdXb3VGNTdlZEhiZDhLR3Q4MjU4MTJaRVI3dHhpSlhTcjQwS3hZa3Vzb0NqbzhWdg?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xWGpFSFZ0TGV4V2FLN3NEdnRaT2lWNXY2LWlKYkdXb3VGNTdlZEhiZDhLR3Q4MjU4MTJaRVI3dHhpSlhTcjQwS3hZa3Vzb0NqbzhWdg?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "《マイナポータルに不正アクセス》デジタル庁\"役所へ行かずに済む社会\"のはずが｢手続きは窓口へ｣…年末の大いなる皮肉 - 東洋経済オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56NGJRTTZ2clZubWlBYnpqczQ4XzZndnhuMXpKenc3b05FQ1VrckxzWWszSmtpSTNGdTFIRHJLZEZHMkJpR1FmdnNZXzFLVlpsd19UUDZzX0daYjRaVE40?oc=5",
+      "pub_date": "2026-12-24T11:30:00+09:00",
+      "source": "東洋経済オンライン",
+      "description": "（2ページ目）マイナポータルの一部サービスが不正アクセスで停止し､デジタル庁は急ぐ人に｢役所の窓口へ｣と呼びかけました。しかし､年末年始は窓口も閉まるところが多い時期です。&quot;役所に行かずに済む社会&quot;は､どこへ行ったのでしょうか。",
+      "_glink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56NGJRTTZ2clZubWlBYnpqczQ4XzZndnhuMXpKenc3b05FQ1VrckxzWWszSmtpSTNGdTFIRHJLZEZHMkJpR1FmdnNZXzFLVlpsd19UUDZzX0daYjRaVE40?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56NGJRTTZ2clZubWlBYnpqczQ4XzZndnhuMXpKenc3b05FQ1VrckxzWWszSmtpSTNGdTFIRHJLZEZHMkJpR1FmdnNZXzFLVlpsd19UUDZzX0daYjRaVE40?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -96,6 +128,17 @@
       "description": "【読売新聞】　古川デジタル相は２２日の閣議後記者会見で、マイナンバーカードを使った行政手続きサイト「マイナポータル」が不正アクセスを受け、自治体への申請や登録など一部サービスを停止していると明らかにした。個人情報の流出の有無や影響範 ...",
       "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscklpZzByelMyU2VMQ1hVWlZYQ0l3eW5PRVVnOXo3T2QzQU1nZDNWTnVDVmpVR3FVLVJlT2NRNjFzSzFCTGhsWlp2WnhPWjVnM1V6TGEwRXRzNTNjMFktUnZRLVFGV3lSbXZkX05vSi1kcUVKM0tsZFVPcDhDeWc?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscklpZzByelMyU2VMQ1hVWlZYQ0l3eW5PRVVnOXo3T2QzQU1nZDNWTnVDVmpVR3FVLVJlT2NRNjFzSzFCTGhsWlp2WnhPWjVnM1V6TGEwRXRzNTNjMFktUnZRLVFGV3lSbXZkX05vSi1kcUVKM0tsZFVPcDhDeWc?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "転入・転出・転居などの届け出 - 堺市",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFlQzZ0MXo3cmYyQ0oxSGdhTWpaR3YzQ0NTaVdZWWllYkpwR1lQWXUwSlgxU2h0UXZjd1czTHQ4UnpaQUl6TzI4cHE5aWN3ZlgtZXBoTFQ1R2xFc0FjTER3RnlkWG5OWUQ2YkZpdkZkbm5VWEptNU5EdDlzZkRSbU1B?oc=5",
+      "pub_date": "2026-12-22T17:00:00+09:00",
+      "source": "堺市",
+      "description": "不正アクセスの影響が広まっています。インターネット上で手続きができるマイナポータルが使えなくなったことを受け、郡山市役所では影響が出ています。 【今泉拓磨記者】 「マイナポータルを見てみると、一部の機能を停止しているという案内が出ています。」 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFlQzZ0MXo3cmYyQ0oxSGdhTWpaR3YzQ0NTaVdZWWllYkpwR1lQWXUwSlgxU2h0UXZjd1czTHQ4UnpaQUl6TzI4cHE5aWN3ZlgtZXBoTFQ1R2xFc0FjTER3RnlkWG5OWUQ2YkZpdkZkbm5VWEptNU5EdDlzZkRSbU1B?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFlQzZ0MXo3cmYyQ0oxSGdhTWpaR3YzQ0NTaVdZWWllYkpwR1lQWXUwSlgxU2h0UXZjd1czTHQ4UnpaQUl6TzI4cHE5aWN3ZlgtZXBoTFQ1R2xFc0FjTER3RnlkWG5OWUQ2YkZpdkZkbm5VWEptNU5EdDlzZkRSbU1B?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -498,49 +541,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5haFFBX3ZaR21VSGpFMWdQUldTWDU3MjRSWVBZT0xIZ1RvZUdWSzRjSHczX1Z3VFd0WHhPUHFNYnByTVQzQko1czFqbG1ianBjNjk0V3BzNnEyVU14ejNKTGxR?oc=5",
       "category": "政治",
       "topic": "insurance"
-    },
-    {
-      "title": "【府中市】マイナ保険証の利用率は約7割に 救急でも役立つ「マイナ救急」とは - 選挙ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4Qmdnak5lN1ZNdF80eTR1MFlobkduNVhWOFRmb01oYW5vRzlST3MyZlZTQVRPQktzVnB1SXNjWDZKTWRNbDNFLXlMNlR5MnlIUEtpcU5WTFNoM0RVcngw?oc=5",
-      "pub_date": "2026-12-15T15:22:26+09:00",
-      "source": "選挙ドットコム",
-      "description": "府中市議会議員の渡辺しょうです。従来の健康保険証の有効期限が切れてから、1年が経ちました。病院や薬局の窓口では、マイナ保険証での受付が基本になっています。今回は、厚生労働省と総務省消防庁の資料をもとに、マイナ保険証の利用状況と、救急の現場で始まった「マイナ救急」をご紹介します。",
-      "_glink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4Qmdnak5lN1ZNdF80eTR1MFlobkduNVhWOFRmb01oYW5vRzlST3MyZlZTQVRPQktzVnB1SXNjWDZKTWRNbDNFLXlMNlR5MnlIUEtpcU5WTFNoM0RVcngw?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4Qmdnak5lN1ZNdF80eTR1MFlobkduNVhWOFRmb01oYW5vRzlST3MyZlZTQVRPQktzVnB1SXNjWDZKTWRNbDNFLXlMNlR5MnlIUEtpcU5WTFNoM0RVcngw?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "第225回社会保障審議会医療保険部会（ペーパーレス）の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78038.html",
-      "pub_date": "2026-12-15T14:00:00+09:00",
-      "source": "厚生労働省",
-      "description": "厚労省は部会の資料で、夫婦二人世帯の元被扶養者の2026年度の保険料を、今の特例と見直し案で比べています。前提は、元被扶養者本人の収入は年金収入のみ、配偶者の収入はモデル年金額というものです。 本人の年収が200万円の場合、加入から2年間の保険料は、今の年2.9万円が案では5.3万円になります。",
-      "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
-      "category": "制度変更",
-      "topic": "mynumber"
-    },
-    {
-      "title": "【入院・手術の窓口払い】医療費60万円の月、マイナ保険証などを出すと「18万円」が8万8940円に（70歳未満・年収約370万〜770万円）。医療費100万円ならいくら？ (LIMO) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXU2T1QydGtxN1JIYXhrNUE2R0RWRGUyZnkyV21pRFNBck1OUElLVXZEak9WV3NzUzNjOUxnUl83Q2RDczgwNXFTY19VQjhIQzVRNGtYNFBCcUJnUVY1Y20tMXBvak14dEMwdWFUd2Jwamp2RzZsSFE4dG1NcVE1dUl0QUQxbXZUX1JNblpB?oc=5",
-      "pub_date": "2026-12-14T18:59:00+09:00",
-      "source": "Yahoo!ニュース",
-      "description": "2026年8月診療分からの高額療養費の上限で計算すると、70歳未満で年収約370万〜約770万円の人が1か月に医療費60万円の治療を受けた月、窓口ではまず3割の18万円を払うことになりますが、マイナ保険証か「限度額適用認定証」を出せば支払いは上限の8万8940円で済みます。",
-      "_glink": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXU2T1QydGtxN1JIYXhrNUE2R0RWRGUyZnkyV21pRFNBck1OUElLVXZEak9WV3NzUzNjOUxnUl83Q2RDczgwNXFTY19VQjhIQzVRNGtYNFBCcUJnUVY1Y20tMXBvak14dEMwdWFUd2Jwamp2RzZsSFE4dG1NcVE1dUl0QUQxbXZUX1JNblpB?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXU2T1QydGtxN1JIYXhrNUE2R0RWRGUyZnkyV21pRFNBck1OUElLVXZEak9WV3NzUzNjOUxnUl83Q2RDczgwNXFTY19VQjhIQzVRNGtYNFBCcUJnUVY1Y20tMXBvak14dEMwdWFUd2Jwamp2RzZsSFE4dG1NcVE1dUl0QUQxbXZUX1JNblpB?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナカードでのオンライン本人確認、2026年2月28日現在の対応は民間事業者「1223社」。うち、預金取扱金融機関が687社で最多 - LIMO | くらしとお金の経済メディア",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yTzMwejRYaUNleHF2SDZsQjZjVEtLbFc2eFU1V0d0VTRIRzVkd0Mzd1E2ZDB0TTY1S1RTQk82c1hFOGNabXcxNkRtcGs?oc=5",
-      "pub_date": "2026-12-14T17:03:00+09:00",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "description": "2026年4月30日にデジタル庁が公表した資料によると、マイナンバーカードを使ったオンラインの本人確認（公的個人認証サービス）に対応する民間事業者は、2026年2月28日現在で1223社でした。業種別では、銀行などの預金取扱金融機関が687社で最も多く、全体の約56％を占めています。",
-      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yTzMwejRYaUNleHF2SDZsQjZjVEtLbFc2eFU1V0d0VTRIRzVkd0Mzd1E2ZDB0TTY1S1RTQk82c1hFOGNabXcxNkRtcGs?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yTzMwejRYaUNleHF2SDZsQjZjVEtLbFc2eFU1V0d0VTRIRzVkd0Mzd1E2ZDB0TTY1S1RTQk82c1hFOGNabXcxNkRtcGs?oc=5",
-      "category": "一般",
-      "topic": "mynumber"
     }
   ],
   "total": 500

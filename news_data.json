@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-25T01:11:06+09:00",
+  "updated": "2026-12-25T13:53:08+09:00",
   "articles": [
+    {
+      "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+      "link": "https://www.digital.go.jp/press/20261225_01",
+      "pub_date": "2026-12-25T13:47:03+09:00",
+      "source": "デジタル庁",
+      "description": "デジタル庁は2026年12月22日、マイナポータル関連システムへの不正アクセスを公表。自治体への電子申請や法人設立等ワンストップサービスを停止し、引越し、児童手当、パスポート、公金受取口座の手続きに影響が出ています。公式会見と自治体の案内をもとに経緯 ...",
+      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "子ども医療費受給者証のオンライン資格確認証について - 金武町",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
+      "pub_date": "2026-12-25T11:55:18+09:00",
+      "source": "金武町",
+      "description": "デジタル庁は12月11日、医療費助成のオンライン資格確認に関するデータを更新しました。紙の受給者証なしで資格を確認できるかは、自治体と受診先の対応で変わります。 受診前に助成制度と自治体、医療機関の対応を確認 子どもの医療費助成などで受診す ...",
+      "_glink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
+      "category": "一般",
+      "topic": "insurance"
+    },
     {
       "title": "【マイナ保険証】1月に転職・就職しても再登録は不要。新しい保険の情報が載るまで届出と登録に各「5日以内」、その間の受診の負担は？（LIMO） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lSTBIS1lLVmlBTmY3b3gzMnRVR29iSTFkTTAyT2NTNWx4Z3I0V2cyYkhwM2t3MU40b0I3d3J2WVJmQ1NMMzlScnhjMmp5WWN2bERoNE9qdE9JUVNMQk9hNkNHdHNUY3AyRWNwWkM0c2xNUk1fUUtmaWFnX0d5M28?oc=5",
@@ -41,6 +62,17 @@
       "description": "社会保険の届出は、従業員の保険加入や保険料の適正な管理に関わるため、事業者は申請手段の変更も含め、滞りなく手続きを進める必要があります。今回の障害に対する代替手段として、日本年金機構はGビズIDを利用し、e-Govを経由して電子申請する方法を案内して ...",
       "_glink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xWGpFSFZ0TGV4V2FLN3NEdnRaT2lWNXY2LWlKYkdXb3VGNTdlZEhiZDhLR3Q4MjU4MTJaRVI3dHhpSlhTcjQwS3hZa3Vzb0NqbzhWdg?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xWGpFSFZ0TGV4V2FLN3NEdnRaT2lWNXY2LWlKYkdXb3VGNTdlZEhiZDhLR3Q4MjU4MTJaRVI3dHhpSlhTcjQwS3hZa3Vzb0NqbzhWdg?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "《マイナポータルに不正アクセス》デジタル庁\"役所へ行かずに済む社会\"のはずが｢手続きは窓口へ｣…年末の大いなる皮肉 - 東洋経済オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56NGJRTTZ2clZubWlBYnpqczQ4XzZndnhuMXpKenc3b05FQ1VrckxzWWszSmtpSTNGdTFIRHJLZEZHMkJpR1FmdnNZXzFLVlpsd19UUDZzX0daYjRaVE40?oc=5",
+      "pub_date": "2026-12-24T11:30:00+09:00",
+      "source": "東洋経済オンライン",
+      "description": "（2ページ目）マイナポータルの一部サービスが不正アクセスで停止し､デジタル庁は急ぐ人に｢役所の窓口へ｣と呼びかけました。しかし､年末年始は窓口も閉まるところが多い時期です。&quot;役所に行かずに済む社会&quot;は､どこへ行ったのでしょうか。",
+      "_glink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56NGJRTTZ2clZubWlBYnpqczQ4XzZndnhuMXpKenc3b05FQ1VrckxzWWszSmtpSTNGdTFIRHJLZEZHMkJpR1FmdnNZXzFLVlpsd19UUDZzX0daYjRaVE40?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56NGJRTTZ2clZubWlBYnpqczQ4XzZndnhuMXpKenc3b05FQ1VrckxzWWszSmtpSTNGdTFIRHJLZEZHMkJpR1FmdnNZXzFLVlpsd19UUDZzX0daYjRaVE40?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -96,6 +128,17 @@
       "description": "【読売新聞】　古川デジタル相は２２日の閣議後記者会見で、マイナンバーカードを使った行政手続きサイト「マイナポータル」が不正アクセスを受け、自治体への申請や登録など一部サービスを停止していると明らかにした。個人情報の流出の有無や影響範 ...",
       "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscklpZzByelMyU2VMQ1hVWlZYQ0l3eW5PRVVnOXo3T2QzQU1nZDNWTnVDVmpVR3FVLVJlT2NRNjFzSzFCTGhsWlp2WnhPWjVnM1V6TGEwRXRzNTNjMFktUnZRLVFGV3lSbXZkX05vSi1kcUVKM0tsZFVPcDhDeWc?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscklpZzByelMyU2VMQ1hVWlZYQ0l3eW5PRVVnOXo3T2QzQU1nZDNWTnVDVmpVR3FVLVJlT2NRNjFzSzFCTGhsWlp2WnhPWjVnM1V6TGEwRXRzNTNjMFktUnZRLVFGV3lSbXZkX05vSi1kcUVKM0tsZFVPcDhDeWc?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "転入・転出・転居などの届け出 - 堺市",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFlQzZ0MXo3cmYyQ0oxSGdhTWpaR3YzQ0NTaVdZWWllYkpwR1lQWXUwSlgxU2h0UXZjd1czTHQ4UnpaQUl6TzI4cHE5aWN3ZlgtZXBoTFQ1R2xFc0FjTER3RnlkWG5OWUQ2YkZpdkZkbm5VWEptNU5EdDlzZkRSbU1B?oc=5",
+      "pub_date": "2026-12-22T17:00:00+09:00",
+      "source": "堺市",
+      "description": "不正アクセスの影響が広まっています。インターネット上で手続きができるマイナポータルが使えなくなったことを受け、郡山市役所では影響が出ています。 【今泉拓磨記者】 「マイナポータルを見てみると、一部の機能を停止しているという案内が出ています。」 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFlQzZ0MXo3cmYyQ0oxSGdhTWpaR3YzQ0NTaVdZWWllYkpwR1lQWXUwSlgxU2h0UXZjd1czTHQ4UnpaQUl6TzI4cHE5aWN3ZlgtZXBoTFQ1R2xFc0FjTER3RnlkWG5OWUQ2YkZpdkZkbm5VWEptNU5EdDlzZkRSbU1B?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlFlQzZ0MXo3cmYyQ0oxSGdhTWpaR3YzQ0NTaVdZWWllYkpwR1lQWXUwSlgxU2h0UXZjd1czTHQ4UnpaQUl6TzI4cHE5aWN3ZlgtZXBoTFQ1R2xFc0FjTER3RnlkWG5OWUQ2YkZpdkZkbm5VWEptNU5EdDlzZkRSbU1B?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -5411,50 +5454,6 @@
       "source": "厚生労働省",
       "description": "厚生労働省は6月18日、マイナ保険証の受付に使う「第2世代（次期）顔認証付きカードリーダー」の販売が2026年度から順次始まったことを、社会保障審議会医療保険部会の資料で明らかにした。最大の特徴は、本体だけでスマートフォンのマイナ保険証を ...",
       "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "“マイナ救急”で円滑に 消防局が救急車の適正利用やマイナンバーカード携帯呼びかけ「救急の日」大分 - 日テレNEWS NNN",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvSWlZa0lOeUhBWG15V0IxelVPVk13TDJGVXM2TkJVelMybkpZcmFGMDd5VTFDM1dQZDF2Z0dJSGxGZV9ZWEtKejF6ZGphMHJIcGxiRzd0czgyQ1BWVklNSlNBdTBhOUJsX2lQOTZjM1RKSUpVdDV2RkhtWkMyQkk?oc=5",
-      "pub_date": "2026-09-09T11:57:00+09:00",
-      "source": "日テレNEWS NNN",
-      "description": "9月9日は救急の日です。大分県大分市では9日、救急車の適正な利用や救急搬送時に「マイナ保険証」を活用する「マイナ救急」への協力を呼びかける街頭啓発活動が行われました。これは大分市消防局が行ったものです。職員などは9日朝、JR大分駅前で救急車の適正利用 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvSWlZa0lOeUhBWG15V0IxelVPVk13TDJGVXM2TkJVelMybkpZcmFGMDd5VTFDM1dQZDF2Z0dJSGxGZV9ZWEtKejF6ZGphMHJIcGxiRzd0czgyQ1BWVklNSlNBdTBhOUJsX2lQOTZjM1RKSUpVdDV2RkhtWkMyQkk?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvSWlZa0lOeUhBWG15V0IxelVPVk13TDJGVXM2TkJVelMybkpZcmFGMDd5VTFDM1dQZDF2Z0dJSGxGZV9ZWEtKejF6ZGphMHJIcGxiRzd0czgyQ1BWVklNSlNBdTBhOUJsX2lQOTZjM1RKSUpVdDV2RkhtWkMyQkk?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "“マイナ救急”で円滑に 消防局が救急車の適正利用やマイナンバーカード携帯呼びかけ「救急の日」大分（TOSテレビ大分） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQzRoTmJrVE1GemhRWWZWNUlZYnpWYjlOdGJVTUltNTNtdUFwdnBUOE1MLVJiUzBWcHRMN1QzZHA2SkVfa29lLV9WZXhyS2Y4bkFhaWlkOXlCMmhNZXZPTGN4MGRZYkE4NjdHMGpqcGxEVzhMUWdTM2owejZ1VE0?oc=5",
-      "pub_date": "2026-09-09T11:56:02+09:00",
-      "source": "Yahoo!ニュース",
-      "description": "9月9日は救急の日です。大分県大分市では9日、救急車の適正な利用や救急搬送時に「マイナ保険証」を活用する「マイナ救急」への協力を呼びかける街頭啓発活動が行われました。これは大分市消防局が行ったものです。",
-      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQzRoTmJrVE1GemhRWWZWNUlZYnpWYjlOdGJVTUltNTNtdUFwdnBUOE1MLVJiUzBWcHRMN1QzZHA2SkVfa29lLV9WZXhyS2Y4bkFhaWlkOXlCMmhNZXZPTGN4MGRZYkE4NjdHMGpqcGxEVzhMUWdTM2owejZ1VE0?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kQzRoTmJrVE1GemhRWWZWNUlZYnpWYjlOdGJVTUltNTNtdUFwdnBUOE1MLVJiUzBWcHRMN1QzZHA2SkVfa29lLV9WZXhyS2Y4bkFhaWlkOXlCMmhNZXZPTGN4MGRZYkE4NjdHMGpqcGxEVzhMUWdTM2owejZ1VE0?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "“マイナ救急”で円滑に 消防局が救急車の適正利用やマイナンバーカード携帯呼びかけ「救急の日」大分 - tosonline.jp",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0U2hINDF5ZWtJY1lQUnRJc3R2amZib295ZjV5b0lmRzd0S2thd0RpT2lRR242aVR1LXRMaEY1djdXNGpaQlFCNFl6bjh4T0xDMEk1SGF3Y1JtUjZG?oc=5",
-      "pub_date": "2026-09-09T11:50:00+09:00",
-      "source": "tosonline.jp",
-      "description": "健康保険証の機能を持たせたマイナンバーカード（マイナ保険証）を救急業務に生かす「マイナ救急」の取り組みが今年度、全国で始まった。 救急搬送される患者の救命率を向上させていくことが重要だ。 救急隊員は通常、現場に到着すると、患者の名前 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0U2hINDF5ZWtJY1lQUnRJc3R2amZib295ZjV5b0lmRzd0S2thd0RpT2lRR242aVR1LXRMaEY1djdXNGpaQlFCNFl6bjh4T0xDMEk1SGF3Y1JtUjZG?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0U2hINDF5ZWtJY1lQUnRJc3R2amZib295ZjV5b0lmRzd0S2thd0RpT2lRR242aVR1LXRMaEY1djdXNGpaQlFCNFl6bjh4T0xDMEk1SGF3Y1JtUjZG?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナ保険証 有用性の訴えが足りない - 福井新聞社",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RTjFxM0RsNjg2SU1uaGV5YkU5Y2lvdkhzMldHZzdsNWlES1duZXpLZkhyWExEOW9NQkVpd2xPa3pSZ2lLTlFGc3Rzd1RuT1hsSDIwY0pNNTBrZC00UWc?oc=5",
-      "pub_date": "2026-09-09T07:30:00+09:00",
-      "source": "福井新聞社",
-      "description": "8月に入って、私たちの生活に関わる多くのことが変化した。 その1つが保険証だ。 従来の紙の保険証は8月から使用ができなくなり、マイナ保険証などの提示が必要となった。 医療機関で混乱は起きていないのだろうか。 「紙の保険証」で受診できる暫定 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RTjFxM0RsNjg2SU1uaGV5YkU5Y2lvdkhzMldHZzdsNWlES1duZXpLZkhyWExEOW9NQkVpd2xPa3pSZ2lLTlFGc3Rzd1RuT1hsSDIwY0pNNTBrZC00UWc?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RTjFxM0RsNjg2SU1uaGV5YkU5Y2lvdkhzMldHZzdsNWlES1duZXpLZkhyWExEOW9NQkVpd2xPa3pSZ2lLTlFGc3Rzd1RuT1hsSDIwY0pNNTBrZC00UWc?oc=5",
       "category": "一般",
       "topic": "insurance"
     }
