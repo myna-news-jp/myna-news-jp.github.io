@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-25T13:53:08+09:00",
+  "updated": "2026-12-26T01:17:01+09:00",
   "articles": [
+    {
+      "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78404.html",
+      "pub_date": "2026-12-25T21:10:00+09:00",
+      "source": "厚生労働省",
+      "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復 ...",
+      "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "マイナポータルの電子申請が12月19日から停止、約30万人に漏えいの可能性。「1月4日」までに届けたい給付金の請求や、国民健康保険の届出はどう出す？ - LIMO | くらしとお金の経済メディア",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uck5mYlZQNXdyb3ZmQjhVMzdodFdOYkRiVWl3T3hqN1JBRmI4UU5Qb2ItLXVDeHNTcFRHTW94Y2YzTk1sR3NJUWNFQ2w?oc=5",
+      "pub_date": "2026-12-25T18:29:00+09:00",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "description": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
+      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uck5mYlZQNXdyb3ZmQjhVMzdodFdOYkRiVWl3T3hqN1JBRmI4UU5Qb2ItLXVDeHNTcFRHTW94Y2YzTk1sR3NJUWNFQ2w?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uck5mYlZQNXdyb3ZmQjhVMzdodFdOYkRiVWl3T3hqN1JBRmI4UU5Qb2ItLXVDeHNTcFRHTW94Y2YzTk1sR3NJUWNFQ2w?oc=5",
+      "category": "トラブル",
+      "topic": "insurance"
+    },
+    {
+      "title": "マイナポータルの電子申請が停止中、1月4日までに届けたい給付金の請求書や14日以内の国民健康保険の届出は、いまどう出す？（LIMO） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQemJETWVRYVo3QlNWb1RBUFlwLTdITHh0VE9zMlYzTmZ6cUlLakpoZEhGOVQyUklxZ25RMUM3cE5MR0ZuRnlCTFdZQklKN1AtQjlyMmtZbkYxbWcxdXc0bnVzWTJmMWhEYTZTYktxWmM5QzNWMlU4RHFDYl8xN1k?oc=5",
+      "pub_date": "2026-12-25T18:29:00+09:00",
+      "source": "Yahoo!ニュース",
+      "description": "止まっているのは、マイナポータルから申し込む「電子申請」です。マイナポータルのすべてが使えないわけではありません。 ●電子申請ができない手続き デジタル庁の発表によると、12月25日の時点で次のような手続きが止まっています。",
+      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQemJETWVRYVo3QlNWb1RBUFlwLTdITHh0VE9zMlYzTmZ6cUlLakpoZEhGOVQyUklxZ25RMUM3cE5MR0ZuRnlCTFdZQklKN1AtQjlyMmtZbkYxbWcxdXc0bnVzWTJmMWhEYTZTYktxWmM5QzNWMlU4RHFDYl8xN1k?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQemJETWVRYVo3QlNWb1RBUFlwLTdITHh0VE9zMlYzTmZ6cUlLakpoZEhGOVQyUklxZ25RMUM3cE5MR0ZuRnlCTFdZQklKN1AtQjlyMmtZbkYxbWcxdXc0bnVzWTJmMWhEYTZTYktxWmM5QzNWMlU4RHFDYl8xN1k?oc=5",
+      "category": "トラブル",
+      "topic": "insurance"
+    },
+    {
+      "title": "マイナカードや保険証は使える？利用できないサービス、復旧はいつ？ [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGRRd0xqQ0xjdV95QWg0dXY5RDBsV0pFWDZmbXhQeXFTYTlhRnRvT3ZiVDZ4b1R1TTUyWkdKc2kyMi01cThSWHkwYUg2MFNlT29ueXJTY0xZbTJ3bFV4WWtibmRpaGc?oc=5",
+      "pub_date": "2026-12-25T17:04:48+09:00",
+      "source": "朝日新聞",
+      "description": "「1月から新しい会社で働くことになった。マイナ保険証はそのまま使えるの？もう一度登録し直さないといけないの？」。年末に転職や就職が決まり、そう気になっている方もいるのではないでしょうか。◆受診するときに見せるものを一覧で見るマイナンバーカードを健康保 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGRRd0xqQ0xjdV95QWg0dXY5RDBsV0pFWDZmbXhQeXFTYTlhRnRvT3ZiVDZ4b1R1TTUyWkdKc2kyMi01cThSWHkwYUg2MFNlT29ueXJTY0xZbTJ3bFV4WWtibmRpaGc?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGRRd0xqQ0xjdV95QWg0dXY5RDBsV0pFWDZmbXhQeXFTYTlhRnRvT3ZiVDZ4b1R1TTUyWkdKc2kyMi01cThSWHkwYUg2MFNlT29ueXJTY0xZbTJ3bFV4WWtibmRpaGc?oc=5",
+      "category": "トラブル",
+      "topic": "insurance"
+    },
+    {
+      "title": "デジタル庁がマイナポータルへの不正アクセスを発表！約30万人の氏名や住所が漏えいした可能性 - スマートウォッチライフ",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93Z3BrMnJITE1MWktERTdxUVZtaHpFVlBJSTdEaHV5V3NrdnZiQm1JSDBLRE8xY2hLWUU2WlBvbEt3WlhxLTY1ZnFYUkMzZw?oc=5",
+      "pub_date": "2026-12-25T14:51:33+09:00",
+      "source": "スマートウォッチライフ",
+      "description": "本件は12月19日に不正アクセスが検知されたとして、古川俊治デジタル大臣が12月22日の記者会見で発表していたもの。今回のデジタル庁の発表によれば、マイナポータルから利用可能な申請システムにおいて複数のエラーが検知され、調査の結果、不正アクセスが判明 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93Z3BrMnJITE1MWktERTdxUVZtaHpFVlBJSTdEaHV5V3NrdnZiQm1JSDBLRE8xY2hLWUU2WlBvbEt3WlhxLTY1ZnFYUkMzZw?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93Z3BrMnJITE1MWktERTdxUVZtaHpFVlBJSTdEaHV5V3NrdnZiQm1JSDBLRE8xY2hLWUU2WlBvbEt3WlhxLTY1ZnFYUkMzZw?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
+      "pub_date": "2026-12-25T13:51:00+09:00",
+      "source": "朝日新聞",
+      "description": "古川俊治デジタル相は25日の閣議後会見で、行政サービスのオンライン窓口である「マイナポータル」の関連システムなどが不正アクセスを受け、約30万人分の個人情報が漏洩（ろうえい）した可能性があると明らかにした。流出した情報の一部には、マイナンバーも含まれ ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
     {
       "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
       "link": "https://www.digital.go.jp/press/20261225_01",
@@ -19,6 +84,27 @@
       "description": "デジタル庁は12月11日、医療費助成のオンライン資格確認に関するデータを更新しました。紙の受給者証なしで資格を確認できるかは、自治体と受診先の対応で変わります。 受診前に助成制度と自治体、医療機関の対応を確認 子どもの医療費助成などで受診す ...",
       "_glink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
+      "category": "一般",
+      "topic": "insurance"
+    },
+    {
+      "title": "マイナポータルの一部機能停止に伴う各種手続きへの影響について",
+      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html",
+      "pub_date": "2026-12-25T05:00:00+09:00",
+      "source": "総務省",
+      "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復 ...",
+      "thumbnail": "https://www.soumu.go.jp/main_content/000372150.jpg",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "【マイナ保険証】1月に転職・就職しても再登録は不要。新しい保険の情報が載るまで届出と登録に各「5日以内」、その間の受診の負担は？（LIMO） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVE5kYWRQdDdNXzJ3T0dCOTJoTzNVLU9rUVhBMmFwZHZtVXliYzRuUmE2UnNUclBFbVFFejJYUHFZaGJQUTN0cDNFdkZEUE41MTBNeWU1am5qUzJ2YXFsaE1ickpMS0JQXzZYcksyNHFUMWtfU1c3eDE1a1ZGVk14M1VBc2t3WWpY?oc=5",
+      "pub_date": "2026-12-24T17:48:00+09:00",
+      "source": "Yahoo!ニュース",
+      "description": "「1月から新しい会社で働くことになった。マイナ保険証はそのまま使えるの？もう一度登録し直さないといけないの？」。年末に転職や就職が決まり、そう気になっている方もいるのではないでしょうか。",
+      "_glink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVE5kYWRQdDdNXzJ3T0dCOTJoTzNVLU9rUVhBMmFwZHZtVXliYzRuUmE2UnNUclBFbVFFejJYUHFZaGJQUTN0cDNFdkZEUE41MTBNeWU1am5qUzJ2YXFsaE1ickpMS0JQXzZYcksyNHFUMWtfU1c3eDE1a1ZGVk14M1VBc2t3WWpY?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVE5kYWRQdDdNXzJ3T0dCOTJoTzNVLU9rUVhBMmFwZHZtVXliYzRuUmE2UnNUclBFbVFFejJYUHFZaGJQUTN0cDNFdkZEUE41MTBNeWU1am5qUzJ2YXFsaE1ickpMS0JQXzZYcksyNHFUMWtfU1c3eDE1a1ZGVk14M1VBc2t3WWpY?oc=5",
       "category": "一般",
       "topic": "insurance"
     },
@@ -454,93 +540,6 @@
       "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
       "category": "一般",
       "topic": "mynumber"
-    },
-    {
-      "title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78010.html",
-      "pub_date": "2026-12-16T14:00:00+09:00",
-      "source": "厚生労働省",
-      "description": "厚生労働省は、全国の20～60代男女1,000名を対象とした「日常生活における情報の管理」に関する意識調査をもとに、情報管理に関する意識や行動について分析しました。",
-      "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "オンライン資格確認端末、シリーズ累計出荷台数5万台を突破 - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jV2hNUGZPY3NUQzBfdndMMEJIalFSeUNSaENoS3ZNd09OSnJRZWt3NmlOM0t3dnowQjlCQU5UMm5WTmtKNVVnSXZaeDlxMTRDSk1LVGpyRlhJUmtyUUxHQjZtYzYtX3d1dVdyUVZZZFBoZlNJ?oc=5",
-      "pub_date": "2026-12-16T13:45:00+09:00",
-      "source": "Excite エキサイト",
-      "description": "株式会社アイオーデータ（本社：石川県金沢市、代表取締役会長：細野 昭雄、以下「アイオーデータ」）は、医療機関・薬局向けに提供しているオンライン資格確認端末のシリーズ累計出荷台数が、2026年11月末時点で5万台を突破したことをお知らせいたします。",
-      "_glink": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jV2hNUGZPY3NUQzBfdndMMEJIalFSeUNSaENoS3ZNd09OSnJRZWt3NmlOM0t3dnowQjlCQU5UMm5WTmtKNVVnSXZaeDlxMTRDSk1LVGpyRlhJUmtyUUxHQjZtYzYtX3d1dVdyUVZZZFBoZlNJ?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jV2hNUGZPY3NUQzBfdndMMEJIalFSeUNSaENoS3ZNd09OSnJRZWt3NmlOM0t3dnowQjlCQU5UMm5WTmtKNVVnSXZaeDlxMTRDSk1LVGpyRlhJUmtyUUxHQjZtYzYtX3d1dVdyUVZZZFBoZlNJ?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "アイオーデータ、オンライン資格確認端末の累計出荷5万台を突破 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZSmxsaXh1a0cyc1JQRXpVTmJBTXNyaTIyZDZWRk5fUFI4NWdKRl9jNjMzZUROV25QYnBhbklRaUZaR2hjaWFn?oc=5",
-      "pub_date": "2026-12-16T12:00:02+09:00",
-      "source": "Dellows News",
-      "description": "2020年の発表以来、全国の医療機関・薬局のDXを支援 株式会社アイオーデータ（本社：石川県金沢市、代表取締役会長：細野 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZSmxsaXh1a0cyc1JQRXpVTmJBTXNyaTIyZDZWRk5fUFI4NWdKRl9jNjMzZUROV25QYnBhbklRaUZaR2hjaWFn?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZSmxsaXh1a0cyc1JQRXpVTmJBTXNyaTIyZDZWRk5fUFI4NWdKRl9jNjMzZUROV25QYnBhbklRaUZaR2hjaWFn?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "オンライン資格確認端末、シリーズ累計出荷台数5万台を突破 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ScG5uZzluSXRvLURFSms3V1JWSjNIQmowRGQtcHdhZ2ZqTUpDZzhSU0RNanRQaGRFRjdUUUFWRm1IMFA3a1U4YTFweUlrVHp2S3c3ZEk3ZWZIVkVEdGN1UWxmck5VeVlQcXc?oc=5",
-      "pub_date": "2026-12-16T12:00:02+09:00",
-      "source": "PR TIMES",
-      "description": "2020年の発表以来、全国の医療機関・薬局のDXを支援 株式会社アイオーデータ（本社：石川県金沢市、代表取締役会長：細野 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ScG5uZzluSXRvLURFSms3V1JWSjNIQmowRGQtcHdhZ2ZqTUpDZzhSU0RNanRQaGRFRjdUUUFWRm1IMFA3a1U4YTFweUlrVHp2S3c3ZEk3ZWZIVkVEdGN1UWxmck5VeVlQcXc?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ScG5uZzluSXRvLURFSms3V1JWSjNIQmowRGQtcHdhZ2ZqTUpDZzhSU0RNanRQaGRFRjdUUUFWRm1IMFA3a1U4YTFweUlrVHp2S3c3ZEk3ZWZIVkVEdGN1UWxmck5VeVlQcXc?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "オンライン資格確認端末、シリーズ累計出荷台数5万台を突破 - テクノエッジ TechnoEdge",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12YnpOcnJ1VlB5YUhwSV85QkNDMkpKU2s1bEd1c29WYjNqakw3dzI4V3g5Q2NIOEVJSkZkNkJTOWlzNzVVVi1HME9CRi0zVFhwNEh1blZyeW93ckp4Q2xpOXFfSEhTcDd2VmQ1OG1aaHBUZw?oc=5",
-      "pub_date": "2026-12-16T12:00:00+09:00",
-      "source": "テクノエッジ TechnoEdge",
-      "description": "株式会社アイオーデータ（本社：石川県金沢市、代表取締役会長：細野 昭雄、以下「アイオーデータ」）は、医療機関・薬局向けに提供しているオンライン資格確認端末のシリーズ累計出荷台数が、2026年11月末時点で5万台を突破したことをお知らせいたします。",
-      "_glink": "https://news.google.com/rss/articles/CBMickFVX3lxTE12YnpOcnJ1VlB5YUhwSV85QkNDMkpKU2s1bEd1c29WYjNqakw3dzI4V3g5Q2NIOEVJSkZkNkJTOWlzNzVVVi1HME9CRi0zVFhwNEh1blZyeW93ckp4Q2xpOXFfSEhTcDd2VmQ1OG1aaHBUZw?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12YnpOcnJ1VlB5YUhwSV85QkNDMkpKU2s1bEd1c29WYjNqakw3dzI4V3g5Q2NIOEVJSkZkNkJTOWlzNzVVVi1HME9CRi0zVFhwNEh1blZyeW93ckp4Q2xpOXFfSEhTcDd2VmQ1OG1aaHBUZw?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "オンライン資格確認端末、シリーズ累計出荷台数5万台を突破 (2026年12月16日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhX2dNSW1CRGNMdW15eXZEbmZtblNSNnAwc1JETE5LVGJESl9BbFdHNVBpZDM3bTlfcHJCTmNleUxpUWZLcVZVUFp2enM2eXY3bWZaNFpHbW1NVzVwVnZPTmxR?oc=5",
-      "pub_date": "2026-12-16T12:00:00+09:00",
-      "source": "ライブドアニュース",
-      "description": "株式会社アイオーデータ（本社：石川県金沢市、代表取締役会長：細野 昭雄、以下「アイオーデータ」）は、医療機関・薬局向けに提供しているオンライン資格確認端末のシリーズ累計出荷台数が、2026年11月末時点で5万台を突破したことをお知らせいたします。",
-      "_glink": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhX2dNSW1CRGNMdW15eXZEbmZtblNSNnAwc1JETE5LVGJESl9BbFdHNVBpZDM3bTlfcHJCTmNleUxpUWZLcVZVUFp2enM2eXY3bWZaNFpHbW1NVzVwVnZPTmxR?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhX2dNSW1CRGNMdW15eXZEbmZtblNSNnAwc1JETE5LVGJESl9BbFdHNVBpZDM3bTlfcHJCTmNleUxpUWZLcVZVUFp2enM2eXY3bWZaNFpHbW1NVzVwVnZPTmxR?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナ保険証を医療費助成の受給者証として利用できるようになります【令和8年12月16日掲載】 - 日高市ホームページ",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlVzEtVTBsVWlablV3UFBJNTlRVjZmQUdIUzlNdGMtc3R6czNTVW9XN1dnX3BXSktTOUJLMEFPT0ZjQ1BwZnQxYnVqU0I0OEJEVXkwZUxKLThlN3lJT2dCc1JkTExlYTFmV1dNanU1T1AyTXJrUjhoR19JcEgwR00?oc=5",
-      "pub_date": "2026-12-16T00:52:59+09:00",
-      "source": "日高市ホームページ",
-      "description": "医療機関で子どもの医療費助成などを受ける際に、マイナンバーカードに健康保険証機能を持たせた「マイナ保険証」の提示だけで済む自治体が、今年度末に1400超に増える見通しであることがデジタル庁のまとめでわかった。医療機関側にも利点が ...",
-      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlVzEtVTBsVWlablV3UFBJNTlRVjZmQUdIUzlNdGMtc3R6czNTVW9XN1dnX3BXSktTOUJLMEFPT0ZjQ1BwZnQxYnVqU0I0OEJEVXkwZUxKLThlN3lJT2dCc1JkTExlYTFmV1dNanU1T1AyTXJrUjhoR19JcEgwR00?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlVzEtVTBsVWlablV3UFBJNTlRVjZmQUdIUzlNdGMtc3R6czNTVW9XN1dnX3BXSktTOUJLMEFPT0ZjQ1BwZnQxYnVqU0I0OEJEVXkwZUxKLThlN3lJT2dCc1JkTExlYTFmV1dNanU1T1AyTXJrUjhoR19JcEgwR00?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "資格確認書の高齢者全員への交付は再開しない方針－厚労大臣 - 全国保険医団体連合会",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5haFFBX3ZaR21VSGpFMWdQUldTWDU3MjRSWVBZT0xIZ1RvZUdWSzRjSHczX1Z3VFd0WHhPUHFNYnByTVQzQko1czFqbG1ianBjNjk0V3BzNnEyVU14ejNKTGxR?oc=5",
-      "pub_date": "2026-12-15T16:53:43+09:00",
-      "source": "全国保険医団体連合会",
-      "description": "介護保険は、診察や手術などの治療が目的の中心となる健康保険とは違い、介護サポートや生活支援を目的としています。原則40歳以上の男女が対象で、介護事業者や医療機関、市町村などが連携して介護を必要としている人や家族を支える仕組みです。",
-      "_glink": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5haFFBX3ZaR21VSGpFMWdQUldTWDU3MjRSWVBZT0xIZ1RvZUdWSzRjSHczX1Z3VFd0WHhPUHFNYnByTVQzQko1czFqbG1ianBjNjk0V3BzNnEyVU14ejNKTGxR?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5haFFBX3ZaR21VSGpFMWdQUldTWDU3MjRSWVBZT0xIZ1RvZUdWSzRjSHczX1Z3VFd0WHhPUHFNYnByTVQzQko1czFqbG1ianBjNjk0V3BzNnEyVU14ejNKTGxR?oc=5",
-      "category": "政治",
-      "topic": "insurance"
     }
   ],
   "total": 500

@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-25T13:53:08+09:00",
+  "updated": "2026-12-26T01:17:01+09:00",
   "articles": [
+    {
+      "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78404.html",
+      "pub_date": "2026-12-25T21:10:00+09:00",
+      "source": "厚生労働省",
+      "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復 ...",
+      "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "マイナポータルの電子申請が12月19日から停止、約30万人に漏えいの可能性。「1月4日」までに届けたい給付金の請求や、国民健康保険の届出はどう出す？ - LIMO | くらしとお金の経済メディア",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uck5mYlZQNXdyb3ZmQjhVMzdodFdOYkRiVWl3T3hqN1JBRmI4UU5Qb2ItLXVDeHNTcFRHTW94Y2YzTk1sR3NJUWNFQ2w?oc=5",
+      "pub_date": "2026-12-25T18:29:00+09:00",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "description": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
+      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uck5mYlZQNXdyb3ZmQjhVMzdodFdOYkRiVWl3T3hqN1JBRmI4UU5Qb2ItLXVDeHNTcFRHTW94Y2YzTk1sR3NJUWNFQ2w?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uck5mYlZQNXdyb3ZmQjhVMzdodFdOYkRiVWl3T3hqN1JBRmI4UU5Qb2ItLXVDeHNTcFRHTW94Y2YzTk1sR3NJUWNFQ2w?oc=5",
+      "category": "トラブル",
+      "topic": "insurance"
+    },
+    {
+      "title": "マイナポータルの電子申請が停止中、1月4日までに届けたい給付金の請求書や14日以内の国民健康保険の届出は、いまどう出す？（LIMO） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQemJETWVRYVo3QlNWb1RBUFlwLTdITHh0VE9zMlYzTmZ6cUlLakpoZEhGOVQyUklxZ25RMUM3cE5MR0ZuRnlCTFdZQklKN1AtQjlyMmtZbkYxbWcxdXc0bnVzWTJmMWhEYTZTYktxWmM5QzNWMlU4RHFDYl8xN1k?oc=5",
+      "pub_date": "2026-12-25T18:29:00+09:00",
+      "source": "Yahoo!ニュース",
+      "description": "止まっているのは、マイナポータルから申し込む「電子申請」です。マイナポータルのすべてが使えないわけではありません。 ●電子申請ができない手続き デジタル庁の発表によると、12月25日の時点で次のような手続きが止まっています。",
+      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQemJETWVRYVo3QlNWb1RBUFlwLTdITHh0VE9zMlYzTmZ6cUlLakpoZEhGOVQyUklxZ25RMUM3cE5MR0ZuRnlCTFdZQklKN1AtQjlyMmtZbkYxbWcxdXc0bnVzWTJmMWhEYTZTYktxWmM5QzNWMlU4RHFDYl8xN1k?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQemJETWVRYVo3QlNWb1RBUFlwLTdITHh0VE9zMlYzTmZ6cUlLakpoZEhGOVQyUklxZ25RMUM3cE5MR0ZuRnlCTFdZQklKN1AtQjlyMmtZbkYxbWcxdXc0bnVzWTJmMWhEYTZTYktxWmM5QzNWMlU4RHFDYl8xN1k?oc=5",
+      "category": "トラブル",
+      "topic": "insurance"
+    },
+    {
+      "title": "マイナカードや保険証は使える？利用できないサービス、復旧はいつ？ [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGRRd0xqQ0xjdV95QWg0dXY5RDBsV0pFWDZmbXhQeXFTYTlhRnRvT3ZiVDZ4b1R1TTUyWkdKc2kyMi01cThSWHkwYUg2MFNlT29ueXJTY0xZbTJ3bFV4WWtibmRpaGc?oc=5",
+      "pub_date": "2026-12-25T17:04:48+09:00",
+      "source": "朝日新聞",
+      "description": "「1月から新しい会社で働くことになった。マイナ保険証はそのまま使えるの？もう一度登録し直さないといけないの？」。年末に転職や就職が決まり、そう気になっている方もいるのではないでしょうか。◆受診するときに見せるものを一覧で見るマイナンバーカードを健康保 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGRRd0xqQ0xjdV95QWg0dXY5RDBsV0pFWDZmbXhQeXFTYTlhRnRvT3ZiVDZ4b1R1TTUyWkdKc2kyMi01cThSWHkwYUg2MFNlT29ueXJTY0xZbTJ3bFV4WWtibmRpaGc?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGRRd0xqQ0xjdV95QWg0dXY5RDBsV0pFWDZmbXhQeXFTYTlhRnRvT3ZiVDZ4b1R1TTUyWkdKc2kyMi01cThSWHkwYUg2MFNlT29ueXJTY0xZbTJ3bFV4WWtibmRpaGc?oc=5",
+      "category": "トラブル",
+      "topic": "insurance"
+    },
+    {
+      "title": "デジタル庁がマイナポータルへの不正アクセスを発表！約30万人の氏名や住所が漏えいした可能性 - スマートウォッチライフ",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93Z3BrMnJITE1MWktERTdxUVZtaHpFVlBJSTdEaHV5V3NrdnZiQm1JSDBLRE8xY2hLWUU2WlBvbEt3WlhxLTY1ZnFYUkMzZw?oc=5",
+      "pub_date": "2026-12-25T14:51:33+09:00",
+      "source": "スマートウォッチライフ",
+      "description": "本件は12月19日に不正アクセスが検知されたとして、古川俊治デジタル大臣が12月22日の記者会見で発表していたもの。今回のデジタル庁の発表によれば、マイナポータルから利用可能な申請システムにおいて複数のエラーが検知され、調査の結果、不正アクセスが判明 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93Z3BrMnJITE1MWktERTdxUVZtaHpFVlBJSTdEaHV5V3NrdnZiQm1JSDBLRE8xY2hLWUU2WlBvbEt3WlhxLTY1ZnFYUkMzZw?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93Z3BrMnJITE1MWktERTdxUVZtaHpFVlBJSTdEaHV5V3NrdnZiQm1JSDBLRE8xY2hLWUU2WlBvbEt3WlhxLTY1ZnFYUkMzZw?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
+      "pub_date": "2026-12-25T13:51:00+09:00",
+      "source": "朝日新聞",
+      "description": "古川俊治デジタル相は25日の閣議後会見で、行政サービスのオンライン窓口である「マイナポータル」の関連システムなどが不正アクセスを受け、約30万人分の個人情報が漏洩（ろうえい）した可能性があると明らかにした。流出した情報の一部には、マイナンバーも含まれ ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
     {
       "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
       "link": "https://www.digital.go.jp/press/20261225_01",
@@ -19,6 +84,27 @@
       "description": "デジタル庁は12月11日、医療費助成のオンライン資格確認に関するデータを更新しました。紙の受給者証なしで資格を確認できるかは、自治体と受診先の対応で変わります。 受診前に助成制度と自治体、医療機関の対応を確認 子どもの医療費助成などで受診す ...",
       "_glink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTR5dkRjWjhycUp4aUoyc3VZejRZN3JDNnFIbWZZVHFJY19PU18zTjJac19sQWdBQ2tBS0NWRTJjbDRyUENiS3B3ZmpVdW9EMlB1d2t2WFkxbUx6S1ZFWmhxTjB1SVpOWng4NFVyb2RIWTFISUFTV0t5dWIzX3JEUERkQy1CbE1wRFR0RE9ibkYzeHk3?oc=5",
+      "category": "一般",
+      "topic": "insurance"
+    },
+    {
+      "title": "マイナポータルの一部機能停止に伴う各種手続きへの影響について",
+      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html",
+      "pub_date": "2026-12-25T05:00:00+09:00",
+      "source": "総務省",
+      "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復 ...",
+      "thumbnail": "https://www.soumu.go.jp/main_content/000372150.jpg",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "【マイナ保険証】1月に転職・就職しても再登録は不要。新しい保険の情報が載るまで届出と登録に各「5日以内」、その間の受診の負担は？（LIMO） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVE5kYWRQdDdNXzJ3T0dCOTJoTzNVLU9rUVhBMmFwZHZtVXliYzRuUmE2UnNUclBFbVFFejJYUHFZaGJQUTN0cDNFdkZEUE41MTBNeWU1am5qUzJ2YXFsaE1ickpMS0JQXzZYcksyNHFUMWtfU1c3eDE1a1ZGVk14M1VBc2t3WWpY?oc=5",
+      "pub_date": "2026-12-24T17:48:00+09:00",
+      "source": "Yahoo!ニュース",
+      "description": "「1月から新しい会社で働くことになった。マイナ保険証はそのまま使えるの？もう一度登録し直さないといけないの？」。年末に転職や就職が決まり、そう気になっている方もいるのではないでしょうか。",
+      "_glink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVE5kYWRQdDdNXzJ3T0dCOTJoTzNVLU9rUVhBMmFwZHZtVXliYzRuUmE2UnNUclBFbVFFejJYUHFZaGJQUTN0cDNFdkZEUE41MTBNeWU1am5qUzJ2YXFsaE1ickpMS0JQXzZYcksyNHFUMWtfU1c3eDE1a1ZGVk14M1VBc2t3WWpY?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVE5kYWRQdDdNXzJ3T0dCOTJoTzNVLU9rUVhBMmFwZHZtVXliYzRuUmE2UnNUclBFbVFFejJYUHFZaGJQUTN0cDNFdkZEUE41MTBNeWU1am5qUzJ2YXFsaE1ickpMS0JQXzZYcksyNHFUMWtfU1c3eDE1a1ZGVk14M1VBc2t3WWpY?oc=5",
       "category": "一般",
       "topic": "insurance"
     },
@@ -5369,92 +5455,6 @@
       "_glink": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qVVpkdGxmckZNcGFzblREazhXaEVLNzdyLWZnN2ZKVW13dVI1UmJIYmNRTE9wSXJXQ3NYM1psT2p4SkxxTjMyUE9RMmFNNXk0VkhFSU44U19Pa3BOdWl3cEpR?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qVVpkdGxmckZNcGFzblREazhXaEVLNzdyLWZnN2ZKVW13dVI1UmJIYmNRTE9wSXJXQ3NYM1psT2p4SkxxTjMyUE9RMmFNNXk0VkhFSU44U19Pa3BOdWl3cEpR?oc=5",
       "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "学園祭での年齢確認にマイナンバーカードを活用しています",
-      "link": "https://www.digital.go.jp/news/6a52d1e9-30cc-455a-9154-f32479d1731a",
-      "pub_date": "2026-09-10T15:00:00+09:00",
-      "source": "デジタル庁",
-      "description": "マイナンバーカードを活用したデジタルIDソリューションを展開するxID（クロスアイディ）株式会社（本社：東京都千代田区、代表取締役社長：日下 光、以下：当社）は、民間企業を対象に、最適なソリューションの選定からシステム実装までを一気通貫で ...",
-      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-      "category": "一般",
-      "topic": "mynumber"
-    },
-    {
-      "title": "マイナ救急、漫画で周知 水戸市消防局が啓発チラシ制作 AED利用も呼びかけ 茨城 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xWFE1RjJSeVZxbS1GcFNoSWFlNE54ekxuT3dOR0lRdDBaMFhwSlg5UDhsTk9ETkJHY2gxaTF0T3BHaUo5ODhmN01zNA?oc=5",
-      "pub_date": "2026-09-10T10:22:18+09:00",
-      "source": "47NEWS",
-      "description": "茨城の地域ニュースをはじめ、J1鹿島やJ2水戸、B1茨城ロボッツ、高校野球などのスポーツ記事を掲載。県内選挙の開票速報や国内外の最新ニュースもお伝えします。 https://ibarakinews.jp/top.php ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xWFE1RjJSeVZxbS1GcFNoSWFlNE54ekxuT3dOR0lRdDBaMFhwSlg5UDhsTk9ETkJHY2gxaTF0T3BHaUo5ODhmN01zNA?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xWFE1RjJSeVZxbS1GcFNoSWFlNE54ekxuT3dOR0lRdDBaMFhwSlg5UDhsTk9ETkJHY2gxaTF0T3BHaUo5ODhmN01zNA?oc=5",
-      "category": "一般",
-      "topic": "mynumber"
-    },
-    {
-      "title": "「救急の日」ＡＥＤ活用やマイナ保険証携行を呼びかけ 水戸 - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SVkNSTFM1SzRJS2lxOXNDcFA3dnQxZjcwaWhvckxYUE5oa3VnWkhpR1ZPeWRDLWhmNzdMLVFoMXZFYmRVa0FzdEpBd3hZTVhtS05XaDViR1U?oc=5",
-      "pub_date": "2026-09-09T16:46:00+09:00",
-      "source": "NHKニュース",
-      "description": "健康保険証の機能を持たせたマイナンバーカード（マイナ保険証）を救急業務に生かす「マイナ救急」の取り組みが今年度、全国で始まった。 救急搬送される患者の救命率を向上させていくことが重要だ。 救急隊員は通常、現場に到着すると、患者の名前 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SVkNSTFM1SzRJS2lxOXNDcFA3dnQxZjcwaWhvckxYUE5oa3VnWkhpR1ZPeWRDLWhmNzdMLVFoMXZFYmRVa0FzdEpBd3hZTVhtS05XaDViR1U?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SVkNSTFM1SzRJS2lxOXNDcFA3dnQxZjcwaWhvckxYUE5oa3VnWkhpR1ZPeWRDLWhmNzdMLVFoMXZFYmRVa0FzdEpBd3hZTVhtS05XaDViR1U?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナンバーカードの健康保険証利用について - 土浦市",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0d2dDdyYjh5Ulp3d2hlaFZCcEI2ZGNrYjR3Zl95N09Rajk2anpkVXNhOWRLZEdteXJiNjVCZFdiRjhuTWFnR2hUUFlKbEFFc3NZczAwNlZKSHF2U2FWOFdFeDFMVTgtczNZOFVJaXNCQkE5blZERHZvWDZYblBwR29UVV96RUdYWmdpcE10Z204OVNrQTd1WjJlbG53a0taZnc?oc=5",
-      "pub_date": "2026-09-09T16:00:00+09:00",
-      "source": "土浦市",
-      "description": "現行の健康保険証が12月2日から新たに発行されなくなった。その代わりに、マイナンバーカードを健康保険証として利用可能になった。マイナ保険証と称されるものだ。そこで、「マイナンバーカードは持っているけど、まだ保険証として登録していない人 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0d2dDdyYjh5Ulp3d2hlaFZCcEI2ZGNrYjR3Zl95N09Rajk2anpkVXNhOWRLZEdteXJiNjVCZFdiRjhuTWFnR2hUUFlKbEFFc3NZczAwNlZKSHF2U2FWOFdFeDFMVTgtczNZOFVJaXNCQkE5blZERHZvWDZYblBwR29UVV96RUdYWmdpcE10Z204OVNrQTd1WjJlbG53a0taZnc?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0d2dDdyYjh5Ulp3d2hlaFZCcEI2ZGNrYjR3Zl95N09Rajk2anpkVXNhOWRLZEdteXJiNjVCZFdiRjhuTWFnR2hUUFlKbEFFc3NZczAwNlZKSHF2U2FWOFdFeDFMVTgtczNZOFVJaXNCQkE5blZERHZvWDZYblBwR29UVV96RUdYWmdpcE10Z204OVNrQTd1WjJlbG53a0taZnc?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナ保険証有用性の訴えが足りない - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qNlAzUVBrZll4LUFWaW9pLVdpMlhoanZwNF8wLUpCVVo2RG1YZGRBTzlGSEhTd1VSbDZsRUNyM2p5Q0VPVmJES3l0bw?oc=5",
-      "pub_date": "2026-09-09T16:00:00+09:00",
-      "source": "47NEWS",
-      "description": "8月1日より、医療機関や薬局での受診時に「有効期限切れの従来の健康保険証」が一切使えなくなる。それに伴い、マイナ保険証や代替手段である「資格確認書」を持たずに受診した場合、保険証を忘れた場合と同様の対応となり、一時的に医療費を全額 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qNlAzUVBrZll4LUFWaW9pLVdpMlhoanZwNF8wLUpCVVo2RG1YZGRBTzlGSEhTd1VSbDZsRUNyM2p5Q0VPVmJES3l0bw?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qNlAzUVBrZll4LUFWaW9pLVdpMlhoanZwNF8wLUpCVVo2RG1YZGRBTzlGSEhTd1VSbDZsRUNyM2p5Q0VPVmJES3l0bw?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "【論説】マイナ保険証 有用性の訴えが足りない（９月９日） - 福井新聞社",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qazZHYjlSNXZTcGFSVHlqZWFUZzJBVy1iNWptVGVPVjFnZGQ0RmpzTWlIT1MtdHhBbks0ckFtV0xhMVI2OS10T1ZXMHFEOGpkVmtYVnNiOGd4NDhMc0E?oc=5",
-      "pub_date": "2026-09-09T16:00:00+09:00",
-      "source": "福井新聞社",
-      "description": "【論説】保険診療の際、従来の健康保険証が有効期限切れでも使えた特例措置が終わり、マイナンバーカードに保険証機能を持たせた「マイナ保険証」もしくは「資格確認書」のみとなった。マイナンバーカードの６月時点での交付率は８３・５％で、うち４月時点で９１・１％がマイナ保険証の登録済みという。",
-      "_glink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qazZHYjlSNXZTcGFSVHlqZWFUZzJBVy1iNWptVGVPVjFnZGQ0RmpzTWlIT1MtdHhBbks0ckFtV0xhMVI2OS10T1ZXMHFEOGpkVmtYVnNiOGd4NDhMc0E?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qazZHYjlSNXZTcGFSVHlqZWFUZzJBVy1iNWptVGVPVjFnZGQ0RmpzTWlIT1MtdHhBbks0ckFtV0xhMVI2OS10T1ZXMHFEOGpkVmtYVnNiOGd4NDhMc0E?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "あなたの命を守る「マイナ救急」（広報動画） - city.joyo.kyoto.jp",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iVHRQbHlaWDVQdzcydDZ3dmhQZXRjdXFOVWR4LUpLbjA2MDNWWl9pSTJJSXhkTFFiVURPUnQ0YkVmZ1hIbkhiTUJYaHhJS2MwUjNaTXlpSUJSQQ?oc=5",
-      "pub_date": "2026-09-09T14:15:54+09:00",
-      "source": "city.joyo.kyoto.jp",
-      "description": "健康保険証の機能を持たせたマイナンバーカード（マイナ保険証）を救急業務に生かす「マイナ救急」の取り組みが今年度、全国で始まった。 救急搬送される患者の救命率を向上させていくことが重要だ。 救急隊員は通常、現場に到着すると、患者の名前 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iVHRQbHlaWDVQdzcydDZ3dmhQZXRjdXFOVWR4LUpLbjA2MDNWWl9pSTJJSXhkTFFiVURPUnQ0YkVmZ1hIbkhiTUJYaHhJS2MwUjNaTXlpSUJSQQ?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iVHRQbHlaWDVQdzcydDZ3dmhQZXRjdXFOVWR4LUpLbjA2MDNWWl9pSTJJSXhkTFFiVURPUnQ0YkVmZ1hIbkhiTUJYaHhJS2MwUjNaTXlpSUJSQQ?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "第215回社会保障審議会医療保険部会（ペーパーレス）の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_76068.html",
-      "pub_date": "2026-09-09T14:00:00+09:00",
-      "source": "厚生労働省",
-      "description": "厚生労働省は6月18日、マイナ保険証の受付に使う「第2世代（次期）顔認証付きカードリーダー」の販売が2026年度から順次始まったことを、社会保障審議会医療保険部会の資料で明らかにした。最大の特徴は、本体だけでスマートフォンのマイナ保険証を ...",
-      "thumbnail": "https://www.mhlw.go.jp/common/img/img_ogp.jpg",
-      "category": "一般",
       "topic": "insurance"
     }
   ]
