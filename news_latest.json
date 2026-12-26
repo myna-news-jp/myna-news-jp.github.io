@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:50:35+09:00",
+  "updated": "2026-12-27T00:33:35+09:00",
   "articles": [
     {
       "title": "マイナポータルの電子申請に不正アクセス、 - テレポート株式会社",
@@ -9,6 +9,17 @@
       "description": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
       "_glink": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNRkhFa21wYkY1dHdOVFFSQXgxYXp1dWJpeXVRMWZfS0t4cFZNY2toeXRVbm9mYWtOZi16YXgtVjVLWU1PdFB6VkRKTEg1enNydllyc243NURqLVd6SzVJNnRzZ1dKaUJHQ2Q0VA?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNRkhFa21wYkY1dHdOVFFSQXgxYXp1dWJpeXVRMWZfS0t4cFZNY2toeXRVbm9mYWtOZi16YXgtVjVLWU1PdFB6VkRKTEg1enNydllyc243NURqLVd6SzVJNnRzZ1dKaUJHQ2Q0VA?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "古川俊治デジタル大臣、マイナポータルで個人情報流出の可能性を発表「税金の無駄遣い」「許されない」国民怒り、判明した“ザル警備” - 週刊女性PRIME",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fcUtUX2tuWlRIQzBJaUVrcXpDOVBOZ0JoSXRuSlgwTExvdXZZRlpEVjMxOVpCRkdUVHF2NGNkRG8xcFdzeXItdnZUY0UxRk9PczJ1VlRhSzBMckRW?oc=5",
+      "pub_date": "2026-12-26T10:00:00+09:00",
+      "source": "週刊女性PRIME",
+      "description": "デジタル庁はきょう、行政オンラインサービス「マイナポータル」への不正アクセスで、およそ30万人分の個人情報が漏えいした可能性があるとあきらかにしました。",
+      "_glink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fcUtUX2tuWlRIQzBJaUVrcXpDOVBOZ0JoSXRuSlgwTExvdXZZRlpEVjMxOVpCRkdUVHF2NGNkRG8xcFdzeXItdnZUY0UxRk9PczJ1VlRhSzBMckRW?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fcUtUX2tuWlRIQzBJaUVrcXpDOVBOZ0JoSXRuSlgwTExvdXZZRlpEVjMxOVpCRkdUVHF2NGNkRG8xcFdzeXItdnZUY0UxRk9PczJ1VlRhSzBMckRW?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -532,16 +543,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT09OR3ZyMFFra3ZfcnlIRzhNUHFFR2pHQVRlY1ZmRXBIQWF5NEVTbV9MZ0FPZ0wwYmFZMlNvUkxqY2dEc25UTkJtTnZhTnlvTjNJUVFNT25pZUJnTm9PMEJfWHdCcG5PSTlCZ2R3NElhdjRpMGloWk5KOWlJY3g3NTQ4Z3JVRDVGaEhRNU13SlUxZDFzQUxUZVEzZ2g2SXNnMnc?oc=5",
       "category": "一般",
       "topic": "insurance"
-    },
-    {
-      "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました",
-      "link": "https://www.digital.go.jp/policies/mynumber/local-government/info",
-      "pub_date": "2026-12-18T15:00:00+09:00",
-      "source": "デジタル庁",
-      "description": "ポケットサイン株式会社（本社：東京都新宿区、代表取締役：梅本滉嗣、以下「当社」）が提供する自治体公式アプリ「ポケットサイン」は、2026年9月14日、マイナンバーカードによる登録者数が累計300万人を突破しました。 この300万人は、いずれもマイ ...",
-      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-      "category": "統計",
-      "topic": "mynumber"
     }
   ],
   "total": 500
