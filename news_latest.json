@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-27T00:33:35+09:00",
+  "updated": "2026-12-27T13:38:26+09:00",
   "articles": [
+    {
+      "title": "マイナポータルの電子申請で約30万人分の情報漏えいの恐れ - やしおん",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LZDAyMHlhb3hBNnVBakpCUTZSd3U0aWZUcUJ2dEVMd3hnNUZVTXlCbllFbG90ZFIzYXdvb2xjV0E2WlU?oc=5",
+      "pub_date": "2026-12-27T12:00:14+09:00",
+      "source": "やしおん",
+      "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LZDAyMHlhb3hBNnVBakpCUTZSd3U0aWZUcUJ2dEVMd3hnNUZVTXlCbllFbG90ZFIzYXdvb2xjV0E2WlU?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LZDAyMHlhb3hBNnVBakpCUTZSd3U0aWZUcUJ2dEVMd3hnNUZVTXlCbllFbG90ZFIzYXdvb2xjV0E2WlU?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "マイナポータル不正アクセス、電子申請で約30万人分漏えい可能性 法人設立や税・社保手続きにも影響 - liv-plus.jp",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
+      "pub_date": "2026-12-27T05:18:33+09:00",
+      "source": "liv-plus.jp",
+      "description": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
+      "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
     {
       "title": "マイナポータルの電子申請に不正アクセス、 - テレポート株式会社",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNRkhFa21wYkY1dHdOVFFSQXgxYXp1dWJpeXVRMWZfS0t4cFZNY2toeXRVbm9mYWtOZi16YXgtVjVLWU1PdFB6VkRKTEg1enNydllyc243NURqLVd6SzVJNnRzZ1dKaUJHQ2Q0VA?oc=5",
@@ -519,28 +541,6 @@
       "description": "厚生労働省は９日、生活保護費のうち医療費に関する有識者検討会で、受給者がマイナンバーカードを持たずに医療機関を受診した際に手数料を徴収する案を「論点」として示した。有識者からは、カード取得は任意であるほか、受給者のみを徴収対象とするのは不公平であるこ ...",
       "_glink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXdDNVdBS1U2RUM3N2pBQzFDdEppcDVXZ2pUZkxDYmxSM2tocGZHNWN3MnRHeERBTXA2RGY0c29fenFOY0lOM01BVXYzdTVtMDh3SXlFSzFxaG1heXJyaWVPVkVRajQ0eDdMeFhCZkdpWDVOM0Q4RkhCN2VKZ1ZBQ1NQZHIzVnFO?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXdDNVdBS1U2RUM3N2pBQzFDdEppcDVXZ2pUZkxDYmxSM2tocGZHNWN3MnRHeERBTXA2RGY0c29fenFOY0lOM01BVXYzdTVtMDh3SXlFSzFxaG1heXJyaWVPVkVRajQ0eDdMeFhCZkdpWDVOM0Q4RkhCN2VKZ1ZBQ1NQZHIzVnFO?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "医療扶助のオンライン資格確認について - 加古川市",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3VoQ2RyUmpmd2FSY2dyZG9WMW1HODZSZzlmYVZleGZlUWJIWEppajhTaGlxbjRLSkxGYmFaTFpwWXBoQVBIMFBFMGpkMW15cnZKdW1xMzM4M09OVUtEdTlkR1V1V2oyNWs1VHN5UWxtY25hWklwSmgyRkxsdnphZWdlNUxSU2JZX0wwYUN3WTZoQQ?oc=5",
-      "pub_date": "2026-12-18T16:58:05+09:00",
-      "source": "加古川市",
-      "description": "株式会社アイ・オー・データ機器（本社：石川県金沢市、代表取締役会長：細野 昭雄、以下、アイ・オー・データ）は ...",
-      "_glink": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3VoQ2RyUmpmd2FSY2dyZG9WMW1HODZSZzlmYVZleGZlUWJIWEppajhTaGlxbjRLSkxGYmFaTFpwWXBoQVBIMFBFMGpkMW15cnZKdW1xMzM4M09OVUtEdTlkR1V1V2oyNWs1VHN5UWxtY25hWklwSmgyRkxsdnphZWdlNUxSU2JZX0wwYUN3WTZoQQ?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN3VoQ2RyUmpmd2FSY2dyZG9WMW1HODZSZzlmYVZleGZlUWJIWEppajhTaGlxbjRLSkxGYmFaTFpwWXBoQVBIMFBFMGpkMW15cnZKdW1xMzM4M09OVUtEdTlkR1V1V2oyNWs1VHN5UWxtY25hWklwSmgyRkxsdnphZWdlNUxSU2JZX0wwYUN3WTZoQQ?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "医療扶助のオンライン資格確認について - 加古川市",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT09OR3ZyMFFra3ZfcnlIRzhNUHFFR2pHQVRlY1ZmRXBIQWF5NEVTbV9MZ0FPZ0wwYmFZMlNvUkxqY2dEc25UTkJtTnZhTnlvTjNJUVFNT25pZUJnTm9PMEJfWHdCcG5PSTlCZ2R3NElhdjRpMGloWk5KOWlJY3g3NTQ4Z3JVRDVGaEhRNU13SlUxZDFzQUxUZVEzZ2g2SXNnMnc?oc=5",
-      "pub_date": "2026-12-18T16:58:05+09:00",
-      "source": "加古川市",
-      "description": "株式会社アイ・オー・データ機器（本社：石川県金沢市、代表取締役会長：細野 昭雄、以下、アイ・オー・データ）は ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT09OR3ZyMFFra3ZfcnlIRzhNUHFFR2pHQVRlY1ZmRXBIQWF5NEVTbV9MZ0FPZ0wwYmFZMlNvUkxqY2dEc25UTkJtTnZhTnlvTjNJUVFNT25pZUJnTm9PMEJfWHdCcG5PSTlCZ2R3NElhdjRpMGloWk5KOWlJY3g3NTQ4Z3JVRDVGaEhRNU13SlUxZDFzQUxUZVEzZ2g2SXNnMnc?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT09OR3ZyMFFra3ZfcnlIRzhNUHFFR2pHQVRlY1ZmRXBIQWF5NEVTbV9MZ0FPZ0wwYmFZMlNvUkxqY2dEc25UTkJtTnZhTnlvTjNJUVFNT25pZUJnTm9PMEJfWHdCcG5PSTlCZ2R3NElhdjRpMGloWk5KOWlJY3g3NTQ4Z3JVRDVGaEhRNU13SlUxZDFzQUxUZVEzZ2g2SXNnMnc?oc=5",
       "category": "一般",
       "topic": "insurance"
     }

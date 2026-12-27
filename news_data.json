@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-27T00:33:35+09:00",
+  "updated": "2026-12-27T13:38:26+09:00",
   "articles": [
+    {
+      "title": "マイナポータルの電子申請で約30万人分の情報漏えいの恐れ - やしおん",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LZDAyMHlhb3hBNnVBakpCUTZSd3U0aWZUcUJ2dEVMd3hnNUZVTXlCbllFbG90ZFIzYXdvb2xjV0E2WlU?oc=5",
+      "pub_date": "2026-12-27T12:00:14+09:00",
+      "source": "やしおん",
+      "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LZDAyMHlhb3hBNnVBakpCUTZSd3U0aWZUcUJ2dEVMd3hnNUZVTXlCbllFbG90ZFIzYXdvb2xjV0E2WlU?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LZDAyMHlhb3hBNnVBakpCUTZSd3U0aWZUcUJ2dEVMd3hnNUZVTXlCbllFbG90ZFIzYXdvb2xjV0E2WlU?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "マイナポータル不正アクセス、電子申請で約30万人分漏えい可能性 法人設立や税・社保手続きにも影響 - liv-plus.jp",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
+      "pub_date": "2026-12-27T05:18:33+09:00",
+      "source": "liv-plus.jp",
+      "description": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
+      "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
     {
       "title": "マイナポータルの電子申請に不正アクセス、 - テレポート株式会社",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNRkhFa21wYkY1dHdOVFFSQXgxYXp1dWJpeXVRMWZfS0t4cFZNY2toeXRVbm9mYWtOZi16YXgtVjVLWU1PdFB6VkRKTEg1enNydllyc243NURqLVd6SzVJNnRzZ1dKaUJHQ2Q0VA?oc=5",
@@ -1908,6 +1930,17 @@
       "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0STFFcWEzVFV3dE1PTnMzOERtTk8wS2ZyT2czeHJnc29LZUJRVktYVTZ5T0VRQndUMmJmQVBHek9UWnJrZThFejJOeHc?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0STFFcWEzVFV3dE1PTnMzOERtTk8wS2ZyT2czeHJnc29LZUJRVktYVTZ5T0VRQndUMmJmQVBHek9UWnJrZThFejJOeHc?oc=5",
       "category": "統計",
+      "topic": "insurance"
+    },
+    {
+      "title": "ライフネット生命は、仮想マイナポータルデータを活用した給付金請求勧奨業務の実証（PoC）を開始 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iaFZSVUlvZFlKeGRMNzRfUkJkY2tIRjFSVzZ4emZTZEV0TGdUeHN0R1Z0R1N4OFRxY05ZWS12ZjF1TlE5TjFTYjlmdkFMRW1RVThlR3llWVlvTWZuZzlOQWVReXBTaW5YbTFN?oc=5",
+      "pub_date": "2026-12-01T17:00:00+09:00",
+      "source": "PR TIMES",
+      "description": "ライフネット生命では、すべてのご契約者さまを対象に年1回「ライフネット生命レター」をお送りし、請求できる入院・手術などがないか確認する機会を作っています。しかし、一律の案内に留まるため、個々の診療内容に合わせた給付金の受取可否の提示までは至っていない ...",
+      "_glink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iaFZSVUlvZFlKeGRMNzRfUkJkY2tIRjFSVzZ4emZTZEV0TGdUeHN0R1Z0R1N4OFRxY05ZWS12ZjF1TlE5TjFTYjlmdkFMRW1RVThlR3llWVlvTWZuZzlOQWVReXBTaW5YbTFN?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iaFZSVUlvZFlKeGRMNzRfUkJkY2tIRjFSVzZ4emZTZEV0TGdUeHN0R1Z0R1N4OFRxY05ZWS12ZjF1TlE5TjFTYjlmdkFMRW1RVThlR3llWVlvTWZuZzlOQWVReXBTaW5YbTFN?oc=5",
+      "category": "一般",
       "topic": "insurance"
     },
     {
@@ -5422,39 +5455,6 @@
       "description": "マイナ保険証で患者の保険資格を確かめる「オンライン資格確認」などを医療機関に義務付けた厚生労働省令は違法として、医師や歯科医師らが国を相手取り、義務がないことの確認を求めた訴訟の控訴審判決で、東京高裁は16日、義務化は適法とした一審東京地裁判決を踏襲し請求を棄却した。",
       "_glink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZalpaajhWTlBxWV9TUE9SV1VnVldKZUJVQjAtVnQ4UVFqY1M3N2VHY2pZbTFrdTVFZ3FrYTIyTWlyZVVEVE9UVnczVnp2bmxpQVFz?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZalpaajhWTlBxWV9TUE9SV1VnVldKZUJVQjAtVnQ4UVFqY1M3N2VHY2pZbTFrdTVFZ3FrYTIyTWlyZVVEVE9UVnczVnp2bmxpQVFz?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "決算特別委員会４日目後期高齢者医療会計について - 選挙ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56aUk0X3JXZWNTdU1obmY0cFVXVGhzRDlCVTJpZWRMeWFOTXF4bHhPN2Z6dzdaUnpHUXZJSVVBU251SE1xMHNqTFRVd0tfb1h3blN2VXVUekZ2a25HbXJv?oc=5",
-      "pub_date": "2026-09-16T18:28:37+09:00",
-      "source": "選挙ドットコム",
-      "description": "75歳以上の方の後期高齢者医療制度の保険料は、年金から自動的に引かれているケースが多いのではないでしょうか。手続きが要らない分、そのままにしている方も少なくありません。 【画像で見る】控除を家族側に移した場合に軽くなる税額の目安厚生 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56aUk0X3JXZWNTdU1obmY0cFVXVGhzRDlCVTJpZWRMeWFOTXF4bHhPN2Z6dzdaUnpHUXZJSVVBU251SE1xMHNqTFRVd0tfb1h3blN2VXVUekZ2a25HbXJv?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56aUk0X3JXZWNTdU1obmY0cFVXVGhzRDlCVTJpZWRMeWFOTXF4bHhPN2Z6dzdaUnpHUXZJSVVBU251SE1xMHNqTFRVd0tfb1h3blN2VXVUekZ2a25HbXJv?oc=5",
-      "category": "政治",
-      "topic": "mynumber"
-    },
-    {
-      "title": "マイナ保険証義務化、二審も「適法」＝医師らの訴え退ける―東京高裁 - 時事メディカル",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iXzJMbkhhcy1mREl6UlY1WmhQb0lxa1l6WUdweGtwMUVXY2ZjSlNicDlXZU52bjR3TnlkUVdDWFBLYzhYTjVpMGhCNA?oc=5",
-      "pub_date": "2026-09-16T18:22:53+09:00",
-      "source": "時事メディカル",
-      "description": "マイナンバーカードに健康保険証の機能を持たせた「マイナ保険証」が利用できる体制の整備などを医療機関に義務付けたのは違法として、医師ら１２３０人が国に義務の無効確認と１人当たり１０万円の損害賠償を求めた訴訟の控訴審判決が１６日、東京高裁であった。",
-      "_glink": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iXzJMbkhhcy1mREl6UlY1WmhQb0lxa1l6WUdweGtwMUVXY2ZjSlNicDlXZU52bjR3TnlkUVdDWFBLYzhYTjVpMGhCNA?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iXzJMbkhhcy1mREl6UlY1WmhQb0lxa1l6WUdweGtwMUVXY2ZjSlNicDlXZU52bjR3TnlkUVdDWFBLYzhYTjVpMGhCNA?oc=5",
-      "category": "制度変更",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナ保険証義務化、二審も「適法」 医師らの訴え退ける 東京高裁（時事通信） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04SkpHUk55VlJQNEE0UllBYzVaQjhQbHpfaHVuMGhrZFMweFdzUTFacWVlbmxUTVNUZjRmOGZ2MWRDSWN2a3FkWkFEMGlld095RmM4RkVJMV9ZcVBHdE5iaHpxU21nS1VhNldLUWhOU1ZPWktWOWlmVThaWjBGcUk?oc=5",
-      "pub_date": "2026-09-16T18:16:14+09:00",
-      "source": "Yahoo!ニュース",
-      "description": "政府は、今年度から介護保険証とマイナンバーカードを一体化し、マイナカードのみで資格確認できる仕組みの導入を進めている。介護情報を電子データ化してシステム上で共有し、介護サービスの向上や事業所の負担軽減につなげる狙いがある。新 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04SkpHUk55VlJQNEE0UllBYzVaQjhQbHpfaHVuMGhrZFMweFdzUTFacWVlbmxUTVNUZjRmOGZ2MWRDSWN2a3FkWkFEMGlld095RmM4RkVJMV9ZcVBHdE5iaHpxU21nS1VhNldLUWhOU1ZPWktWOWlmVThaWjBGcUk?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04SkpHUk55VlJQNEE0UllBYzVaQjhQbHpfaHVuMGhrZFMweFdzUTFacWVlbmxUTVNUZjRmOGZ2MWRDSWN2a3FkWkFEMGlld095RmM4RkVJMV9ZcVBHdE5iaHpxU21nS1VhNldLUWhOU1ZPWktWOWlmVThaWjBGcUk?oc=5",
       "category": "制度変更",
       "topic": "insurance"
     }
