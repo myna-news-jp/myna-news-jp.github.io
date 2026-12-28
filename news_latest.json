@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-28T14:00:38+09:00",
+  "updated": "2026-12-29T04:49:23+09:00",
   "articles": [
+    {
+      "title": "【マイナポータル】電子申請に不正アクセス、約30万人に漏えいの可能性《止まっている手続き・使える機能》 - LIMO | くらしとお金の経済メディア",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WeFNWcTVfc2djeTFwMmFFeVNTTTlhck56T21JaXZjc3NYb2g4bFhDT3dVYUtYQXRQOFcxZjl2OUlISG10VllWMjlrUS0?oc=5",
+      "pub_date": "2026-12-29T04:06:00+09:00",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "description": "●12月19日に検知、電子申請などを停止 デジタル庁によると、12月19日に、マイナポータルから利用できる申請システムで複数のエラーを検知しました。調査で不正アクセスが分かり、同じ日のうちに電子申請サービスと 法人設立等ワンストップサービス ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WeFNWcTVfc2djeTFwMmFFeVNTTTlhck56T21JaXZjc3NYb2g4bFhDT3dVYUtYQXRQOFcxZjl2OUlISG10VllWMjlrUS0?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WeFNWcTVfc2djeTFwMmFFeVNTTTlhck56T21JaXZjc3NYb2g4bFhDT3dVYUtYQXRQOFcxZjl2OUlISG10VllWMjlrUS0?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "マイナポータルの一部機能停止に伴う各種申請・届出等への対応について",
+      "link": "https://www.digital.go.jp/press/20261228_01",
+      "pub_date": "2026-12-28T20:18:52+09:00",
+      "source": "デジタル庁",
+      "description": "デジタル庁は不正アクセスを検知し、マイナポータルの引越しやパスポートなどの電子申請を停止しています。国税庁のe-Taxは、サーバー証明書の更新のため12月26日の0時から10時まで利用できません。止まっている手続き、急ぐ人の代わりの方法、年末年始の予 ...",
+      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "住民サービス停止続く マイナポータル、長期化懸念（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DYmhfeVlSUkd6cnJueVlZQkZST0RmWV9HdUM5Qlk4Q3lFYW9kNzlRNm51ZExZUGM0UFhZdUpBZWhYa1BqTnltb1pUY08wc0hHRkJkc2ZmZGREZDJqdk5zNG5BbVJrWXVpOG9DLXIyWWI2cWJEYy1vdDJlVUg3Q28?oc=5",
+      "pub_date": "2026-12-28T17:09:13+09:00",
+      "source": "Yahoo!ニュース",
+      "description": "マイナンバーカード取得者向けサイト「マイナポータル」の関連システムに対する不正アクセスの影響で、引っ越し手続きやパスポート、年金の各種申請を含むオンライン住民サービスが停止している。",
+      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DYmhfeVlSUkd6cnJueVlZQkZST0RmWV9HdUM5Qlk4Q3lFYW9kNzlRNm51ZExZUGM0UFhZdUpBZWhYa1BqTnltb1pUY08wc0hHRkJkc2ZmZGREZDJqdk5zNG5BbVJrWXVpOG9DLXIyWWI2cWJEYy1vdDJlVUg3Q28?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DYmhfeVlSUkd6cnJueVlZQkZST0RmWV9HdUM5Qlk4Q3lFYW9kNzlRNm51ZExZUGM0UFhZdUpBZWhYa1BqTnltb1pUY08wc0hHRkJkc2ZmZGREZDJqdk5zNG5BbVJrWXVpOG9DLXIyWWI2cWJEYy1vdDJlVUg3Q28?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
     {
       "title": "マイナポータルの電子申請で約30万人分の情報漏えいの恐れ - やしおん",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LZDAyMHlhb3hBNnVBakpCUTZSd3U0aWZUcUJ2dEVMd3hnNUZVTXlCbllFbG90ZFIzYXdvb2xjV0E2WlU?oc=5",
@@ -172,6 +204,17 @@
       "description": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復 ...",
       "_glink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MX09lRGJsWV9PekpfUXQyQklUQVgxT21KV2lTTFJLMnEzNWFXR0ZNcVgxQi00U2I0RTlXYmEyQVh2MUd1ZWUyOFJnc2w0M0s5SnhUVTlOUTJaN1dKcmVJRU5PRlE?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MX09lRGJsWV9PekpfUXQyQklUQVgxT21KV2lTTFJLMnEzNWFXR0ZNcVgxQi00U2I0RTlXYmEyQVh2MUd1ZWUyOFJnc2w0M0s5SnhUVTlOUTJaN1dKcmVJRU5PRlE?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス（朝日新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NMXhJeGs1ZlppbnRZTnpWem9lcjYyU1NaYlM0QUR5Q0RsVzR0TndqU0lGVGY3eU5UZzZCNnFORWRzTU5zaFV0R0M4Y0lwSEsxT0YyWVEya1JHQ3VnTldocmJxZVFSY19QQjcxNUR4STVIXzNaZnJ4b2M0Mmo4aE0?oc=5",
+      "pub_date": "2026-12-25T13:51:26+09:00",
+      "source": "Yahoo!ニュース",
+      "description": "マイナンバーカード取得者向けの行政手続きサイト「マイナポータル」の電子申請システムに対する不正アクセスを巡り、デジタル庁は25日、約30万人分の個人情報が漏えいした可能性があると発表した。マイナンバー9000人分も含まれるとしている。",
+      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NMXhJeGs1ZlppbnRZTnpWem9lcjYyU1NaYlM0QUR5Q0RsVzR0TndqU0lGVGY3eU5UZzZCNnFORWRzTU5zaFV0R0M4Y0lwSEsxT0YyWVEya1JHQ3VnTldocmJxZVFSY19QQjcxNUR4STVIXzNaZnJ4b2M0Mmo4aE0?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NMXhJeGs1ZlppbnRZTnpWem9lcjYyU1NaYlM0QUR5Q0RsVzR0TndqU0lGVGY3eU5UZzZCNnFORWRzTU5zaFV0R0M4Y0lwSEsxT0YyWVEya1JHQ3VnTldocmJxZVFSY19QQjcxNUR4STVIXzNaZnJ4b2M0Mmo4aE0?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -499,50 +542,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IQkFXM3VjYUJUS29nVEpnbzM1Yk9BVFJWSHR0RXp4cE5NQzMzN2xiVlhycHJOWUw4aVZHSXNzYS1ucGNrZ3ZtWW9waExZbmpyWGp1eHJ3?oc=5",
       "category": "一般",
       "topic": "insurance"
-    },
-    {
-      "title": "マイナ保険証利用件数の割合は52.78％ 26年11月 - 全国保険医団体連合会",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44dVlXcDQ1VGhUUUZNbURpTWRWcS13bER1dmhORmloYWhUb1VLdjJ2dl9zUDVERDhERmt0RVBkeGdUT25Pa1BZOWJXNjZycC1Wa0NULXQ4a1kxVUhTYmp3S2x3?oc=5",
-      "pub_date": "2026-12-20T10:39:05+09:00",
-      "source": "全国保険医団体連合会",
-      "description": "2026年11月のオンライン資格確認の利用件数に占めるマイナ保険証の利用件数の割合は52.78％でした。",
-      "_glink": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44dVlXcDQ1VGhUUUZNbURpTWRWcS13bER1dmhORmloYWhUb1VLdjJ2dl9zUDVERDhERmt0RVBkeGdUT25Pa1BZOWJXNjZycC1Wa0NULXQ4a1kxVUhTYmp3S2x3?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44dVlXcDQ1VGhUUUZNbURpTWRWcS13bER1dmhORmloYWhUb1VLdjJ2dl9zUDVERDhERmt0RVBkeGdUT25Pa1BZOWJXNjZycC1Wa0NULXQ4a1kxVUhTYmp3S2x3?oc=5",
-      "category": "統計",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナ保険証があれば入院費は全部上限まで？限度額情報への同意と対象外を確認 - DXマガジン",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
-      "pub_date": "2026-12-19T19:02:47+09:00",
-      "source": "DXマガジン",
-      "description": "2026年8月診療分からの高額療養費の上限で計算すると、70歳未満で年収約370万〜約770万円の人が1か月に医療費60万円の治療を受けた月、窓口ではまず3割の18万円を払うことになりますが、マイナ保険証か「限度額適用認定証」を出せば支払いは上限の8万8940円で済みます。",
-      "_glink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bWNGNjhpd2lsR1JFazVVbDd3NGFGQWxfSEtlTGdJSUxXZ1RoeGc2bVlHYWVaa3RNTWJRQ0FJNWNQaGt3UDFnODRWNzd1cHN5MU1GUQ?oc=5",
-      "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "現在公開中のオンライン申請一覧 - 近江八幡市",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
-      "pub_date": "2026-12-19T17:00:00+09:00",
-      "source": "近江八幡市",
-      "description": "",
-      "_glink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1Jad0pMcXgzMnZaY1pTaS1vTGVsY2N4UWZJNU9UME5KTFlEN2Z4QUt6R2JwSEo3ckdEV241Sk9UZVg5Rm5HUDVLbFhJVm1XLUVBaGFQMDJpVDZRcEd5ZVRzUEpWTFdrVGNDVXF3UzBjVkNLZENtU0E2c3BGRXZrRWhqN09OVUJscFlVX2NubFpDaFZ1cE0wNkxISDZyYWxjbVdB?oc=5",
-      "category": "一般",
-      "topic": "mynumber"
-    },
-    {
-      "title": "スマホのマイナンバーカード、2026年10月1日時点の保有は「1007万765枚」。1年前の338万834枚から約3倍に - LIMO | くらしとお金の経済メディア",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
-      "pub_date": "2026-12-19T13:33:00+09:00",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "description": "2026年10月1日時点で、スマートフォンのマイナンバーカードの保有枚数は1007万765枚でした。デジタル庁が12月4日に更新した「マイナンバーカードの普及と利活用に関するダッシュボード」の数字です。",
-      "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11czZ2V3JZLXJtamttVl9QdTJ3c2NCZWlpemhNWWFDYzB3UGk5QUFlQkxxNm9GbkQ4MHlFN2R5ZGJwS1MxcmdoM2VMNFE?oc=5",
-      "category": "一般",
-      "topic": "mynumber"
     }
   ],
   "total": 500
