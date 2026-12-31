@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:51:39+09:00",
+  "updated": "2026-12-31T14:16:06+09:00",
   "articles": [
     {
       "title": "『マイナポータル』が12月29日から1月4日朝まで全機能を計画停止、マイナ保険証の受付は利用可能 - AppBank",
@@ -162,6 +162,17 @@
       "description": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
       "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "社説：マイナ漏洩 国民不安軽んじた政府の失態 - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TNXRHcGRaWVlVQ3RiSFNmZzBtcDJ4MFp5ZjZ1MzlSSW5KekxCX0ZHSDJRYVBNbHlHUzdzVm42QkRwVlhuVFJNV3k0TENYVVM4bWJhb2pNOEo3Q1VRSXo4QVFfWnBuakU?oc=5",
+      "pub_date": "2026-12-27T05:00:00+09:00",
+      "source": "読売新聞",
+      "description": "【読売新聞】　国民の８割超が所持するマイナンバーカードの専用サイト「マイナポータル」のシステムが不正アクセスを受け、約３０万人分もの個人情報が漏えいした可能性があることが判明し、カード利用者からは不安の声が上がった。サイトやカードを ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TNXRHcGRaWVlVQ3RiSFNmZzBtcDJ4MFp5ZjZ1MzlSSW5KekxCX0ZHSDJRYVBNbHlHUzdzVm42QkRwVlhuVFJNV3k0TENYVVM4bWJhb2pNOEo3Q1VRSXo4QVFfWnBuakU?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TNXRHcGRaWVlVQ3RiSFNmZzBtcDJ4MFp5ZjZ1MzlSSW5KekxCX0ZHSDJRYVBNbHlHUzdzVm42QkRwVlhuVFJNV3k0TENYVVM4bWJhb2pNOEo3Q1VRSXo4QVFfWnBuakU?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -2193,6 +2204,17 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0STFFcWEzVFV3dE1PTnMzOERtTk8wS2ZyT2czeHJnc29LZUJRVktYVTZ5T0VRQndUMmJmQVBHek9UWnJrZThFejJOeHc?oc=5",
       "category": "統計",
       "topic": "insurance"
+    },
+    {
+      "title": "プレスリリース：ライフネット生命は、仮想マイナポータルデータを活用した給付金請求勧奨業務の実証（PoC）を開始（PR TIMES） - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50YVVsVmpwVVFUQWtzZUlNNEtrWWxHQVR0c3BVdmdjdC0wZ2tFZUVUeE5oTnk3cmkzZy1NOWhVYkRKUnhDSVlKc1dJY0JTWEtWVDZqVXNaRTVwYlc1MDAtU1J0LUdwbFFk?oc=5",
+      "pub_date": "2026-12-01T17:00:00+09:00",
+      "source": "毎日新聞",
+      "description": "【プレスリリース】発表日:2026年12月01日ライフネット生命は、仮想マイナポータルデータを活用した給付金請求勧奨業務の実証（PoC）を開始「請求漏れゼロ」を目指し、年1回の請求勧奨から個別のプッシュ型へ転換ライフネット生命保険株式会社（ https://www.lifenet-seimei.co…",
+      "_glink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50YVVsVmpwVVFUQWtzZUlNNEtrWWxHQVR0c3BVdmdjdC0wZ2tFZUVUeE5oTnk3cmkzZy1NOWhVYkRKUnhDSVlKc1dJY0JTWEtWVDZqVXNaRTVwYlc1MDAtU1J0LUdwbFFk?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50YVVsVmpwVVFUQWtzZUlNNEtrWWxHQVR0c3BVdmdjdC0wZ2tFZUVUeE5oTnk3cmkzZy1NOWhVYkRKUnhDSVlKc1dJY0JTWEtWVDZqVXNaRTVwYlc1MDAtU1J0LUdwbFFk?oc=5",
+      "category": "一般",
+      "topic": "mynumber"
     },
     {
       "title": "ライフネット生命は、仮想マイナポータルデータを活用した給付金請求勧奨業務の実証（PoC）を開始 - PR TIMES",
@@ -5433,28 +5455,6 @@
       "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uZDAwUGxLeXMxVFNPbFZOdDZxbWxDZWQzLVpMRjZfWHBPQkNmWnRFZmN3d0RYRGpYQjdRd3Z0c1dOQkhQbGwyOThjWWtDeWtKNDlOZk1yVlgtbUVaeW5ieXpuQ3JRcmhYa0cyMUZ2QV9DaEI2dWotX0pWeFR4Vzg?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uZDAwUGxLeXMxVFNPbFZOdDZxbWxDZWQzLVpMRjZfWHBPQkNmWnRFZmN3d0RYRGpYQjdRd3Z0c1dOQkhQbGwyOThjWWtDeWtKNDlOZk1yVlgtbUVaeW5ieXpuQ3JRcmhYa0cyMUZ2QV9DaEI2dWotX0pWeFR4Vzg?oc=5",
       "category": "使い方",
-      "topic": "insurance"
-    },
-    {
-      "title": "マイナ保険証への移行後も「紙の書類」が必要 指定難病患者の更新手続きで混乱 - FNNプライムオンライン",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5QjVUc2xkVGxxR0Y0dWZBblIxbUlHWmZjZ0VFeUZWZ0xMWTNtb3lHMGRMbkZRY1BfMkhHTUZQMkdsdnFLaUpKamVFZmNJQQ?oc=5",
-      "pub_date": "2026-09-28T17:18:00+09:00",
-      "source": "FNNプライムオンライン",
-      "description": "指定難病の患者が、医療費の助成を受けるために必要な受給者証の更新手続きをめぐり、マイナ保険証への移行後も紙の書類の提出が求められ、患者や家族から戸惑いの声が上がっていることがわかりました。",
-      "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5QjVUc2xkVGxxR0Y0dWZBblIxbUlHWmZjZ0VFeUZWZ0xMWTNtb3lHMGRMbkZRY1BfMkhHTUZQMkdsdnFLaUpKamVFZmNJQQ?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5QjVUc2xkVGxxR0Y0dWZBblIxbUlHWmZjZ0VFeUZWZ0xMWTNtb3lHMGRMbkZRY1BfMkhHTUZQMkdsdnFLaUpKamVFZmNJQQ?oc=5",
-      "category": "使い方",
-      "topic": "insurance"
-    },
-    {
-      "title": "自治体の事務負担を軽減！介護保険証とマイナンバーカード一体化を徹底解説 - ポケットサイン株式会社",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yaFJ4b0xCenZ4UkRXTHdvNlR5TVJZT2I3cjVlaTV6ajBSeHVPVll5QkpldlctUnVpaWd5TGYyZjFHMkthVThr?oc=5",
-      "pub_date": "2026-09-28T16:00:00+09:00",
-      "source": "ポケットサイン株式会社",
-      "description": "政府は、今年度から介護保険証とマイナンバーカードを一体化し、マイナカードのみで資格確認できる仕組みの導入を進めている。介護情報を電子データ化してシステム上で共有し、介護サービスの向上や事業所の負担軽減につなげる狙いがある。新 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yaFJ4b0xCenZ4UkRXTHdvNlR5TVJZT2I3cjVlaTV6ajBSeHVPVll5QkpldlctUnVpaWd5TGYyZjFHMkthVThr?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yaFJ4b0xCenZ4UkRXTHdvNlR5TVJZT2I3cjVlaTV6ajBSeHVPVll5QkpldlctUnVpaWd5TGYyZjFHMkthVThr?oc=5",
-      "category": "一般",
       "topic": "insurance"
     }
   ]

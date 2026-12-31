@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:51:39+09:00",
+  "updated": "2026-12-31T14:16:06+09:00",
   "articles": [
     {
       "title": "『マイナポータル』が12月29日から1月4日朝まで全機能を計画停止、マイナ保険証の受付は利用可能 - AppBank",
@@ -162,6 +162,17 @@
       "description": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
       "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWdla3gwdlVEN0ZvTEZ4MThHTVl1a0VITE16Ym9MS210eFd2bUdsTF9YYk1oTnJfNWUwdEVGUTREdEl1UXpkbVluQ3BOUQ?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "社説：マイナ漏洩 国民不安軽んじた政府の失態 - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TNXRHcGRaWVlVQ3RiSFNmZzBtcDJ4MFp5ZjZ1MzlSSW5KekxCX0ZHSDJRYVBNbHlHUzdzVm42QkRwVlhuVFJNV3k0TENYVVM4bWJhb2pNOEo3Q1VRSXo4QVFfWnBuakU?oc=5",
+      "pub_date": "2026-12-27T05:00:00+09:00",
+      "source": "読売新聞",
+      "description": "【読売新聞】　国民の８割超が所持するマイナンバーカードの専用サイト「マイナポータル」のシステムが不正アクセスを受け、約３０万人分もの個人情報が漏えいした可能性があることが判明し、カード利用者からは不安の声が上がった。サイトやカードを ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TNXRHcGRaWVlVQ3RiSFNmZzBtcDJ4MFp5ZjZ1MzlSSW5KekxCX0ZHSDJRYVBNbHlHUzdzVm42QkRwVlhuVFJNV3k0TENYVVM4bWJhb2pNOEo3Q1VRSXo4QVFfWnBuakU?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TNXRHcGRaWVlVQ3RiSFNmZzBtcDJ4MFp5ZjZ1MzlSSW5KekxCX0ZHSDJRYVBNbHlHUzdzVm42QkRwVlhuVFJNV3k0TENYVVM4bWJhb2pNOEo3Q1VRSXo4QVFfWnBuakU?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -533,17 +544,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44dllJNUw4RWl5blBDWmFJNS1QSmxMdzhSb3dTMUtfX01vYnVUZ0hmemRWUktEdGVUeThRRmF6N1Z1Sl9rVUdUbmwwYVZZdHRTaXN5ajk4NG56QlVXQlBrSUNJczJ4S19naEdWb1FBU3JDQQ?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
-    },
-    {
-      "title": "生活保護受給者のオンライン資格確認 過半数の区市町村で稼働 - 東京歯科保険医協会",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QbTdHV0R5Z05OV3ZtcTRvWmpCcmVUTlRQQkpUY2F4Wk9wQ3BvVTNQME1oNzlkd0RWcEdsQTVGZjB5NVd5NUhRc1lGR3dNZw?oc=5",
-      "pub_date": "2026-12-23T11:16:58+09:00",
-      "source": "東京歯科保険医協会",
-      "description": "寒さが厳しくなり、風邪やインフルエンザなど、体調を崩しやすい季節になりました。",
-      "_glink": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QbTdHV0R5Z05OV3ZtcTRvWmpCcmVUTlRQQkpUY2F4Wk9wQ3BvVTNQME1oNzlkd0RWcEdsQTVGZjB5NVd5NUhRc1lGR3dNZw?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QbTdHV0R5Z05OV3ZtcTRvWmpCcmVUTlRQQkpUY2F4Wk9wQ3BvVTNQME1oNzlkd0RWcEdsQTVGZjB5NVd5NUhRc1lGR3dNZw?oc=5",
-      "category": "一般",
-      "topic": "insurance"
     }
   ],
   "total": 500
