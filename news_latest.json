@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:40:13+09:00",
+  "updated": "2027-01-02T02:09:06+09:00",
   "articles": [
     {
       "title": "マイナポータル停止でも保険証の受付は対象外！ 1/4以降も続く停止機能を確認 - DXマガジン",
@@ -340,6 +340,17 @@
       "topic": "insurance"
     },
     {
+      "title": "教える人のためのデジタル情報ひろば - デジタル庁",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81RWU4QW5GV1lhTXBNTEdFS1MyVUJ2a2V4dUgzQUUxb3NfNE1rbHI2eGxaREhvdVI5LTBSZUpDT0lndldvZ29kazNGVVpWZEZ0QVpxTUpRSVhOS2ZMdG5kakRMeGF4bUJWNmRIbk5DTWRkeUZQTWc?oc=5",
+      "pub_date": "2026-12-25T17:00:00+09:00",
+      "source": "デジタル庁",
+      "description": "",
+      "_glink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81RWU4QW5GV1lhTXBNTEdFS1MyVUJ2a2V4dUgzQUUxb3NfNE1rbHI2eGxaREhvdVI5LTBSZUpDT0lndldvZ29kazNGVVpWZEZ0QVpxTUpRSVhOS2ZMdG5kakRMeGF4bUJWNmRIbk5DTWRkeUZQTWc?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81RWU4QW5GV1lhTXBNTEdFS1MyVUJ2a2V4dUgzQUUxb3NfNE1rbHI2eGxaREhvdVI5LTBSZUpDT0lndldvZ29kazNGVVpWZEZ0QVpxTUpRSVhOS2ZMdG5kakRMeGF4bUJWNmRIbk5DTWRkeUZQTWc?oc=5",
+      "category": "一般",
+      "topic": "mynumber"
+    },
+    {
       "title": "マイナアプリ・マイナポータル - 八戸市",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDZGTXdDVjNzZlJnSjllbi1BOTBTWUl4WVo2OUd5dWZKQk9uU0tSVDNia3lldUVJdUpQNVBSQy15VWxYRktHelE2S0w3YU1OTzRxOFI1aDdlNUpwU21pV2FFeFZYd1J6a0theUlvenA4bTlaQ3hIbkpINGtORjI3RjNZZXFGNlJ1YVZhem5Hb2tadkpzMTl3eEhsOHF3SjB5?oc=5",
       "pub_date": "2026-12-25T17:00:00+09:00",
@@ -532,17 +543,6 @@
       "description": "MIL株式会社（本社：東京都新宿区、代表取締役：光岡 敦、以下「MIL」）は、株式会社IIJグローバルソリューションズ（本社：東京都千代田区、代表取締役社長 ：井上 喜延、以下「IIJグローバルソリューションズ社」） にインタラクティブ採用※を実現する ...",
       "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
       "category": "一般",
-      "topic": "mynumber"
-    },
-    {
-      "title": "社会保険の電子申請ができない場合はどうする？日本年金機構がe-Govを利用した代替方法を案内 - 創業手帳株式会社",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xWGpFSFZ0TGV4V2FLN3NEdnRaT2lWNXY2LWlKYkdXb3VGNTdlZEhiZDhLR3Q4MjU4MTJaRVI3dHhpSlhTcjQwS3hZa3Vzb0NqbzhWdg?oc=5",
-      "pub_date": "2026-12-24T14:42:53+09:00",
-      "source": "創業手帳株式会社",
-      "description": "社会保険の届出は、従業員の保険加入や保険料の適正な管理に関わるため、事業者は申請手段の変更も含め、滞りなく手続きを進める必要があります。今回の障害に対する代替手段として、日本年金機構はGビズIDを利用し、e-Govを経由して電子申請する方法を案内して ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xWGpFSFZ0TGV4V2FLN3NEdnRaT2lWNXY2LWlKYkdXb3VGNTdlZEhiZDhLR3Q4MjU4MTJaRVI3dHhpSlhTcjQwS3hZa3Vzb0NqbzhWdg?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xWGpFSFZ0TGV4V2FLN3NEdnRaT2lWNXY2LWlKYkdXb3VGNTdlZEhiZDhLR3Q4MjU4MTJaRVI3dHhpSlhTcjQwS3hZa3Vzb0NqbzhWdg?oc=5",
-      "category": "トラブル",
       "topic": "mynumber"
     }
   ],

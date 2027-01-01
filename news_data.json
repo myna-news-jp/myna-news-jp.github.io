@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:40:13+09:00",
+  "updated": "2027-01-02T02:09:06+09:00",
   "articles": [
     {
       "title": "マイナポータル停止でも保険証の受付は対象外！ 1/4以降も続く停止機能を確認 - DXマガジン",
@@ -340,6 +340,17 @@
       "topic": "insurance"
     },
     {
+      "title": "教える人のためのデジタル情報ひろば - デジタル庁",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81RWU4QW5GV1lhTXBNTEdFS1MyVUJ2a2V4dUgzQUUxb3NfNE1rbHI2eGxaREhvdVI5LTBSZUpDT0lndldvZ29kazNGVVpWZEZ0QVpxTUpRSVhOS2ZMdG5kakRMeGF4bUJWNmRIbk5DTWRkeUZQTWc?oc=5",
+      "pub_date": "2026-12-25T17:00:00+09:00",
+      "source": "デジタル庁",
+      "description": "",
+      "_glink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81RWU4QW5GV1lhTXBNTEdFS1MyVUJ2a2V4dUgzQUUxb3NfNE1rbHI2eGxaREhvdVI5LTBSZUpDT0lndldvZ29kazNGVVpWZEZ0QVpxTUpRSVhOS2ZMdG5kakRMeGF4bUJWNmRIbk5DTWRkeUZQTWc?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81RWU4QW5GV1lhTXBNTEdFS1MyVUJ2a2V4dUgzQUUxb3NfNE1rbHI2eGxaREhvdVI5LTBSZUpDT0lndldvZ29kazNGVVpWZEZ0QVpxTUpRSVhOS2ZMdG5kakRMeGF4bUJWNmRIbk5DTWRkeUZQTWc?oc=5",
+      "category": "一般",
+      "topic": "mynumber"
+    },
+    {
       "title": "マイナアプリ・マイナポータル - 八戸市",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDZGTXdDVjNzZlJnSjllbi1BOTBTWUl4WVo2OUd5dWZKQk9uU0tSVDNia3lldUVJdUpQNVBSQy15VWxYRktHelE2S0w3YU1OTzRxOFI1aDdlNUpwU21pV2FFeFZYd1J6a0theUlvenA4bTlaQ3hIbkpINGtORjI3RjNZZXFGNlJ1YVZhem5Hb2tadkpzMTl3eEhsOHF3SjB5?oc=5",
       "pub_date": "2026-12-25T17:00:00+09:00",
@@ -575,6 +586,17 @@
       "description": "マイナポータルは12月19日から3日間メンテナンス中と表示していたが、正体は不正アクセスだった。引っ越しや児童手当、パスポート、年金の電子申請が止まっている。止まった手続きの一覧、個人情報は漏れたのか、転入届や児童手当の期限と年末の窓口の締め切りをま ...",
       "_glink": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85ZUdWdFE1aXdTRGF1bkE1am5BR2lXbHcyR1AyOVhza3NPSXl2UUEydkFTMkNSbldaZ0c3RDNESGdBc3lKanN1YzJSNkNKTF9yM1JxLXdQT05MdFdEYnVkeUNIMlFkWno1WW5HcnQ2eGU2V25B?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85ZUdWdFE1aXdTRGF1bkE1am5BR2lXbHcyR1AyOVhza3NPSXl2UUEydkFTMkNSbldaZ0c3RDNESGdBc3lKanN1YzJSNkNKTF9yM1JxLXdQT05MdFdEYnVkeUNIMlFkWno1WW5HcnQ2eGU2V25B?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "｢マイナポータル｣、不正アクセスで停止 引っ越しなど手続きできず（朝日新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nRG9wM2NhNndocEhmaUZ2UkdsMFRlaDEwV3ZvTDlFTlFJVW1hZG1ZYkhKeWJmVzdpM3AxMlFGYlZsLUVoeGtXMV9GeFAxd040czZqcTdIcnBaaWNJRUcxb1hhSmpPeThoYmo3VjdQMVFXLWVpM1JWWDc4bFhuWk0?oc=5",
+      "pub_date": "2026-12-23T17:00:00+09:00",
+      "source": "Yahoo!ニュース",
+      "description": "デジタル庁は22日、行政サービスのオンライン窓口である「マイナポータル」の関連システムに不正アクセスを受け、外部との通信を遮断したと発表した。引っ越しの際の転出入やパスポート申請といった手続きがオンラインでできなくなっている。",
+      "_glink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nRG9wM2NhNndocEhmaUZ2UkdsMFRlaDEwV3ZvTDlFTlFJVW1hZG1ZYkhKeWJmVzdpM3AxMlFGYlZsLUVoeGtXMV9GeFAxd040czZqcTdIcnBaaWNJRUcxb1hhSmpPeThoYmo3VjdQMVFXLWVpM1JWWDc4bFhuWk0?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nRG9wM2NhNndocEhmaUZ2UkdsMFRlaDEwV3ZvTDlFTlFJVW1hZG1ZYkhKeWJmVzdpM3AxMlFGYlZsLUVoeGtXMV9GeFAxd040czZqcTdIcnBaaWNJRUcxb1hhSmpPeThoYmo3VjdQMVFXLWVpM1JWWDc4bFhuWk0?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -1345,6 +1367,17 @@
       "description": "帰省先でマイナ保険証をなくしたとき、夜中でもすぐに止められることを知っていますか。マイナ保険証として使っているマイナンバーカードをなくしたとき、電話で一時利用停止を頼める受付時間は「24時間365日」です。年末年始の帰省や旅行で外出が増える12月から1月も、夜間や休日を問わず止められます。",
       "_glink": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBheHRkd1A2ekhVamkwdm1pZWV2a3hSLWJsbVMzN2dSb2g1NXNqNEMzVDlVTW5yS3NjVjJjWFhCTEFDS3RSbTlhbHM5dk8?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBheHRkd1A2ekhVamkwdm1pZWV2a3hSLWJsbVMzN2dSb2g1NXNqNEMzVDlVTW5yS3NjVjJjWFhCTEFDS3RSbTlhbHM5dk8?oc=5",
+      "category": "一般",
+      "topic": "insurance"
+    },
+    {
+      "title": "マイナ保険証と資格確認書について（国民健康保険） - 広島県公式ホームページ",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcVJqVTZTSV91OERNSzRRX2dfSEtHRllqNF9mbWVGMDlNWURsTEowamhxeTBxeEhrNlIxQkdraDdLSkkwOEZPdE5QdFdLZDgzV0tlbWswaGFtaTc0N05FT2kwdTZvVGE0S01VSlNxZHkzbWQtTXBQRG0waTlmWlJnOFNVOXV1RTRx?oc=5",
+      "pub_date": "2026-12-10T17:00:00+09:00",
+      "source": "広島県公式ホームページ",
+      "description": "マイナポータルは12月29日午前0時頃から2027年1月4日午前8時30分頃まで、年末年始の計画停止を予定しています。ただし、医療機関や薬局でのマイナ保険証の受付は対象外です。初回の利用登録とは扱いが異なり、計画停止終了後も利用できない電子 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcVJqVTZTSV91OERNSzRRX2dfSEtHRllqNF9mbWVGMDlNWURsTEowamhxeTBxeEhrNlIxQkdraDdLSkkwOEZPdE5QdFdLZDgzV0tlbWswaGFtaTc0N05FT2kwdTZvVGE0S01VSlNxZHkzbWQtTXBQRG0waTlmWlJnOFNVOXV1RTRx?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcVJqVTZTSV91OERNSzRRX2dfSEtHRllqNF9mbWVGMDlNWURsTEowamhxeTBxeEhrNlIxQkdraDdLSkkwOEZPdE5QdFdLZDgzV0tlbWswaGFtaTc0N05FT2kwdTZvVGE0S01VSlNxZHkzbWQtTXBQRG0waTlmWlJnOFNVOXV1RTRx?oc=5",
       "category": "一般",
       "topic": "insurance"
     },
@@ -5423,39 +5456,6 @@
       "_glink": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yaFJ4b0xCenZ4UkRXTHdvNlR5TVJZT2I3cjVlaTV6ajBSeHVPVll5QkpldlctUnVpaWd5TGYyZjFHMkthVThr?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yaFJ4b0xCenZ4UkRXTHdvNlR5TVJZT2I3cjVlaTV6ajBSeHVPVll5QkpldlctUnVpaWd5TGYyZjFHMkthVThr?oc=5",
       "category": "一般",
-      "topic": "insurance"
-    },
-    {
-      "title": "オンライン資格確認の「どこに相談すればいい？」をひとつの窓口に。三栄メディシスが医療機関向け導入・運用サポートを開始 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4QXhWbmdpbGJZYzJBbE0wbHpxQ2F0bmpYZTY2M1JHMTVTYmRJc2hybzdSVlFuRVNDZjA1ZjhUdm9ZR0tWQUhua280cW1kWFZmZDlWTXlGTUJMX3U3SUFneFVkX2p0N3oyQ0Rv?oc=5",
-      "pub_date": "2026-09-29T16:00:00+09:00",
-      "source": "PR TIMES",
-      "description": "オンライン資格確認のサポートを開始しました 三栄メディシス株式会社（京都市山科区）は、医療機関向け「オンライン資格確認サポート」の提供を開始しました。導入前の環境確認から、必要な機器の選定、端末設定、レセコン連携、導入後のトラブル ...",
-      "_glink": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4QXhWbmdpbGJZYzJBbE0wbHpxQ2F0bmpYZTY2M1JHMTVTYmRJc2hybzdSVlFuRVNDZjA1ZjhUdm9ZR0tWQUhua280cW1kWFZmZDlWTXlGTUJMX3U3SUFneFVkX2p0N3oyQ0Rv?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4QXhWbmdpbGJZYzJBbE0wbHpxQ2F0bmpYZTY2M1JHMTVTYmRJc2hybzdSVlFuRVNDZjA1ZjhUdm9ZR0tWQUhua280cW1kWFZmZDlWTXlGTUJMX3U3SUFneFVkX2p0N3oyQ0Rv?oc=5",
-      "category": "トラブル",
-      "topic": "insurance"
-    },
-    {
-      "title": "オンライン資格確認の「どこに相談すればいい？」をひとつの窓口に。三栄メディシスが医療機関向け導入・運用サポートを開始 - STRAIGHT PRESS",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uTzY5OGNJMy04TlotMkwtN3Zka2VVMmMxN05iMHZmZWI2cU5mZFl2RGd2MmNMNmpWSnZYZERVNEdJdWFzQzJQR2lFSWUtaWlMZUJJRkVMVHRRNGtEd3J5cEx3RjRxYU5BbE0zNGhqNE1FZ0kwb1E?oc=5",
-      "pub_date": "2026-09-29T16:00:00+09:00",
-      "source": "STRAIGHT PRESS",
-      "description": "オンライン資格確認のサポートを開始しました 三栄メディシス株式会社（京都市山科区）は、医療機関向け「オンライン資格確認サポート」の提供を開始しました。導入前の環境確認から、必要な機器の選定、端末設定、レセコン連携、導入後のトラブル ...",
-      "_glink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uTzY5OGNJMy04TlotMkwtN3Zka2VVMmMxN05iMHZmZWI2cU5mZFl2RGd2MmNMNmpWSnZYZERVNEdJdWFzQzJQR2lFSWUtaWlMZUJJRkVMVHRRNGtEd3J5cEx3RjRxYU5BbE0zNGhqNE1FZ0kwb1E?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uTzY5OGNJMy04TlotMkwtN3Zka2VVMmMxN05iMHZmZWI2cU5mZFl2RGd2MmNMNmpWSnZYZERVNEdJdWFzQzJQR2lFSWUtaWlMZUJJRkVMVHRRNGtEd3J5cEx3RjRxYU5BbE0zNGhqNE1FZ0kwb1E?oc=5",
-      "category": "トラブル",
-      "topic": "insurance"
-    },
-    {
-      "title": "オンライン資格確認の「どこに相談すればいい？」をひとつの窓口に。三栄メディシスが医療機関向け導入・運用サポートを開始 - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWkZaMllwZ24yZHBweW0xZlBkSEtURFdFQ0JUWEN6VUNPUDJic3JJZDJBN0Y5NW10QzF1Zjl5TF9qV0pLSDNBR19ibHg1SnUyY3VvWjNoTDFDb2s?oc=5",
-      "pub_date": "2026-09-29T16:00:00+09:00",
-      "source": "朝日新聞",
-      "description": "オンライン資格確認のサポートを開始しました 三栄メディシス株式会社（京都市山科区）は、医療機関向け「オンライン資格確認サポート」の提供を開始しました。導入前の環境確認から、必要な機器の選定、端末設定、レセコン連携、導入後のトラブル ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWkZaMllwZ24yZHBweW0xZlBkSEtURFdFQ0JUWEN6VUNPUDJic3JJZDJBN0Y5NW10QzF1Zjl5TF9qV0pLSDNBR19ibHg1SnUyY3VvWjNoTDFDb2s?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWkZaMllwZ24yZHBweW0xZlBkSEtURFdFQ0JUWEN6VUNPUDJic3JJZDJBN0Y5NW10QzF1Zjl5TF9qV0pLSDNBR19ibHg1SnUyY3VvWjNoTDFDb2s?oc=5",
-      "category": "トラブル",
       "topic": "insurance"
     }
   ]
