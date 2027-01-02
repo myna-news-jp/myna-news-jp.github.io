@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T14:02:41+09:00",
+  "updated": "2027-01-03T01:00:35+09:00",
   "articles": [
     {
       "title": "マイナポータル停止でも保険証の受付は対象外！ 1/4以降も続く停止機能を確認 - DXマガジン",
@@ -164,6 +164,17 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DYmhfeVlSUkd6cnJueVlZQkZST0RmWV9HdUM5Qlk4Q3lFYW9kNzlRNm51ZExZUGM0UFhZdUpBZWhYa1BqTnltb1pUY08wc0hHRkJkc2ZmZGREZDJqdk5zNG5BbVJrWXVpOG9DLXIyWWI2cWJEYy1vdDJlVUg3Q28?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
+    },
+    {
+      "title": "マイナ保険証について／朝日にいちばん近い街 - 根室市",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV2YtRVdpWDhoSDZ4VXY4WDdNS1FHSjhHTHFWYXRkYXp2ZlpleF9nSk56RWZoVldGSVEwdXRiUGxUNlV1eS1PY19pek10QVhSUWtpWlgyRUhKdDIxSUI5MjBQSDlhU1VGX3RNcGlFZExyX2xJNVB5OG1paUxVVWtsSlVPWW91aXl0MGVZRWktdURsYlZsal96RzJ3?oc=5",
+      "pub_date": "2026-12-28T17:00:00+09:00",
+      "source": "根室市",
+      "description": "「1月から新しい会社で働くことになった。マイナ保険証はそのまま使えるの？もう一度登録し直さないといけないの？」。年末に転職や就職が決まり、そう気になっている方もいるのではないでしょうか。◆受診するときに見せるものを一覧で見るマイナンバーカードを健康保 ...",
+      "_glink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV2YtRVdpWDhoSDZ4VXY4WDdNS1FHSjhHTHFWYXRkYXp2ZlpleF9nSk56RWZoVldGSVEwdXRiUGxUNlV1eS1PY19pek10QVhSUWtpWlgyRUhKdDIxSUI5MjBQSDlhU1VGX3RNcGlFZExyX2xJNVB5OG1paUxVVWtsSlVPWW91aXl0MGVZRWktdURsYlZsal96RzJ3?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV2YtRVdpWDhoSDZ4VXY4WDdNS1FHSjhHTHFWYXRkYXp2ZlpleF9nSk56RWZoVldGSVEwdXRiUGxUNlV1eS1PY19pek10QVhSUWtpWlgyRUhKdDIxSUI5MjBQSDlhU1VGX3RNcGlFZExyX2xJNVB5OG1paUxVVWtsSlVPWW91aXl0MGVZRWktdURsYlZsal96RzJ3?oc=5",
+      "category": "一般",
+      "topic": "insurance"
     },
     {
       "title": "年末年始、マイナ保険証の初回登録できず - PHARMACY NEWSBREAK",
@@ -533,16 +544,6 @@
       "_glink": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3k4LUFZU1JQVFVRT0t3dFlKSDdtVDJMQkhlYkpzbHYxT08wNHI5RktaV1J6dXlvaDN0MU9nZE9rdUpjMXZiMmZzLWJOR1RIdjExNnB5YkdEVTBEcTY0VFdXZHFERldVZV90cWRMbm1nUzk1VHRSLXZfNU5wUkxkblZIbTZmZHZ1bUpJcEVFbw?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3k4LUFZU1JQVFVRT0t3dFlKSDdtVDJMQkhlYkpzbHYxT08wNHI5RktaV1J6dXlvaDN0MU9nZE9rdUpjMXZiMmZzLWJOR1RIdjExNnB5YkdEVTBEcTY0VFdXZHFERldVZV90cWRMbm1nUzk1VHRSLXZfNU5wUkxkblZIbTZmZHZ1bUpJcEVFbw?oc=5",
       "category": "制度変更",
-      "topic": "mynumber"
-    },
-    {
-      "title": "新卒採用 業務説明会「政策テーマ別セミナー：スマホでマイナンバーカード」を掲載しました",
-      "link": "https://www.digital.go.jp/recruitment/recruiting-session",
-      "pub_date": "2026-12-24T15:00:00+09:00",
-      "source": "デジタル庁",
-      "description": "MIL株式会社（本社：東京都新宿区、代表取締役：光岡 敦、以下「MIL」）は、株式会社IIJグローバルソリューションズ（本社：東京都千代田区、代表取締役社長 ：井上 喜延、以下「IIJグローバルソリューションズ社」） にインタラクティブ採用※を実現する ...",
-      "thumbnail": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-      "category": "一般",
       "topic": "mynumber"
     }
   ],
