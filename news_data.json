@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:09:06+09:00",
+  "updated": "2027-01-02T14:02:41+09:00",
   "articles": [
     {
       "title": "マイナポータル停止でも保険証の受付は対象外！ 1/4以降も続く停止機能を確認 - DXマガジン",
@@ -586,6 +586,17 @@
       "description": "マイナポータルは12月19日から3日間メンテナンス中と表示していたが、正体は不正アクセスだった。引っ越しや児童手当、パスポート、年金の電子申請が止まっている。止まった手続きの一覧、個人情報は漏れたのか、転入届や児童手当の期限と年末の窓口の締め切りをま ...",
       "_glink": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85ZUdWdFE1aXdTRGF1bkE1am5BR2lXbHcyR1AyOVhza3NPSXl2UUEydkFTMkNSbldaZ0c3RDNESGdBc3lKanN1YzJSNkNKTF9yM1JxLXdQT05MdFdEYnVkeUNIMlFkWno1WW5HcnQ2eGU2V25B?oc=5",
       "_resolved_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85ZUdWdFE1aXdTRGF1bkE1am5BR2lXbHcyR1AyOVhza3NPSXl2UUEydkFTMkNSbldaZ0c3RDNESGdBc3lKanN1YzJSNkNKTF9yM1JxLXdQT05MdFdEYnVkeUNIMlFkWno1WW5HcnQ2eGU2V25B?oc=5",
+      "category": "トラブル",
+      "topic": "mynumber"
+    },
+    {
+      "title": "マイナポータルについて - 佐野市",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWtxVG1teVc1NTNXemxsdE1xZ1h0ZjducGxTWlFQZ2RabC16N1o5UWFEVlAwbkZzeFMzOXhKNTNCeHVkQTVSdjZCZnF1MFBiaTZaaC1BRVRBMnY0bDk4aEh6ZjU5bHd3eXNNOU9WRUpZaHJ6THhwYjVMbUMwbFh1OEtsMmpBN0FHRmFqNGFwcWFQQQ?oc=5",
+      "pub_date": "2026-12-23T17:00:00+09:00",
+      "source": "佐野市",
+      "description": "マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジ ...",
+      "_glink": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWtxVG1teVc1NTNXemxsdE1xZ1h0ZjducGxTWlFQZ2RabC16N1o5UWFEVlAwbkZzeFMzOXhKNTNCeHVkQTVSdjZCZnF1MFBiaTZaaC1BRVRBMnY0bDk4aEh6ZjU5bHd3eXNNOU9WRUpZaHJ6THhwYjVMbUMwbFh1OEtsMmpBN0FHRmFqNGFwcWFQQQ?oc=5",
+      "_resolved_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWtxVG1teVc1NTNXemxsdE1xZ1h0ZjducGxTWlFQZ2RabC16N1o5UWFEVlAwbkZzeFMzOXhKNTNCeHVkQTVSdjZCZnF1MFBiaTZaaC1BRVRBMnY0bDk4aEh6ZjU5bHd3eXNNOU9WRUpZaHJ6THhwYjVMbUMwbFh1OEtsMmpBN0FHRmFqNGFwcWFQQQ?oc=5",
       "category": "トラブル",
       "topic": "mynumber"
     },
@@ -5446,17 +5457,6 @@
       "_resolved_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZbGROOUs0RHZyb09hdWxrNmZZeFNuX3FRVDNUOFJ4NTBWdUtfT1B6X2U2RnZpTlFxeW5Pc2gxbjhoeHJFNlZZV1ZPRDJuX3gtTVd4cnFyOU5zNWVVU2gzdmxmbWhTMF9v0gFuQVVfeXFMT2pxSHJxSTVSLUxZYmFWdGx2LV9aVG93Nk0ybXl0ZE9Kd3p2c3N1S1lYTlZJRWRxcTJPbXctTlJhMW9uajJyLU82ems2bEVCM3EzYm92aHV2aFZ5UzRvU241TnpnSm8wUEFYTnVrcGc?oc=5",
       "category": "一般",
       "topic": "mynumber"
-    },
-    {
-      "title": "自治体の事務負担を軽減！介護保険証とマイナンバーカード一体化を徹底解説 - ポケットサイン株式会社",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yaFJ4b0xCenZ4UkRXTHdvNlR5TVJZT2I3cjVlaTV6ajBSeHVPVll5QkpldlctUnVpaWd5TGYyZjFHMkthVThr?oc=5",
-      "pub_date": "2026-09-29T16:44:06+09:00",
-      "source": "ポケットサイン株式会社",
-      "description": "政府は、今年度から介護保険証とマイナンバーカードを一体化し、マイナカードのみで資格確認できる仕組みの導入を進めている。介護情報を電子データ化してシステム上で共有し、介護サービスの向上や事業所の負担軽減につなげる狙いがある。新 ...",
-      "_glink": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yaFJ4b0xCenZ4UkRXTHdvNlR5TVJZT2I3cjVlaTV6ajBSeHVPVll5QkpldlctUnVpaWd5TGYyZjFHMkthVThr?oc=5",
-      "_resolved_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yaFJ4b0xCenZ4UkRXTHdvNlR5TVJZT2I3cjVlaTV6ajBSeHVPVll5QkpldlctUnVpaWd5TGYyZjFHMkthVThr?oc=5",
-      "category": "一般",
-      "topic": "insurance"
     }
   ]
 }
